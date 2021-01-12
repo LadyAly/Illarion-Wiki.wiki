@@ -9,7 +9,7 @@
 > 1. Miners
 > 2. Woodcutting
 
-4. **Crafting**
+5. **Crafting**
 > 1. Blacksmith
 > 2. Fine Smith
 > 3. Armour Smith
