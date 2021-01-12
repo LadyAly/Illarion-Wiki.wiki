@@ -10,6 +10,11 @@
 2. **Attribute guide**
 
 3. **Skills**
+> 1. Armor Skills
+> 2. Weapon Skills
+> 3. Gathering Skills
+> 4. Crafting Skills
+> 5. Magical Skills
 
 4. **Resource Gathering**
 > 1. Miner
