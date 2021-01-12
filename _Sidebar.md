@@ -12,8 +12,12 @@
 3. **Skills**
 
 4. **Resource Gathering**
-> 1. Miners
+> 1. Mining
 > 2. Woodcutting
+> 3. Tanning & Weaving
+> 4. Husbandry
+> 5. Farming
+> 5. Hunting
 
 5. **Crafting**
 > 1.  Blacksmith
@@ -28,8 +32,11 @@
 > 10. Alchemist
 > 11. Candle Maker
 
+6. **Treasures**
+> 1. Treasure Maps
+> 2. How to find a  treasure
 
-6. **Items**
+7. **Items**
 > 1.  Resources
 > 2.  Crafting material
 > 3.  Tools
