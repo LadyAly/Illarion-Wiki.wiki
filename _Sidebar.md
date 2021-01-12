@@ -1,7 +1,7 @@
 1. **What is Illarion**
-> How to start?
-> What does enforced RP mean?
-> Professions
+> 1. How to start?
+> 2. What does enforced RP mean?
+> 3. Professions
 
 2. **Attributes guide**
 
@@ -18,10 +18,11 @@
 > 4. Tailor
 > 5. Carpenter
 > 6. Cook
-> 7. Glass Blower
-> 8. Potter
-> 9. Alchemist
-> 10. Candle Maker
+> 7. Brewer
+> 8. Glass Blower
+> 9. Potter
+> 10. Alchemist
+> 11. Candle Maker
 
 6. **Items**
 > 1.  Resources
