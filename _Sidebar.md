@@ -12,15 +12,14 @@
 3. **Skills**
 
 4. **Resource Gathering**
-> 1. Mining
-> 2. Woodcutting
-> 3. Digging
-> 4. Tanning & Weaving
-> 5. Husbandry
-> 6. Farming
-> 7. Hunting
-> 8. Herblore
-> 9. Collecting
+> 1. Miner
+> 2. Woodcutter
+> 3. Digger
+> 4. Weaver
+> 5. Framer
+> 7. Hunter
+> 8. Herbalist
+> 9. Collector
 
 5. **Crafting**
 > 1.  Blacksmith
