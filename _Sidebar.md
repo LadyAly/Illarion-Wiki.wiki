@@ -1,9 +1,9 @@
-![alt text] # What is Illarion
+What is Illarion
 
-![alt text] # Attributes guide
+Attributes guide
 
-![alt text] # Skills
+Skills
 
-![alt text] # Crafting
+Crafting
 
-![alt text] # Items
+Items
