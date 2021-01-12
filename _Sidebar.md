@@ -12,17 +12,18 @@
 > 2. Woodcutting
 
 5. **Crafting**
-> 1. Blacksmith
-> 2. Fine Smith
-> 3. Armour Smith
-> 4. Tailor
-> 5. Carpenter
-> 6. Cook
-> 7. Brewer
-> 8. Glass Blower
-> 9. Potter
+> 1.  Blacksmith
+> 2.  Fine Smith
+> 3.  Armour Smith
+> 4.  Tailor
+> 5.  Carpenter
+> 6.  Cook
+> 7.  Brewer
+> 8.  Glass Blower
+> 9.  Potter
 > 10. Alchemist
 > 11. Candle Maker
+
 
 6. **Items**
 > 1.  Resources
