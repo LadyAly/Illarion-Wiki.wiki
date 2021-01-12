@@ -19,6 +19,8 @@
 > 5. Husbandry
 > 6. Farming
 > 7. Hunting
+> 8. Herblore
+> 9. Collecting
 
 5. **Crafting**
 > 1.  Blacksmith
@@ -37,7 +39,11 @@
 > 1. Treasure Maps
 > 2. How to find a  treasure
 
-7. **Items**
+7. **Magic Gems**
+> 1. How to get them
+> 2. How to use them
+
+8. **Items**
 > 1.  Resources
 > 2.  Crafting material
 > 3.  Tools
@@ -47,4 +53,5 @@
 > 7.  Cooked Food
 > 8.  Raw Food
 > 9.  Light sources
-> 10. Others
+> 10. Magic Gems
+> 11. Others
