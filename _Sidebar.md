@@ -14,10 +14,11 @@
 4. **Resource Gathering**
 > 1. Mining
 > 2. Woodcutting
-> 3. Tanning & Weaving
-> 4. Husbandry
-> 5. Farming
-> 5. Hunting
+> 3. Digging
+> 4. Tanning & Weaving
+> 5. Husbandry
+> 6. Farming
+> 7. Hunting
 
 5. **Crafting**
 > 1.  Blacksmith
