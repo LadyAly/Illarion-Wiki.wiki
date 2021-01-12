@@ -3,8 +3,9 @@
 > 2. What does enforced RP mean?
 > 3. Professions
 > 4. Races and Classes
-> 5. Realms
+> 5. Realms/Factions
 > 6. Gods
+> 7. Map
 
 2. **Attribute guide**
 
