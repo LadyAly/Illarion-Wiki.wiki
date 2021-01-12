@@ -59,4 +59,5 @@
 > 9.  Light sources
 > 10. Magic Gems
 > 11. Glyphs / Shards
-> 12. Others
+> 12. Elementals
+> 13. Others
