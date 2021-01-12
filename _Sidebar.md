@@ -16,7 +16,7 @@
 > 2. Woodcutter
 > 3. Digger
 > 4. Weaver
-> 5. Framer
+> 5. Farmer
 > 7. Hunter
 > 8. Herbalist
 > 9. Collector
