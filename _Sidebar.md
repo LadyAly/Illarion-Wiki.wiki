@@ -16,7 +16,7 @@
 > 4. Tailor
 > 5. Carpenter
 > 6. Cook
-> 7 Glass Blower
+> 7. Glass Blower
 
 6. **Items**
 > 1.  Ressources
