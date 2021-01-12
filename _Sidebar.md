@@ -19,7 +19,7 @@
 > 7. Glass Blower
 
 6. **Items**
-> 1.  Ressources
+> 1.  Resources
 > 2.  Crafting material
 > 3.  Tools
 > 4.  Instruments
