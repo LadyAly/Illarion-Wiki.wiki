@@ -2,7 +2,7 @@
 > 1. How to start?
 > 2. What does enforced RP mean?
 > 3. Professions
-> 4. Races and Classes
+> 4. Races 
 > 5. Realms/Factions
 > 6. Gods
 > 7. Map
