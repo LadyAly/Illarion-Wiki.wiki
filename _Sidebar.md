@@ -11,8 +11,10 @@
 
 3. **Skills**
 > 1. Armour Skills
->>  1. Light Armour
 > 2. Weapon Skills
+>> 1. Slashing Weapons
+>> 2. Stabbung Wappons
+>> 3. Dastant Weapons
 > 3. Gathering Skills
 > 4. Crafting Skills
 > 5. Magical Skills
