@@ -54,4 +54,5 @@
 > 8.  Raw Food
 > 9.  Light sources
 > 10. Magic Gems
-> 11. Others
+> 11. Glyphs / Shards
+> 12. Others
