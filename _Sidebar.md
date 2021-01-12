@@ -2,8 +2,11 @@
 > 1. How to start?
 > 2. What does enforced RP mean?
 > 3. Professions
+> 4. Races and Classes
+> 5. Realms
+> 6. Gods
 
-2. **Attributes guide**
+2. **Attribute guide**
 
 3. **Skills**
 
