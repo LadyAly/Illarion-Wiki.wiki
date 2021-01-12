@@ -6,7 +6,7 @@
 3. **Skills**
 
 4. **Crafting**
-> 1. Workers
+> 1. Workers 
 > 2. Miners
 > 3. Woodcutting
 
