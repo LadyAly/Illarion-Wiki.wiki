@@ -11,7 +11,7 @@
 
 3. **Skills**
 > 1. Armour Skills
-  1. Light Armour
+>>  1. Light Armour
 > 2. Weapon Skills
 > 3. Gathering Skills
 > 4. Crafting Skills
