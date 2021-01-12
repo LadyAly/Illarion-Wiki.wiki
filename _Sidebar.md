@@ -19,6 +19,9 @@
 > 5. Carpenter
 > 6. Cook
 > 7. Glass Blower
+> 8. Potter
+> 9. Alchemist
+> 10. Candle Maker
 
 6. **Items**
 > 1.  Resources
