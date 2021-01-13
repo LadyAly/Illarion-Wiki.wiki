@@ -41,6 +41,7 @@
 > 9.  Potter
 > 10. Alchemist
 > 11. Candle Maker
+> 12. Enchanting of Jewels
 
 6. **Treasures**
 > 1. Treasure Maps
