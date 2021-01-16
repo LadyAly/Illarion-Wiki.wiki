@@ -1,6 +1,8 @@
 ### Content
 > 1. [Wood](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Wood)
 > 2. [Ores](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Wood)
+> 3. [Raw Gems](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Raw-Gems)
+> 4. [Clay, Sand](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Clay,-Sand)
 
 
 ### Wood
