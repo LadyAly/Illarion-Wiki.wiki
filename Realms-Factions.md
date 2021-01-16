@@ -26,7 +26,7 @@ Supported Crafts
 - Alchemy
 
 Missing crafts and resources   
-/ No food  
+/ No food production
 / No wood crafting  
 
 Cadomyr’s colors are red / white.
