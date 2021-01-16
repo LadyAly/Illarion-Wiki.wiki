@@ -25,15 +25,15 @@
 
 #### Ushara
 
-Element:	Earth 
+**Element:**	Earth 
  
-Personality:	mother image, wise, restrained, quiet, calm  
+**Personality:**	mother image, wise, restrained, quiet, calm  
 
-Figure: 	dressed in dark colours, dark-haired, dark-skinned; appears as a young or as an old woman  
+**Figure: **	dressed in dark colours, dark-haired, dark-skinned; appears as a young or as an old woman  
 
-Likes/Dislikes:	rejects wealth or any other kind of transitory values  
+**Likes/Dislikes:**	rejects wealth or any other kind of transitory values  
 
-Followers:	Her believers are very few, most are female old druids or old elves who „met“ Ushara personally. Since the leaving of the Elder Gods, she 
+**Followers:**	Her believers are very few, most are female old druids or old elves who „met“ Ushara personally. Since the leaving of the Elder Gods, she 
                 has put Oldra in charge, who is now being worshipped in new temples.
 
 ***
