@@ -8,7 +8,7 @@
 > 7. [Gods](https://github.com/LadyAly/Illarion-Wiki/wiki/Gods)
 > 8. Map
 
-2. **Professions**
+2. **[Professions](https://github.com/LadyAly/Illarion-Wiki/wiki/Professions)**
 
 3. **Attribute Guide**
 
