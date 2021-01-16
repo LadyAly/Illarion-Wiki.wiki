@@ -15,8 +15,9 @@ Earls, barones and knights should feel well settled here.
 Ruled by her majesty Queen Rosaline Edwards.  
 
 Supported Crafts
-- Tailoring
+- Tailor
 - Digger
+- Miner
 - Gem Cutter
 - Weapon Smith
 - Fine Smith
@@ -50,16 +51,19 @@ Supported Crafts
 - Blacksmith
 - Fine Smith
 - Armor Smith
-- Mining
+- Miner
 - Stone Mason
 - Brickworks
 - Candle Maker
-- Farning and food production
+- Farming and food production
+- Fishing
+- Wood Cutter
+- Carpenter
 - Alchemy
 
 Missing crafts and resources
-/ No tailoring
-/ No sand
+/ No tailoring  
+/ No Digging
 
 Galmair’s colors are black / yellow.  
 The emblem shows a winged pig.  
@@ -77,17 +81,19 @@ Town of knowledge
 Scholars and there students found enough libraries around.
 Ruled by Archmage Elvaine Morgan
 
-Preferred crafts
+Supported Crafts
 - Farming and food production
-- Wood processing
+- Wood Cutter
+- Carpenter
 - Tailor
-- Candle Maker
+- Glass Blower
+- Potter
 - Alchemy
 
 Missing crafts and resources
-/ No forge
-/ No gold smithy
-/ No mines
+/ No Mines  
+/ No Smithing
+/ No Gem Cutting
 
 Runewick’s colors are blue / silver.  
 The emblem shows a double headed eagle.  
