@@ -2,7 +2,7 @@
 > 1. About the game
 > 2. How to start?
 > 3. What does enforced RP mean?
-> 4. Races
+> 4. [Races](https://github.com/LadyAly/Illarion-Wiki/wiki/Races)
 > 5. Realms/Factions
 > 6. Gods
 > 7. Map
