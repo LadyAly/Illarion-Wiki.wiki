@@ -53,9 +53,9 @@ Missing crafts and resources
 / No tailor
 / No sand
 
-Galmair’s colors are black / yellow.
-The emblem shows a winged pig.
-Galmair’s first settlers have been dwaves and orcs
+Galmair’s colors are black / yellow.  
+The emblem shows a winged pig.  
+Galmair’s first settlers have been dwaves and orcs  
 
 
 ***
@@ -80,9 +80,9 @@ Missing crafts and resources
 / No gold smithy
 / No mines
 
-Runewick’s colors are blue / silver.
-The emblem shows a double headed eagle.
-The first buildings have been erected by halflings and elves.
+Runewick’s colors are blue / silver.  
+The emblem shows a double headed eagle.  
+The first buildings have been erected by halflings and elves.  
 
 ***
 
