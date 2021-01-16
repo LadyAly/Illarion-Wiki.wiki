@@ -7,6 +7,17 @@
 >> - [Tanora - Goddes of Water](https://github.com/LadyAly/Illarion-Wiki/wiki/Gods/#Tanora)
 >> - [Findari - Goddes of Air](https://github.com/LadyAly/Illarion-Wiki/wiki/Gods/#Findari)
 > 2. [Young Gods](https://github.com/LadyAly/Illarion-Wiki/wiki/Gods/#Old-Gods)
+>> - [Nargùn- God of Chaos](https://github.com/LadyAly/Illarion-Wiki/wiki/Gods/#Nargùn)
+>> - [Elara - Goddes of Wisdom and Knoledge](https://github.com/LadyAly/Illarion-Wiki/wiki/Gods/#Elara)
+>> - [Adron - God of Festivities and Wine](https://github.com/LadyAly/Illarion-Wiki/wiki/Gods/#Adron)
+>> - [Oldra - Goddes of Life And Fertility](https://github.com/LadyAly/Illarion-Wiki/wiki/Gods/#Oldra)
+>> - [Cherga - Goddes of Spirits and the Underworld](https://github.com/LadyAly/Illarion-Wiki/wiki/Gods/#Cherga)
+>> - [Malachin - God of Battle und Hunting](https://github.com/LadyAly/Illarion-Wiki/wiki/Gods/#Malachin)
+>> - [Irmoron - God of Trade and Craftsmanship](https://github.com/LadyAly/Illarion-Wiki/wiki/Gods/#Irmoron)
+>> - [Sirani - Goddes of Love and Pleasure](https://github.com/LadyAly/Illarion-Wiki/wiki/Gods/#Sirani)
+>> - [Zhambra - God Friendship and Loyality](https://github.com/LadyAly/Illarion-Wiki/wiki/Gods/#Zhambra)
+>> - [Ronagan - Go of Thieves and Shadows](https://github.com/LadyAly/Illarion-Wiki/wiki/Gods/#Ronagan)
+>> - [Moshran - God of Bones and Blood](https://github.com/LadyAly/Illarion-Wiki/wiki/Gods/#Ushara)
 
 ***
 
