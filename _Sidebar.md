@@ -15,6 +15,7 @@
 >> 1. Slashing Weapons
 >> 2. Stabbing Weapons
 >> 3. Distant Weapons
+>> 4. Blunt Weapons
 > 3. Gathering Skills
 > 4. Crafting Skills
 > 5. Magical Skills
