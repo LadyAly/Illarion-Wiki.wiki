@@ -29,7 +29,7 @@
  
 **Personality:**	mother image, wise, restrained, quiet, calm  
 
-**Figure: **	dressed in dark colours, dark-haired, dark-skinned; appears as a young or as an old woman  
+**Figure:**	dressed in dark colours, dark-haired, dark-skinned; appears as a young or as an old woman  
 
 **Likes/Dislikes:**	rejects wealth or any other kind of transitory values  
 
@@ -40,15 +40,15 @@
 
 #### Brágon
 
-Element:	Fire  
+**Element:**	Fire  
 
-Personality:	wise, imperious, just, strong, noble, handsome  
+**Personality:**	wise, imperious, just, strong, noble, handsome  
 
-Figure:	appears as a giant with his beard on fire or as a dark-haired knight with his armor on fire, sometimes walks on earth in disguise  
+**Figure:**	appears as a giant with his beard on fire or as a dark-haired knight with his armor on fire, sometimes walks on earth in disguise  
 
-Likes/Dislikes:	likes gold and has an exquisite taste  
+**Likes/Dislikes:**	likes gold and has an exquisite taste  
 
-Followers:	Brágon was the first who left Illarion. But sometimes, he still visits it, and he has rebuilt one temple by himself – but there are no 
+**Followers:**	Brágon was the first who left Illarion. But sometimes, he still visits it, and he has rebuilt one temple by himself – but there are no 
                 priests or believers to worship him there. He sometimes blesses people who sacrifice valuable things in his temple. When he left, he has 
                 given Malachín the power over his former worshippers.
 
