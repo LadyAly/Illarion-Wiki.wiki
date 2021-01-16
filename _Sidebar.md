@@ -3,7 +3,7 @@
 > 2. [How to start?](https://github.com/LadyAly/Illarion-Wiki/wiki/How-to-start%3F)
 > 3. [What does enforced RP mean?](https://github.com/LadyAly/Illarion-Wiki/wiki/What-does-enforced-RP-mean%3F)
 > 4. [Races](https://github.com/LadyAly/Illarion-Wiki/wiki/Races)
-> 5. Realms/Factions
+> 5. [Realms/Factions](https://github.com/LadyAly/Illarion-Wiki/wiki/Realms/Factions] 
 > 6. Gods
 > 7. Map
 
