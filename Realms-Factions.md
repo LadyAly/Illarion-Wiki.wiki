@@ -8,13 +8,11 @@
 
 ### **Cadomyr**
 ![alt text](https://illarion.org/shared/pics/factions/cadomyrShieldDirt150.png)
-Desert stronghold in the
-southwest.
+
+Desert stronghold in the southwest.
 Town of honor and knights
-Earls, baroness and knights should feel
-well settled here.
-Ruled by her majesty Queen Rosaline
-Edwards
+Earls, baroness and knights should feel well settled here.
+Ruled by her majesty Queen Rosaline Edwards
 
 Preferred crafts
 - Fisher
@@ -37,17 +35,73 @@ Human and lizards found the town ages ago
 
 ### **Galmair**
 
-Text
+![alt text] (https://illarion.org/shared/pics/factions/galmairShieldDirt150.png)
+
+Mountain town in the north
+Town of money
+Smiths, merchants and miner prefer these settlement
+Ruled by Don Vallerio Guillamo
+
+Preferred crafts
+- Blacksmith
+- Mining
+- Stone mason
+- Brickworks
+- Candle maker
+
+Missing crafts and resources
+/ No tailor
+/ No sand
+
+Galmair’s colors are black / yellow.
+The emblem shows a winged pig.
+Galmair’s first settlers have been dwaves and orcs
+
 
 ***
 
 ### **Runewick**
 
+![alt text] (https://illarion.org/shared/pics/factions/runewickShieldDirt150.png)
+
+See town in the south east
+Town of knowledge
+Scholars and there students found enough libraries around.
+Ruled by Archmage Elvaine Morgan
+
+Preferred crafts
+- Farming and food production
+- Wood processing
+- Tailor
+- Candle maker
+
+Missing crafts and resources
+/ No forge
+/ No gold smithy
+/ No mines
+
+Runewick’s colors are blue / silver.
+The emblem shows a double headed eagle.
+The first buildings have been erected by halflings and elves.
+
 ***
 
 ### **The Hemp Necktie Inn**
 
-Text
+Tavern in the center of the region
+Location for freelancer and outlaws
+Everybody who wants to avoid paying taxes and don’t need the shelter of a town is welcome.
+There don’t exist any government but Borgate fills your mug for money as often as you want.
+There also exist at second floor a Hospital, because the Inn serves as home of the Druids of the eternal Grove.
+
+Advantages
+- No tax 
+
+Preferred Craft
+- Brewing
+
+Disadvantage 
+/ No magic gems 
 
 ***
 
