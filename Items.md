@@ -1,38 +1,39 @@
 # **Ressources**
 
-> 1. ## Wood
+> 1. ###  Wood
 
-### apple wood
+apple wood
+
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/logs_apple.png)
 harvest with a hatchet, some crafting uses, more information at NPC's or ask IG / Discord
 
 ***
 
-> 2. Ores
+> 2. ### Ores
 
 ***
 
-> 3. Raw Gems
+> 3. ###  Raw Gems
 
 ***
 
-> 4. Clay, Sand
+> 4. ### Clay, Sand
 
 ***
 
-> 5. Coal, raw Stone
+> 5. ###  Coal, raw Stone
 
 ***
 
-> 6. Raw Leather, Fur, Wool, Silk
+> 6. ###  Raw Leather, Fur, Wool, Silk
 
 ***
 
-> 7. Honey, Milk, Wax, Eggs, Veggetables, Fruits, Meat, Fish
+> 7. ### Honey, Milk, Wax, Eggs, Veggetables, Fruits, Meat, Fish
 
 ***
 
-> 8. Herbs
+> 8. ###  Herbs
 
 
 
