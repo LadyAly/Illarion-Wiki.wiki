@@ -7,7 +7,7 @@
 > 6. Gods
 > 7. Map
 
-2. **Professions""
+2. **Professions**
 
 3. **Attribute Guide**
 
