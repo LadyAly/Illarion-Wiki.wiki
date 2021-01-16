@@ -38,7 +38,7 @@ Missing crafts and resources
 
 Cadomyr’s colors are red / white.  
 The emblem shows a horned lion.  
-Humans and lizards founded the town ages ago.
+Humans founded the town ages ago.
 
 ***
 
