@@ -9,6 +9,11 @@
 > 8. Map
 
 2. **Professions**
+> 1. Workers 
+> 2. Craftters
+> 3. Fighter Based
+> 4. Magic Based
+> 5. RP Only
 
 3. **Attribute Guide**
 
