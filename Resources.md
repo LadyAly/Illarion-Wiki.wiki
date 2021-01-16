@@ -1,5 +1,9 @@
+### Content
+> 1. [Wood](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Wood)
+> 2. [Ores](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Wood)
 
-> 1. ###  Wood
+
+### Wood
 
 apple wood
 
@@ -8,35 +12,35 @@ harvest with a hatchet, some crafting uses, more information at NPC's or ask IG 
 
 ***
 
-> 2. ### Ores
+### Ores
 
 ***
 
-> 3. ###  Raw Gems
+###  Raw Gems
 
 ***
 
-> 4. ### Clay, Sand
+### Clay, Sand
 
 ***
 
-> 5. ###  Coal, Raw Stone
+###  Coal, Raw Stone
 
 ***
 
-> 6. ###  Raw Leather, Fur, Wool, Silk
+###  Raw Leather, Fur, Wool, Silk
 
 ***
 
-> 7. ### Honey, Milk, Eggs
+### Honey, Milk, Eggs
 
 ***
 
-> 8. ### Veggetables 
+### Veggetables 
 
 ***
 
-> 9. ### Fruits 
+### Fruits 
 
 apple
 
@@ -45,15 +49,15 @@ harvest, eatable, used in cooking recipes
 
 ***
 
-> 10. ### Meat
+### Meat
 
 ***
 
-> 11. ### Fish
+### Fish
 
 ***
 
-> 12. ###  Herbs
+###  Herbs
 
 ***
 
