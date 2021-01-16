@@ -2,11 +2,36 @@
 
 > 1. Wood
 
-****
+***
 
-> 2. 
-> 3. [Runewick](https://github.com/LadyAly/Illarion-Wiki/wiki/Realms-Factions#Runewick)
-> 4. [The Hemp Necktie Inn](https://github.com/LadyAly/Illarion-Wiki/wiki/Realms-Factions#The-Hemp-Necktie-Inn)
+> 2. Ores
+
+***
+
+> 3. Raw Gems
+
+***
+
+> 4. Clay, Sand
+
+***
+
+> 5. Coal, raw Stone
+
+***
+
+> 6. Raw Leather, Fur, Wool, Silk
+
+***
+
+> 7. Honey, Milk, Wax, Eggs, Veggetables, Fruits, Meat, Fish
+
+***
+
+> 8. Herbs
+
+
+
 
 
 ### apple
