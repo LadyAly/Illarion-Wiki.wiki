@@ -34,8 +34,6 @@
 #### Naldor Wood
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/logs_naldor.png)
 
-
-
 - **Gathering Skill:** Woodcutting  
 - **Tool:** Hatchet  
 - **Use:** Crafting Resource  
@@ -43,10 +41,22 @@
 
 ***
 
-### Ores
+### Ores  
+
+#### Copper Ore  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/copper_ore.png)
+
+#### Gold Nuggets  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/goldnuggets.png)
 
 #### Iron Ore
-![alt text](https://illarion.org/~devserver/items/src/main/resources/items/eisenerz.png)
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/eisenerz.png)  
+
+#### Merinium Ore  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/merinium_ore.png)  
+
+#### Silver Ore  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/silver_ore.png)  
 
 ***
 
