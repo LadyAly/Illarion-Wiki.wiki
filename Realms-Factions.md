@@ -77,8 +77,7 @@ Missing crafts and resources
 
 Galmair’s colors are black / yellow.  
 The emblem shows a winged pig.  
-Galmair’s first settlers have been dwarves and orcs.  
-
+Galmair’s first settlers have been dwarves.
 
 ***
 
@@ -113,7 +112,7 @@ Missing crafts and resources
 
 Runewick’s colors are blue / silver.  
 The emblem shows a double headed eagle.  
-The first buildings have been erected by halflings and elves.  
+It was founded as academy from Archmage Elvaine Morgan. 
 
 ***
 
