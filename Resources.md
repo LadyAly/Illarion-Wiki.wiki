@@ -76,11 +76,13 @@
 
 ### Fruits 
 
-apple
+#### Apple
 
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/apple.png)
-harvest, eatable, used in cooking recipes
-
+- **Harvest:** Apple Tree
+- **Tool:** None 
+- **Use:** Eatable, Part of cooking recipies  
+- **More information:** at NPC's or ask IG / Discord
 ***
 
 ### Meat
