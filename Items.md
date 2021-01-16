@@ -2,6 +2,7 @@
 
 > 1. Wood
 
+# apple wood
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/logs_apple.png)
 harvest with a hatchet, some crafting uses, more information at NPC's or ask IG / Discord
 
@@ -41,7 +42,7 @@ harvest with a hatchet, some crafting uses, more information at NPC's or ask IG 
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/apple.png)
 harvest, eatable, used in cooking recipes
 
-### apple wood
+# apple wood
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/logs_apple.png)
 harvest with a hatchet, some crafting uses, more information at NPC's or ask IG / Discord
 
