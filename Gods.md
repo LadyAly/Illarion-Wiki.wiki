@@ -8,7 +8,7 @@
 >> - [Findari - Goddes of Air](https://github.com/LadyAly/Illarion-Wiki/wiki/Gods/#Findari)
 > 2. [Young Gods](https://github.com/LadyAly/Illarion-Wiki/wiki/Gods/#Old-Gods)
 >> - [Nargùn- God of Chaos](https://github.com/LadyAly/Illarion-Wiki/wiki/Gods/#Nargùn)
->> - [Elara - Goddes of Wisdom and Knoledge](https://github.com/LadyAly/Illarion-Wiki/wiki/Gods/#Elara)
+>> - [Elara - Goddes of Wisdom and Knowledge](https://github.com/LadyAly/Illarion-Wiki/wiki/Gods/#Elara)
 >> - [Adron - God of Festivities and Wine](https://github.com/LadyAly/Illarion-Wiki/wiki/Gods/#Adron)
 >> - [Oldra - Goddes of Life And Fertility](https://github.com/LadyAly/Illarion-Wiki/wiki/Gods/#Oldra)
 >> - [Cherga - Goddes of Spirits and the Underworld](https://github.com/LadyAly/Illarion-Wiki/wiki/Gods/#Cherga)
