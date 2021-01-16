@@ -10,8 +10,8 @@
 ![alt text](https://illarion.org/shared/pics/factions/cadomyrShieldDirt150.png)
 
 Desert stronghold in the southwest.
-Town of honor and knights
-Earls, baroness and knights should feel well settled here.
+Town of honor and knights.
+Earls, barones and knights should feel well settled here.
 Ruled by her majesty Queen Rosaline Edwards
 
 Preferred crafts
