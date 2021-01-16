@@ -21,7 +21,7 @@
 
 ***
 
-## **Old Gods**
+## **Elder Gods**
 
 ### Ushara
 
@@ -101,11 +101,19 @@
 **Followers:**	Findari's believers were always few, since she did never care much about temples and being worshipped. It is said that she still chooses some rare followers by herself, who then become visionairs or wandering prophets, or even great bards and artists.
 ***
 
-### **Young Gods**
+## **Younger Gods**
 
-#### Nargùn
+### Nargùn
 
-Text
+**Prayed to for:** Luck, playing tricks, intelligent revenge, desperate people might place their life under his will  
+
+**Personality:** Chaotic, very intelligent, often friendly, plays mean tricks on some people. Loves black humor. If blessed by his hand everything becomes possible, with a good or bad outcome.  
+
+**Figure:** Always in disguise, his true shape is not known to mankind. Often appears as a black dressed rogue or thief, wearing noble and tasteful clothing. Sometimes wearing earrings. Appears as a huge black raven, perhaps that's why people think ravens bring bad luck...  
+
+**Likes/Dislikes:** Likes to play with everything: Intrigues, mean or funny tricks are his elements. Sometimes just helps people, sometimes destroys them, often makes a big show of it. Likes to show people how small they really are. He has few followers and many people say that they must be insane as his favor and loyalty comes and goes like the wind.  
+
+**Followers:** His followers are few, and most people simply do not mention his name to not attract his attention. They believe that everything happens accidentally, and to make a fortune, one must play with high risk to have fun. Many gamblers pray to Nargùn, and some mad people claim to be chaos priests. But most of these people seem quite insane, a price for the unreliable power Nargùn gives – if he gives any.
 
 ***
 
