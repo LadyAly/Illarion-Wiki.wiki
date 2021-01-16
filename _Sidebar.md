@@ -2,10 +2,11 @@
 > 1. [About the game](https://github.com/LadyAly/Illarion-Wiki/wiki/About-the-game)
 > 2. [How to start?](https://github.com/LadyAly/Illarion-Wiki/wiki/How-to-start%3F)
 > 3. [What does enforced RP mean?](https://github.com/LadyAly/Illarion-Wiki/wiki/What-does-enforced-RP-mean%3F)
-> 4. [Races](https://github.com/LadyAly/Illarion-Wiki/wiki/Races)
-> 5. [Realms/Factions](https://github.com/LadyAly/Illarion-Wiki/wiki/Realms-Factions)
-> 6. [Gods](https://github.com/LadyAly/Illarion-Wiki/wiki/Gods)
-> 7. Map
+> 4. Rules
+> 5. [Races](https://github.com/LadyAly/Illarion-Wiki/wiki/Races)
+> 6. [Realms/Factions](https://github.com/LadyAly/Illarion-Wiki/wiki/Realms-Factions)
+> 7. [Gods](https://github.com/LadyAly/Illarion-Wiki/wiki/Gods)
+> 8. Map
 
 2. **Professions**
 
