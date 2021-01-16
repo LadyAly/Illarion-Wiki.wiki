@@ -14,7 +14,7 @@ Town of honor and knights.
 Earls, barones and knights should feel well settled here.  
 Ruled by her majesty Queen Rosaline Edwards.  
 
-Patron Gods:
+Patron Gods
 > - Malachin
 > - Zhambra
 > - Sirani
@@ -31,14 +31,12 @@ Supported Crafts
 - Pottery
 - Alchemy
 
-Missing crafts and resources   
+Missing crafts and resources     
 / No food production  
 / No wood crafting  
 
-Cadomyr’s colors are red / white.
-
-The emblem shows a horned lion.
-
+Cadomyr’s colors are red / white.  
+The emblem shows a horned lion.  
 Humans and lizards founded the town ages ago.
 
 ***
