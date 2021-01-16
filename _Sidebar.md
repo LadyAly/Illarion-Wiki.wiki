@@ -13,12 +13,12 @@
 3. **[Attribute Guide](https://github.com/LadyAly/Illarion-Wiki/wiki/Attribute-Guide)**
 
 4. **Skills**
-> 1. Armour Skills
-> 2. Weapon Skills
-> 3. Gathering Skills
-> 4. Crafting Skills
-> 5. Magical Skills
-> 6. Music Skills
+> 1. [Armour Skills](https://github.com/LadyAly/Illarion-Wiki/wiki/Armour-Skills)
+> 2. [Weapon Skills](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapon-Skills)
+> 3. [Gathering Skills](https://github.com/LadyAly/Illarion-Wiki/wiki/Gathering-Skills)
+> 4. [Crafting Skills](https://github.com/LadyAly/Illarion-Wiki/wiki/Crafting-Skills)
+> 5. [Magic Skills](https://github.com/LadyAly/Illarion-Wiki/wiki/Magic-Skills)
+> 6. [Music Skills](https://github.com/LadyAly/Illarion-Wiki/wiki/Music-Skills)
 
 5. **Resource Gathering**
 > 1. Miner
