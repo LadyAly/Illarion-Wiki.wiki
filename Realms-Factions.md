@@ -21,9 +21,9 @@ Supported Crafts
 - Gem Cutter
 - Glass Blower 
 
-Missing crafts and resources 
-/ No food except fish
-/ No wood crafting
+Missing crafts and resources   
+/ No food  
+/ No wood crafting  
 
 Cadomyr’s colors are red / white.
 
