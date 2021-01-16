@@ -10,7 +10,7 @@
 
 2. **[Professions](https://github.com/LadyAly/Illarion-Wiki/wiki/Professions)**
 
-3. **Attribute Guide**
+3. **[Attribute Guide](https://github.com/LadyAly/Illarion-Wiki/wiki/Attribute-Guide)**
 
 4. **Skills**
 > 1. Armour Skills
