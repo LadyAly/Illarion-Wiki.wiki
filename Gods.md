@@ -15,7 +15,7 @@
 >> - [Malachin - God of Battle und Hunting](https://github.com/LadyAly/Illarion-Wiki/wiki/Gods/#Malachin)
 >> - [Irmoron - God of Trade and Craftsmanship](https://github.com/LadyAly/Illarion-Wiki/wiki/Gods/#Irmoron)
 >> - [Sirani - Goddes of Love and Pleasure](https://github.com/LadyAly/Illarion-Wiki/wiki/Gods/#Sirani)
->> - [Zhambra - God Friendship and Loyality](https://github.com/LadyAly/Illarion-Wiki/wiki/Gods/#Zhambra)
+>> - [Zhambra - God of Friendship and Loyality](https://github.com/LadyAly/Illarion-Wiki/wiki/Gods/#Zhambra)
 >> - [Ronagan - Go of Thieves and Shadows](https://github.com/LadyAly/Illarion-Wiki/wiki/Gods/#Ronagan)
 >> - [Moshran - God of Bones and Blood](https://github.com/LadyAly/Illarion-Wiki/wiki/Gods/#Moshran)
 
