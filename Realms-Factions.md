@@ -22,7 +22,7 @@ Preferred crafts
 - Glass blower 
 
 Missing crafts and resources 
-/ No food except fish
+/ No food 
 / No wood crafting
 
 Cadomyr’s colors are red / white.  
