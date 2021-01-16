@@ -1,7 +1,7 @@
 ### **Content**
 
 > 1. [Old Gods](https://github.com/LadyAly/Illarion-Wiki/wiki/Gods/#Old-Gods)
->> - [Ushara - Goddes of Earh](https://github.com/LadyAly/Illarion-Wiki/wiki/Gods/#Ushara)
+>> - [Ushara - Goddes of Earth](https://github.com/LadyAly/Illarion-Wiki/wiki/Gods/#Ushara)
 >> - [Brágon- God of Fire](https://github.com/LadyAly/Illarion-Wiki/wiki/Gods/#Brágon)
 >> - [Eldan- God of Spirit](https://github.com/LadyAly/Illarion-Wiki/wiki/Gods/#Eldan)
 >> - [Tanora - Goddes of Water](https://github.com/LadyAly/Illarion-Wiki/wiki/Gods/#Tanora)
