@@ -35,7 +35,7 @@ Human and lizards found the town ages ago
 
 ### **Galmair**
 
-![alt text] (https://illarion.org/shared/pics/factions/galmairShieldDirt150.png)
+![alt text](https://illarion.org/shared/pics/factions/galmairShieldDirt150.png)
 
 Mountain town in the north
 Town of money
@@ -62,7 +62,7 @@ Galmair’s first settlers have been dwaves and orcs
 
 ### **Runewick**
 
-![alt text] (https://illarion.org/shared/pics/factions/runewickShieldDirt150.png)
+![alt text](https://illarion.org/shared/pics/factions/runewickShieldDirt150.png)
 
 See town in the south east
 Town of knowledge
