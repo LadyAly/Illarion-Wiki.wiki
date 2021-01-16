@@ -1,5 +1,5 @@
 1. **What is Illarion**
-> 1. About the game
+> 1. [About the game](https://github.com/LadyAly/Illarion-Wiki/wiki/About-the-game)
 > 2. How to start?
 > 3. What does enforced RP mean?
 > 4. [Races](https://github.com/LadyAly/Illarion-Wiki/wiki/Races)
