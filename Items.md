@@ -1,8 +1,8 @@
-### **Ressources**
+# **Ressources**
 
-> 1. Wood
+> 1. ## Wood
 
-# apple wood
+### apple wood
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/logs_apple.png)
 harvest with a hatchet, some crafting uses, more information at NPC's or ask IG / Discord
 
