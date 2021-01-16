@@ -45,6 +45,9 @@
 
 ### Ores
 
+#### Iron Ore
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/eisenerz.png)
+
 ***
 
 ###  Raw Gems
