@@ -4,6 +4,10 @@
 > 3. [Raw Gems](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Raw-Gems)
 > 4. [Clay](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Clay)
 > 5. [Sand](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Sand)
+> 6. [Coal](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Coal)
+> 7. [Raw Stone](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Raw-Stone)
+> 8. [Raw Leather](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Raw-Leather)
+> 9. [Fur](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Fur)
 
 
 ### Wood
