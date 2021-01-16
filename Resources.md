@@ -19,6 +19,7 @@
 > 18. [Fish](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Fish)
 > 19. [Herbs](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Herbs)
 
+***
 
 ### Wood
 
