@@ -23,9 +23,16 @@
 
 ### Wood
 
-#### Apple Wood
+#### Apple Wood 
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/logs_apple.png)  
+#### Cherry Wood  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/logs_cherry.png)
+#### Conifer Wood 
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/logs_fir.png) 
+#### Naldor Wood
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/logs_naldor.png)
 
-![alt text](https://illarion.org/~devserver/items/src/main/resources/items/logs_apple.png)
+
 - **Gathering Skill:** Woodcutting  
 - **Tool:** Hatchet  
 - **Use:** Crafting Resource  
