@@ -88,10 +88,10 @@ The first buildings have been erected by halflings and elves.
 
 ### **The Hemp Necktie Inn**
 
-Tavern in the center of the region
-Location for freelancer and outlaws
-Everybody who wants to avoid paying taxes and don’t need the shelter of a town is welcome.
-There don’t exist any government but Borgate fills your mug for money as often as you want.
+Tavern in the center of the region  
+Location for freelancer and outlaws  
+Everybody who wants to avoid paying taxes and don’t need the shelter of a town is welcome.  
+There don’t exist any government but Borgate fills your mug for money as often as you want.  
 There also exist at second floor a Hospital, because the Inn serves as home of the Druids of the eternal Grove.
 
 Advantages
