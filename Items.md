@@ -42,6 +42,3 @@ harvest, eatable, used in cooking recipes
 
 
 
-### apple wood boards
-![alt text](https://illarion.org/~devserver/items/src/main/resources/items/boards_apple.png)
-crafting item, made from apple wood
