@@ -20,7 +20,7 @@ harvest with a hatchet, some crafting uses, more information at NPC's or ask IG 
 
 ***
 
-> 5. ###  Coal, raw Stone
+> 5. ###  Coal, Raw Stone
 
 ***
 
@@ -28,7 +28,7 @@ harvest with a hatchet, some crafting uses, more information at NPC's or ask IG 
 
 ***
 
-> 7. ### Honey, Milk, Wax, Eggs, 
+> 7. ### Honey, Milk, Eggs
 
 ***
 
