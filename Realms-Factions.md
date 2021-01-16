@@ -15,21 +15,25 @@ Earls, barones and knights should feel well settled here.
 Ruled by her majesty Queen Rosaline Edwards.  
 
 Supported Crafts
-
-- Fisher
-- Sand Digger
-- Fine Smith
+- Tailoring
+- Digger
 - Gem Cutter
+- Weapon Smith
+- Fine Smith
+- Armour Smith
 - Glass Blower 
+- Pottery
+- Alchemy
 
-Missing crafts and resources
-   
+Missing crafts and resources   
 / No food  
 / No wood crafting  
 
-Cadomyr’s colors are red / white.  
-The emblem shows a horned lion.  
-Humans and lizards founded the town ages ago.  
+Cadomyr’s colors are red / white.
+
+The emblem shows a horned lion.
+
+Humans and lizards founded the town ages ago.
 
 ***
 
@@ -45,11 +49,13 @@ Ruled by Don Vallerio Guillamo
 Supported Crafts
 - Blacksmith
 - Fine Smith
-- Armor
+- Armor Smith
 - Mining
 - Stone Mason
 - Brickworks
 - Candle Maker
+- Farning and food production
+- Alchemy
 
 Missing crafts and resources
 / No tailoring
@@ -75,7 +81,8 @@ Preferred crafts
 - Farming and food production
 - Wood processing
 - Tailor
-- Candle maker
+- Candle Maker
+- Alchemy
 
 Missing crafts and resources
 / No forge
