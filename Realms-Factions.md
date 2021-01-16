@@ -9,25 +9,27 @@
 ### **Cadomyr**
 ![alt text](https://illarion.org/shared/pics/factions/cadomyrShieldDirt150.png)
 
-Desert stronghold in the southwest.      
-Town of honor and knights.       
-Earls, barones and knights should feel well settled here.        
-Ruled by her majesty Queen Rosaline Edwards.      
+Desert stronghold in the southwest.  
+Town of honor and knights.  
+Earls, barones and knights should feel well settled here.  
+Ruled by her majesty Queen Rosaline Edwards.  
 
-Preferred crafts
+Supported Crafts
 - Fisher
-- Sand digger
-- Gold smith
-- Gem cutter
-- Glass blower 
+- Sand Digger
+- Fine Smith
+- Gem Cutter
+- Glass Blower 
 
-Missing crafts and resources   
-/ No food   
-/ No wood crafting  
+Missing crafts and resources 
+/ No food except fish
+/ No wood crafting
 
-Cadomyr’s colors are red / white.  
-The emblem shows a horned lion.  
-Human and lizards found the town ages ago
+Cadomyr’s colors are red / white.
+
+The emblem shows a horned lion.
+
+Humans and lizards founded the town ages ago.
 
 ***
 
@@ -35,25 +37,27 @@ Human and lizards found the town ages ago
 
 ![alt text](https://illarion.org/shared/pics/factions/galmairShieldDirt150.png)
 
-Mountain town in the north  
-Town of money  
-Smiths, merchants and miner prefer these settlement  
-Ruled by Don Vallerio Guillamo  
+Mountain town in the north.  
+Town of money.  
+Smiths, merchants and miners prefer these settlement.  
+Ruled by Don Vallerio Guillamo
 
-Preferred crafts
+Supported Crafts
 - Blacksmith
+- Fine Smith
+- Armor
 - Mining
-- Stone mason
+- Stone Mason
 - Brickworks
-- Candle maker
+- Candle Maker
 
 Missing crafts and resources
-/ No tailor
+/ No tailoring
 / No sand
 
 Galmair’s colors are black / yellow.  
 The emblem shows a winged pig.  
-Galmair’s first settlers have been dwaves and orcs  
+Galmair’s first settlers have been dwaves and orcs.  
 
 
 ***
@@ -86,10 +90,10 @@ The first buildings have been erected by halflings and elves.
 
 ### **The Hemp Necktie Inn**
 
-Tavern in the center of the region  
-Location for freelancer and outlaws  
-Everybody who wants to avoid paying taxes and don’t need the shelter of a town is welcome.  
-There don’t exist any government but Borgate fills your mug for money as often as you want.  
+Tavern in the center of the region
+Location for freelancer and outlaws
+Everybody who wants to avoid paying taxes and don’t need the shelter of a town is welcome.
+There don’t exist any government but Borgate fills your mug for money as often as you want.
 There also exist at second floor a Hospital, because the Inn serves as home of the Druids of the eternal Grove.
 
 Advantages
