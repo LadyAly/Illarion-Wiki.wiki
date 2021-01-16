@@ -88,10 +88,17 @@ Most Zelphia believers are Lizards, sailors, or even elves. Many healers pray to
 
 ***
 
-#### Findari
+### Findari
 
-Text
+**Element:**	Air  
 
+**Personality:**	wise, quiet, creative, friendly, kind  
+
+**Figure:**	dressed mostly in light blue, blond-haired; appears as an ageless and quiet woman, sometimes as a dancer  
+
+**Likes/Dislikes:**	likes music and fine arts  
+
+**Followers:**	Findari's believers were always few, since she did never care much about temples and being worshipped. It is said that she still chooses some rare followers by herself, who then become visionairs or wandering prophets, or even great bards and artists.
 ***
 
 ### **Young Gods**
