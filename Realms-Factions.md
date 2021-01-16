@@ -42,8 +42,7 @@ Humans and lizards founded the town ages ago.
 
 ***
 
-### **Galmair**
-
+### **Galmair - Realm of Prosperity and Wealth**
 ![alt text](https://illarion.org/shared/pics/factions/galmairShieldDirt150.png)
 
 Mountain town in the north.  
@@ -57,6 +56,7 @@ Patron Gods:
 > - Nargùn
 
 Supported Crafts
+
 - Blacksmith
 - Fine Smith
 - Armor Smith
@@ -71,6 +71,7 @@ Supported Crafts
 - Alchemy
 
 Missing crafts and resources
+
 / No tailoring  
 / No Digging
 
