@@ -31,6 +31,8 @@
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/logs_fir.png) 
 #### Naldor Wood
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/logs_naldor.png)
+#### Heartwood  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/heartwood.png)
 
 
 - **Gathering Skill:** Woodcutting  
