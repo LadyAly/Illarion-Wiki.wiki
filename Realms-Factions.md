@@ -21,9 +21,9 @@ Preferred crafts
 - Gem cutter
 - Glass blower 
 
-Missing crafts and resources 
-/ No food 
-/ No wood crafting
+Missing crafts and resources   
+/ No food   
+/ No wood crafting  
 
 Cadomyr’s colors are red / white.  
 The emblem shows a horned lion.  
