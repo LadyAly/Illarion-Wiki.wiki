@@ -1,4 +1,3 @@
-# **Ressources**
 
 > 1. ###  Wood
 
