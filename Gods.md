@@ -21,9 +21,9 @@
 
 ***
 
-### **Old Gods**
+## **Old Gods**
 
-#### Ushara
+### Ushara
 
 **Element:**	Earth 
  
@@ -38,7 +38,7 @@
 
 ***
 
-#### Brágon
+### Brágon
 
 **Element:**	Fire  
 
@@ -55,9 +55,20 @@
 ***
 
 
-#### Eldan
+### Eldan
 
-Text
+**Element:**	Spirit  
+
+**Personality:**	wise, quiet, pensive, ivory-tower  
+
+**Figure:**	appears as a mage, scholar, sometimes as a beggar or drunken philosopher; carries a wooden pole-staff  
+
+**Likes/Dislikes:**	dislikes the big cities or large crowds, preferes solitude but seldom can be found in remote inns  
+
+**Followers:**	Eldan has never been active amongst mortals. Very few people pray to him. But since he was never heard or seen in public, no one knows 
+                how to identify him. His few „believers“ do not talk much about him, and there are many rumors that he still wanders around in Illarion 
+                in disguise. People who follow him are often hermits, or people who love drinks and long philosophical talks – all claim to have met him 
+                personally, and instead of praying, they talk or discuss with empty places.
 
 ***
 
