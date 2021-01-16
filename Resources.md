@@ -2,12 +2,13 @@
 > 1. [Wood](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Wood)
 > 2. [Ores](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Wood)
 > 3. [Raw Gems](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Raw-Gems)
-> 4. [Clay, Sand](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Clay-&-Sand)
+> 4. [Clay](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Clay)
+> 5. [Sand](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Sand)
 
 
 ### Wood
 
-apple wood
+#### Apple Wood
 
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/logs_apple.png)
 harvest with a hatchet, some crafting uses, more information at NPC's or ask IG / Discord
@@ -22,19 +23,47 @@ harvest with a hatchet, some crafting uses, more information at NPC's or ask IG 
 
 ***
 
-### Clay & Sand
+### Clay
 
 ***
 
-###  Coal, Raw Stone
+### Sand
 
 ***
 
-###  Raw Leather, Fur, Wool, Silk
+###  Coal
 
 ***
 
-### Honey, Milk, Eggs
+### Raw Stone
+
+***
+
+### Raw Leather
+
+***
+
+### Fur
+
+***
+
+### Wool
+
+***
+
+### Silk
+
+***
+
+### Honey
+
+*** 
+
+### Milk
+
+***
+
+### Eggs
 
 ***
 
