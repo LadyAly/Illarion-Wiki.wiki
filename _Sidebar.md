@@ -18,6 +18,7 @@
 > 3. Gathering Skills
 > 4. Crafting Skills
 > 5. Magical Skills
+> 6. Music Skills
 
 5. **Resource Gathering**
 > 1. Miner
