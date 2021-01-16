@@ -32,6 +32,7 @@ harvest with a hatchet, some crafting uses, more information at NPC's or ask IG 
 > 7. ### Honey, Milk, Wax, Eggs, Veggetables, Fruits, Meat, Fish
 
 apple
+
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/apple.png)
 harvest, eatable, used in cooking recipes
 
