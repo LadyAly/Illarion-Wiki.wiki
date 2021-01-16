@@ -10,8 +10,11 @@
 
 #### Apple Wood
 
-![alt text](https://illarion.org/~devserver/items/src/main/resources/items/logs_apple.png)  
-- Gathering Skill: Woodcutting  - Tool: Hatchet  - Use: Crafting Resource  - More information: at NPC's or ask IG / Discord
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/logs_apple.png)
+- Gathering Skill: Woodcutting
+- Tool: Hatchet
+- Use: Crafting Resource
+- More information: at NPC's or ask IG / Discord
 
 ***
 
