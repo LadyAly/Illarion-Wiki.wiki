@@ -52,15 +52,17 @@
 
 9. **Items**
 > 1.  Resources
-> 2.  Crafting material
+> 2.  Crafting Material
 > 3.  Tools
 > 4.  Instruments
 > 5.  Jewellry
 > 6.  Armour
+> 7. Weapons
+> 8. Drinks
 > 7.  Cooked Food
 > 8.  Raw Food
 > 9.  Light sources
 > 10. Magic Gems
 > 11. Glyphs / Shards
-> 12. Elementals
+> 12. Pure Elements
 > 13. Others
