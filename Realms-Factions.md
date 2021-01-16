@@ -15,21 +15,21 @@ Earls, barones and knights should feel well settled here.
 Ruled by her majesty Queen Rosaline Edwards.  
 
 Supported Crafts
+
 - Fisher
 - Sand Digger
 - Fine Smith
 - Gem Cutter
 - Glass Blower 
 
-Missing crafts and resources   
+Missing crafts and resources
+   
 / No food  
 / No wood crafting  
 
-Cadomyr’s colors are red / white.
-
-The emblem shows a horned lion.
-
-Humans and lizards founded the town ages ago.
+Cadomyr’s colors are red / white.  
+The emblem shows a horned lion.  
+Humans and lizards founded the town ages ago.  
 
 ***
 
