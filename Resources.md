@@ -79,7 +79,7 @@
 #### Apple
 
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/apple.png)
-- **Harvest:** Apple Tree
+- **Harvestable**
 - **Tool:** None 
 - **Use:** Eatable, Part of cooking recipies  
 - **More information:** at NPC's or ask IG / Discord
