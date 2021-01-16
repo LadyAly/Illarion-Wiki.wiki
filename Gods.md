@@ -117,21 +117,46 @@
 
 ***
 
-#### Elara
+### Elara
 
-Text
+**Prayed to for:** Gaining knowledge, learning, justice  
+
+**Personality:** Wise, calm. Prefers the life of a hermit.  
+
+**Figure:** Appears as tall, ageless female, sometimes wears books or scrolls.  
+
+**Likes/Dislikes:** Rejects wealth or any other kind of transitory values, it is said that she has appeared in disguise to give insight to those in need or dedicated to a task. Dislikes big crouds and spontaneous and crude actions.   
+
+**Followers:** Her followers believe in the power of wisdom. They believe that everything matches a great plan, no matter what people do. The Goddess helps them with ideas and granting a better understanding. Some of these people are praying to be told great secrets.
+Most followers of Elara are scholars, healers, druids, mages or hermits. They believe that when they die, their gained knowledge will be written on scrolls, and they will have to answer the three great questions : The reason for greed, the reason for violence, and the reason for suffering. Most followers who claim to have come close to a suiting answer, have become very pieceful, righteous, pensive persons.
 
 ***
 
-#### Adron
+### Adron
 
-Text
+**Prayed to for:** House God of all taverns and inns. For a good wine season, or simply when the wine bottle is dried out.  
+
+**Personality:** Impulsive and sometimes aggressive, much hidden knowledge, doesn't care for tomorrow, can be melancholic  
+
+**Figure:** Appears as green or brown dressed young, attractive man or as ragged old drunken beggar with a big clay bottle that never runs out of wine.  
+
+**Likes/Dislikes:** Loves celebrations and wine. Likes to speak out his mind no matter what.  
+
+**Followers:** Adron's followers are mostly tavernkeepers or wine growers, praying for a good season and a full tavern (and enough wine). Also the younger generations of different races are attracted by Adron. His nonchalant way of life, his often youthful appearance and blunt approach to problems mirrows best their character, but many of them change their believe reaching adulthood. Some bards pray to Adron too. They believe that when they die, there will be a big party – or orgy – that lasts forever, and the really bad or evil ones will be condemmned to be servants until they are enlightened.
 
 ***
 
-#### Oldra
+### Oldra
 
-Text
+**Prayed to for** Growth of grain and food, birth of children, healing, protection and advice  
+
+**Personality:** Mother figure, wise and helpful, good-natured. Often helps women.  
+
+**Figure:** Appears as a blue dressed, stout and elder woman. Often portrayed as the so called Bradamen-tree, known for its longevity.  
+
+**Likes/Dislikes:** Dislikes greedy and selfish persons; especially likes gardens, arable land and domestic animals, but also protects other kinds of living beings. Prefers good meals.  
+
+**Followers:** Oldra's followers, as the followers of Ushara in the former times, are cooks, peasants and many halflings. They believe in the „All-Mother“ Oldra, the one who blesses the gardens, fields and domestic animals, newborn children, bearing mothers and birth itself. Most of her priests are female, who serve the Goddess from early years on into high age. They think that when they die, they will be brought to a big garden gate. Oldra stands at this gate, welcomes them, and if they have been good, they can enjoy the wonders of the never ending garden, and meet old and new friends in it – if not, they are allowed a rest, and send back to be reborn with a new name to make a good sense of their life.
 
 ***
 
