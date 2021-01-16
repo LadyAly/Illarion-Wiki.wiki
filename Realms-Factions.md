@@ -37,10 +37,10 @@ Human and lizards found the town ages ago
 
 ![alt text](https://illarion.org/shared/pics/factions/galmairShieldDirt150.png)
 
-Mountain town in the north
-Town of money
-Smiths, merchants and miner prefer these settlement
-Ruled by Don Vallerio Guillamo
+Mountain town in the north  
+Town of money  
+Smiths, merchants and miner prefer these settlement  
+Ruled by Don Vallerio Guillamo  
 
 Preferred crafts
 - Blacksmith
