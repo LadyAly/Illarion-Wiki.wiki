@@ -77,13 +77,12 @@ Missing crafts and resources
 
 Galmair’s colors are black / yellow.  
 The emblem shows a winged pig.  
-Galmair’s first settlers have been dwaves and orcs.  
+Galmair’s first settlers have been dwarves and orcs.  
 
 
 ***
 
-### **Runewick**
-
+### **Runewick - Realm of Wisdom and Magic**
 ![alt text](https://illarion.org/shared/pics/factions/runewickShieldDirt150.png)
 
 See town in the south east.  
@@ -97,6 +96,7 @@ Patron Gods:
 > - Oldra
 
 Supported Crafts
+
 - Farming and food production
 - Wood Cutter
 - Carpenter
@@ -106,6 +106,7 @@ Supported Crafts
 - Alchemy
 
 Missing crafts and resources
+
 / No Mines  
 / No Smithing  
 / No Gem Cutting  
