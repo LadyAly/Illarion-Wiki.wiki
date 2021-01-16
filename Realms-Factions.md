@@ -131,7 +131,7 @@ Advantages
 Supported Craft:
 - Brewing
 
-Disadvantage 
+Disadvantage   
 / No magic gems 
 
 ***
