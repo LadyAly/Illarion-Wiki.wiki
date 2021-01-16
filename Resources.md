@@ -8,6 +8,16 @@
 > 7. [Raw Stone](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Raw-Stone)
 > 8. [Raw Leather](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Raw-Leather)
 > 9. [Fur](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Fur)
+> 10. [Wool](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Wool)
+> 11. [Silk](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Silk)
+> 12. [Honey](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Honey)
+> 13. [Milk](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Milk)
+> 14. [Eggs](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Eggs)
+> 15. [Crops](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Crops)
+> 16. [Fruits](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Fruits)
+> 17. [Meat](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Meat)
+> 18. [Fish](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Fish)
+> 19. [Herbs](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Herbs)
 
 
 ### Wood
@@ -74,7 +84,7 @@
 
 ***
 
-### Veggetables 
+### Crops
 
 ***
 
