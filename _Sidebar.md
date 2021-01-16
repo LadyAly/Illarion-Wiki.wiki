@@ -1,22 +1,24 @@
 1. **What is Illarion**
-> 1. How to start?
-> 2. What does enforced RP mean?
-> 3. Professions
+> 1. About the game
+> 2. How to start?
+> 3. What does enforced RP mean?
 > 4. Races
 > 5. Realms/Factions
 > 6. Gods
 > 7. Map
 
-2. **Attribute guide**
+2. **Professions""
 
-3. **Skills**
+3. **Attribute Guide**
+
+4. **Skills**
 > 1. Armour Skills
 > 2. Weapon Skills
 > 3. Gathering Skills
 > 4. Crafting Skills
 > 5. Magical Skills
 
-4. **Resource Gathering**
+5. **Resource Gathering**
 > 1. Miner
 > 2. Woodcutter
 > 3. Digger
@@ -26,7 +28,7 @@
 > 8. Herbalist
 > 9. Collector
 
-5. **Crafting**
+6. **Crafting**
 > 1.  Blacksmith
 > 2.  Fine Smith
 > 3.  Armour Smith
@@ -40,13 +42,13 @@
 > 11. Candle Maker
 > 12. Enchanting of Jewels
 
-6. **Treasures**
+7. **Treasures**
 > 1. Treasure Maps
 > 2. How to find a  treasure
 
-7. **Magic Gems**
+8. **Magic Gems**
 
-8. **Items**
+9. **Items**
 > 1.  Resources
 > 2.  Crafting material
 > 3.  Tools
