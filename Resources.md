@@ -58,6 +58,11 @@
 #### Silver Ore  
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/silver_ore.png)  
 
+- **Gathering Skill:** Mining
+- **Tool:** Pick-axe
+- **Use:** Crafting Resource
+- **More information:** at NPC's or ask IG / Discord
+
 ***
 
 ###  Raw Gems
