@@ -14,6 +14,11 @@ Town of honor and knights.
 Earls, barones and knights should feel well settled here.  
 Ruled by her majesty Queen Rosaline Edwards.  
 
+Patron Gods:
+> - Malachin
+> - Zhambra
+> - Sirani
+
 Supported Crafts
 - Tailor
 - Digger
@@ -47,6 +52,11 @@ Town of money.
 Smiths, merchants and miners prefer these settlement.  
 Ruled by Don Vallerio Guillamo
 
+Patron Gods:
+> - Irmoron
+> - Ronagan
+> - Nargùn
+
 Supported Crafts
 - Blacksmith
 - Fine Smith
@@ -76,10 +86,15 @@ Galmair’s first settlers have been dwaves and orcs.
 
 ![alt text](https://illarion.org/shared/pics/factions/runewickShieldDirt150.png)
 
-See town in the south east
-Town of knowledge
-Scholars and there students found enough libraries around.
-Ruled by Archmage Elvaine Morgan
+See town in the south east.  
+Town of knowledge.  
+Scholars and there students found enough libraries around.  
+Ruled by Archmage Elvaine Morgan.  
+
+Patron Gods:
+> - Elara
+> - Adron
+> - Oldra
 
 Supported Crafts
 - Farming and food production
@@ -92,8 +107,8 @@ Supported Crafts
 
 Missing crafts and resources
 / No Mines  
-/ No Smithing
-/ No Gem Cutting
+/ No Smithing  
+/ No Gem Cutting  
 
 Runewick’s colors are blue / silver.  
 The emblem shows a double headed eagle.  
@@ -103,16 +118,16 @@ The first buildings have been erected by halflings and elves.
 
 ### **The Hemp Necktie Inn**
 
-Tavern in the center of the region
-Location for freelancer and outlaws
-Everybody who wants to avoid paying taxes and don’t need the shelter of a town is welcome.
-There don’t exist any government but Borgate fills your mug for money as often as you want.
-There also exist at second floor a Hospital, because the Inn serves as home of the Druids of the eternal Grove.
+Tavern in the center of the region.  
+Location for freelancers and outlaws.
+Everybody who wants to avoid paying taxes and doesn’t need the shelter of a town is welcome.
+There doesn’t exist any government but Borgate fills your mug for money as often as you want.
+There also exist a  hospital at the second floor, because the Inn serves as home of the Druids of the eternal Grove.
 
 Advantages
 - No tax 
 
-Preferred Craft
+Supported Craft:
 - Brewing
 
 Disadvantage 
