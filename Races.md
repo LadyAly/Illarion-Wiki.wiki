@@ -17,8 +17,19 @@ Text
 Text
 
 ***
+### **Halflings**
+
+Text  
+
+***
 
 ### **Humans**
+
+Text
+
+***  
+
+### **Lizards**  
 
 Text
 
