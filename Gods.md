@@ -128,7 +128,7 @@
 **Likes/Dislikes:** Rejects wealth or any other kind of transitory values, it is said that she has appeared in disguise to give insight to those in need or dedicated to a task. Dislikes big crouds and spontaneous and crude actions.   
 
 **Followers:** Her followers believe in the power of wisdom. They believe that everything matches a great plan, no matter what people do. The Goddess helps them with ideas and granting a better understanding. Some of these people are praying to be told great secrets.
-Most followers of Elara are scholars, healers, druids, mages or hermits. They believe that when they die, their gained knowledge will be written on scrolls, and they will have to answer the three great questions : The reason for greed, the reason for violence, and the reason for suffering. Most followers who claim to have come close to a suiting answer, have become very pieceful, righteous, pensive persons.
+Most followers of Elara are scholars, healers, druids, mages or hermits. 
 
 ***
 
@@ -142,7 +142,7 @@ Most followers of Elara are scholars, healers, druids, mages or hermits. They be
 
 **Likes/Dislikes:** Loves celebrations and wine. Likes to speak out his mind no matter what.  
 
-**Followers:** Adron's followers are mostly tavernkeepers or wine growers, praying for a good season and a full tavern (and enough wine). Also the younger generations of different races are attracted by Adron. His nonchalant way of life, his often youthful appearance and blunt approach to problems mirrows best their character, but many of them change their believe reaching adulthood. Some bards pray to Adron too. They believe that when they die, there will be a big party – or orgy – that lasts forever, and the really bad or evil ones will be condemmned to be servants until they are enlightened.
+**Followers:** Adron's followers are mostly tavernkeepers or wine growers, praying for a good season and a full tavern (and enough wine). Also the younger generations of different races are attracted by Adron. His nonchalant way of life, his often youthful appearance and blunt approach to problems mirrows best their character, but many of them change their believe reaching adulthood. Some bards pray to Adron too. 
 
 ***
 
@@ -156,7 +156,7 @@ Most followers of Elara are scholars, healers, druids, mages or hermits. They be
 
 **Likes/Dislikes:** Dislikes greedy and selfish persons; especially likes gardens, arable land and domestic animals, but also protects other kinds of living beings. Prefers good meals.  
 
-**Followers:** Oldra's followers, as the followers of Ushara in the former times, are cooks, peasants and many halflings. They believe in the „All-Mother“ Oldra, the one who blesses the gardens, fields and domestic animals, newborn children, bearing mothers and birth itself. Most of her priests are female, who serve the Goddess from early years on into high age. They think that when they die, they will be brought to a big garden gate. Oldra stands at this gate, welcomes them, and if they have been good, they can enjoy the wonders of the never ending garden, and meet old and new friends in it – if not, they are allowed a rest, and send back to be reborn with a new name to make a good sense of their life.
+**Followers:** Oldra's followers, as the followers of Ushara in the former times, are cooks, peasants and many halflings. They believe in the „All-Mother“ Oldra, the one who blesses the gardens, fields and domestic animals, newborn children, bearing mothers and birth itself. Most of her priests are female, who serve the Goddess from early years on into high age. 
 
 ***
 
@@ -170,8 +170,7 @@ Most followers of Elara are scholars, healers, druids, mages or hermits. They be
 
 **Likes/Dislikes:** Likes Balance and justice. Does not care much about the living.  
 
-**Followers:** There are not many followers of Cherga. Cherga is the one who collects the dead ones, and brings them to the realms they belong to. Some people pray to her to give them forbidden knowledge and power over the undead, some (good) people to give eternal rest to the restless, others to use the undead for a purpose. Many necromancers are followers of Cherga, but many fortune tellers, too. Cherga does not care what the mortals do with the knowledge, and most of this knowledge has a high price. Followers of Cherga believe that when they die, they can choose to live on as a lich or skeleton, or serve Cheerga in helping to direct the souls of the dead to their destination places, until they themselves will be reborn to be allowed to start a new life. Most people who follow Cherga simply want to gain immortality.
-
+**Followers:** There are not many followers of Cherga. Cherga is the one who collects the dead ones, and brings them to the realms they belong to. Some people pray to her to give them forbidden knowledge and power over the undead, some (good) people to give eternal rest to the restless, others to use the undead for a purpose. Many necromancers are followers of Cherga, but many fortune tellers, too. Cherga does not care what the mortals do with the knowledge, and most of this knowledge has a high price. 
 ***
 
 ### Malachin
@@ -184,7 +183,7 @@ Most followers of Elara are scholars, healers, druids, mages or hermits. They be
 
 **Likes/Dislikes:** Likes the wild beauty of nature: the untouched forest, the desolated mountains, etc. Likes Law, justice and good manners. Dislikes cheaters.  
 
-**Followers:** Many follow the honorable Malachín. Soldiers and knights pray for protection in battles, hunters for a good hunt and protection while hunting, paladins for protection and a powerful fist against the evil. Some more honorable orc tribes pray to him to ensure food from hunts and protection in defending the tribe's territory. Followers of Malachín believe, that when they die in honor, they will be led to the door of a great castle / war tent, and there will be a big feast for them, and Malachín will ask them what they did in life. Then they can tell the story of their life, and if it is a honorable and true story, they are invited to sit with him at the table with the great heroes for that evening. The next morning, they will stand up in arms, and fight a honorable battle against Moshran's demons, and they will stand up in the evening when they fall. In the evenings, there will be feasts again, with listening to newcomer's stories, and much other talk. If a soldier shows much honor in these battles, he will be sent back to the world to assist righteous paladins or soldiers (sometimes known ones, or even orc shamans) in battle or as a spiritual mentor. Sometimes, a fighter or even a great hero will be sent back to be reborn to fulfill a righteous purpose in times when heroes are needed. Doom await those who are liars or have lived an unhonorable life and dare to face Malachín. They are denied to sit next to the God but instead their soul is condemned to wander the sphere between the worlds. Never to enter the realm of the undead nor to be reborn. Cherga is known to look out for those with her mercyless gaze to punish them in a way they deserve.
+**Followers:** Many follow the honorable Malachín. Soldiers and knights pray for protection in battles, hunters for a good hunt and protection while hunting, paladins for protection and a powerful fist against the evil. Some more honorable orc tribes pray to him to ensure food from hunts and protection in defending the tribe's territory.  Doom await those who are liars or have lived an unhonorable life and dare to face Malachín. They are denied to sit next to the God but instead their soul is condemned to wander the sphere between the worlds. Never to enter the realm of the undead nor to be reborn. Cherga is known to look out for those with her mercyless gaze to punish them in a way they deserve.
 
 ***
 
