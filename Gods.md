@@ -197,7 +197,7 @@ Most followers of Elara are scholars, healers, druids, mages or hermits.
 
 **Likes/Dislikes:** Likes law,justice, gold and riches, business and craftsmanship. Dislikes thieves. Seldom refuses a nice beer.  
 
-**Followers:** Most dwarves, businessmen and crafters, i.e. blacksmiths, pray to Irmorom. They believe that in life, they will be rewarded for their doings with riches and money, and they pray for enchantment of crafted things, for a good trade, riches, and things like this. When they die, they will be brought to a big mountain, with an entrance and the dead ones hailing them. They will be lead deep into that mountain, and there they must show Irmorom what they can make. If they do a good job, they will be rewarded with a very good life in great wealth. If not, they will be laughed at , and sent back to be reborn and learn more. If they impress the god, they will be granted some power too.
+**Followers:** Most dwarves, businessmen and crafters, i.e. blacksmiths, pray to Irmorom. 
 
 ***
 
@@ -211,7 +211,7 @@ Most followers of Elara are scholars, healers, druids, mages or hermits.
 
 **Likes/Dislikes:** Likes parties, love, fun, life itself, making friends. Dislikes rough or very selfish people. Dislikes the word "bitch" - can become very furious when someone uses it near her, or when insulted.  
 
-**Followers:** Many young females pray to her for advice in love or simple beauty tips. Most Sirani priests are good healers. Her followers believe in peace and harmony, and most of them don't like weapons or violence. In the Sirani temples, poor people are healed and given food, and a place to sleep, and work if they can. Some of those become Sirani priests. The followers believe that, when they die, Sirani will look into their heart, and then kiss them. If they have been good, they will awake in paradise. If not, and they regret their doings, they will be forgiven and enlightened by the Goddess kiss, and awake in paradise too. The evil ones who do not regret, will be „washed“ from their guilt by the kiss of the Goddess, and loose most of their knowledge – and will awake as a newborn, unguilty child.
+**Followers:** Many young females pray to her for advice in love or simple beauty tips. Most Sirani priests are good healers. 
 
 ***
 
@@ -225,7 +225,7 @@ Most followers of Elara are scholars, healers, druids, mages or hermits.
 
 **Likes/Dislikes:** Likes loyalty and friendships, honorable persons. Dislikes "dirty" behavior.  
 
-**Followers:** The followers of Zhambra are righteous and loyal, ones who believe in honor and law. They often try to rescue others, and fight against the evil. Zhambra is worshipped by nobles and knights, paladins, and many soldiers. They believe that when they die, the number of their friends are counted, and when they have one good friend or a loyal one(alive or dead), then Zhambra will take their hand and lead them to paradise. If they have no friend, then Zhambra will lead them to be reborn, and make friends. If they were bad people, and willingly betrayed others, Zhambra will throw an iron glove to their feet that they must pick up. It is told that many of those people stand in Zhambra's hall for a long time, not taking the glove in pure fear. If they pick up the glove, they must put it on, and a sword will appear in it. They will appear on an eternal battlefield until they die in honor. Then they are lead to the god's hall again, and if they have learned loyality, they will be either reborn to make friends, or if they already have some, led into paradise by the God.
+**Followers:** The followers of Zhambra are righteous and loyal, ones who believe in honor and law. They often try to rescue others, and fight against the evil. Zhambra is worshipped by nobles and knights, paladins, and many soldiers. 
 
 ***
 
@@ -239,7 +239,7 @@ Most followers of Elara are scholars, healers, druids, mages or hermits.
 
 **Likes/Dislikes:** Likes good jokes (plays jokes on those representing the authorities) and a "job" well done. Dislikes betrayal and any kind of authority or law abiding system.  
 
-**Followers:** Ronagan's followers are mostly poor people who grow up on the streets, and most become thiefs, spies or assassins. They believe that perhaps Ronagan will help them to steal and to protect them from the protectors of the rich, the authorities. When they die, they will have to break into Ronagan's Castle, and if they reach the main hall without being caught, they will enter paradise. If they are catched, they can try again. If they have much bad luck or no talent, Ronagan will give them a quest, mostly to help street children to learn how to become a thief.
+**Followers:** Ronagan's followers are mostly poor people who grow up on the streets, and most become thiefs, spies or assassins. 
 
 ***
 
@@ -253,6 +253,6 @@ Most followers of Elara are scholars, healers, druids, mages or hermits.
 
 **Likes/Dislikes:** Likes good battles, even with unfair methods. Expects unquestioned loyalty and living flesh as a sacrificial offering. Dislikes weaknesses of all kind.  
 
-**Followers:** Moshran is the „Blood God“ of several blood-thirsty orcish war tribes, who takes living sacrifices. His altairs are often drenched in blood. His followers are few, evil beings. Their rituals are always bloody. Sometimes, an evil orc shaman or warlord prays to Moshran, telling the other orcs of the tribe to sacrifice the God under another name. Moshran priests often hide their identities, because they will be attacked by the most righteous people. Evil necromancers call Moshran the „Bone Lord“, because he grants them knowledge and power – for a horrible price. Unlike the followers of Cherga, they are not satisfied with immortality – they want power in eternity. Moshran teaches the most worthy and powerful evil ones dark, ruthless and unholy rituals. When a Moshran follower dies, Moshran will count the numbers of that ones victims, and his effectivity. If the person was „worthy“ enough, he will perhaps be sent back as a powerful undead (most are slain by some powerful heroes), and if not, he enslaves the soul to do minor services. Some of these „servants“ have become powerful demon-like creatures over some time, and proved worthy to roam the world again, or have become Moshran's helpers. Amongst his helpers are always intrigues and plans to overthrow the ones in a higher position. The soul of those who fail Moshran is forfeit. It is said that he will brand them with his claws of death marking them as his alone. They may try to hide or seek protection, but to no avail. He doesn't search for them as time playes in his hands. Eventually they will stand in front of him and their soul will be tortured in eternity to give pleasure to the Blood God.
+**Followers:** Moshran is the „Blood God“ of several blood-thirsty orcish war tribes, who takes living sacrifices. His altairs are often drenched in blood. His followers are few, evil beings. Their rituals are always bloody. Sometimes, an evil orc shaman or warlord prays to Moshran, telling the other orcs of the tribe to sacrifice the God under another name. Moshran priests often hide their identities, because they will be attacked by the most righteous people. Evil necromancers call Moshran the „Bone Lord“, because he grants them knowledge and power – for a horrible price. Unlike the followers of Cherga, they are not satisfied with immortality – they want power in eternity. Moshran teaches the most worthy and powerful evil ones dark, ruthless and unholy rituals. 
 
 ***
