@@ -6,7 +6,9 @@
 
 ***
 
-### **Cadomyr -  Realm of Honour and Glory**
+### **Cadomyr**  
+
+**Realm of Honour and Glory**
 ![alt text](https://illarion.org/shared/pics/factions/cadomyrShieldDirt150.png)
 
 Desert stronghold in the southwest.  
