@@ -65,7 +65,17 @@
 
 ***
 
-###  Raw Gems
+###  Raw Gems  
+
+#### raw Amethyst  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/amethystroh.png)  
+
+#### raw Diamond  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/diamantroh.png) 
+ 
+
+
+
 
 ***
 
