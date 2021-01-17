@@ -6,9 +6,9 @@
 
 ***
 
-### **Cadomyr**  
+### **Cadomyr**
 
-***Realm of Honour and Glory***  
+**Realm of Honour and Glory**  
 
 ![alt text](https://illarion.org/shared/pics/factions/cadomyrShieldDirt150.png)
 
@@ -17,22 +17,23 @@ Town of honor and knights.
 Earls, barones and knights should feel well settled here.  
 Ruled by her majesty Queen Rosaline Edwards.  
 
-Patron Gods
+**Patron Gods**
 > - Malachin
 > - Zhambra
 > - Sirani
 
-Supported Crafts  
-- Tailor
-- Digger
-- Miner
-- Gem Cutter
-- Weapon Smith
-- Fine Smith
-- Armour Smith
-- Glass Blower 
-- Pottery
-- Alchemy
+**Supported Crafts**  
+> - Tailor
+> - Digger
+> - Miner
+> - Gem Cutter
+> - Blacksmith
+> - Fine Smith
+> - Armour Smith
+> - Glass Blower
+> - Brickworks
+> - Pottery
+> - Alchemy
 
 Missing crafts and resources
      
@@ -45,7 +46,10 @@ Humans founded the town ages ago.
 
 ***
 
-### **Galmair - Realm of Prosperity and Wealth**
+### **Galmair**
+
+**Realm of Prosperity and Wealth**
+
 ![alt text](https://illarion.org/shared/pics/factions/galmairShieldDirt150.png)
 
 Mountain town in the north.  
@@ -53,27 +57,27 @@ Town of money.
 Smiths, merchants and miners prefer these settlement.  
 Ruled by Don Vallerio Guillamo
 
-Patron Gods:
+**Patron Gods:**
 > - Irmoron
 > - Ronagan
 > - Nargùn
 
-Supported Crafts
+**Supported Crafts**
+> - Blacksmith
+> - Fine Smith
+> - Armor Smith
+> - Miner
+> - Stone Mason
+> - Brickworks
+> - Candle Maker
+> - Farming
+> - Cook
+> - Fishing
+> - Wood Cutter
+> - Carpenter
+> - Alchemy
 
-- Blacksmith
-- Fine Smith
-- Armor Smith
-- Miner
-- Stone Mason
-- Brickworks
-- Candle Maker
-- Farming and food production
-- Fishing
-- Wood Cutter
-- Carpenter
-- Alchemy
-
-Missing crafts and resources
+**Missing crafts and resources**
 
 / No tailoring  
 / No Digging
@@ -84,7 +88,10 @@ Galmair’s first settlers have been dwarves.
 
 ***
 
-### **Runewick - Realm of Wisdom and Magic**
+### **Runewick**
+
+**Realm of Wisdom and Magic**
+
 ![alt text](https://illarion.org/shared/pics/factions/runewickShieldDirt150.png)
 
 See town in the south east.  
@@ -92,20 +99,22 @@ Town of knowledge.
 Scholars and there students found enough libraries around.  
 Ruled by Archmage Elvaine Morgan.  
 
-Patron Gods:
+**Patron Gods:**
 > - Elara
 > - Adron
 > - Oldra
 
-Supported Crafts
+**Supported Crafts**
 
-- Farming and food production
-- Wood Cutter
-- Carpenter
-- Tailor
-- Glass Blower
-- Potter
-- Alchemy
+> - Farming
+> - Cook
+> - Wood Cutter
+> - Carpenter
+> - Tailor
+> - Digger
+> - Glass Blower
+> - Potter
+> - Alchemy
 
 Missing crafts and resources
 
