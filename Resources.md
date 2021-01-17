@@ -71,7 +71,21 @@
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/amethystroh.png)  
 
 #### raw Diamond  
-![alt text](https://illarion.org/~devserver/items/src/main/resources/items/diamantroh.png) 
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/diamantroh.png)  
+
+#### raw Emerald
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/smaragdroh.png) 
+
+#### raw Obsidian
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/blackstoneroh.png)  
+
+#### raw ruby  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/rubinroh.png) 
+
+#### raw topaz  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/topasroh.png) 
+
+
  
 
 
