@@ -105,7 +105,6 @@ Ruled by Archmage Elvaine Morgan.
 > - Oldra
 
 **Supported Crafts**
-
 > - Farming
 > - Cook
 > - Wood Cutter
@@ -116,7 +115,7 @@ Ruled by Archmage Elvaine Morgan.
 > - Potter
 > - Alchemy
 
-Missing crafts and resources
+**Missing crafts and resources**
 
 / No Mines  
 / No Smithing  
@@ -136,13 +135,13 @@ Everybody who wants to avoid paying taxes and doesn’t need the shelter of a to
 There doesn’t exist any government but Borgate fills your mug for money as often as you want.
 There also exist a  hospital at the second floor, because the Inn serves as home of the Druids of the eternal Grove.
 
-Advantages
+**Advantages**
 - No tax 
 
-Supported Craft:
-- Brewing
+**Supported Craft:**
+> - Brewing
 
-Disadvantage   
+**Disadvantage**  
 / No magic gems 
 
 ***
