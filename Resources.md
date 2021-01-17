@@ -83,13 +83,12 @@
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/rubinroh.png) 
 
 #### raw topaz  
-![alt text](https://illarion.org/~devserver/items/src/main/resources/items/topasroh.png) 
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/topasroh.png)  
 
-
- 
-
-
-
+- **Gathering Skill:** Mining
+- **Tool:** Pick-axe
+- **Use:** Crafting Resource
+- **More information:** at NPC's or ask IG / Discord 
 
 ***
 
