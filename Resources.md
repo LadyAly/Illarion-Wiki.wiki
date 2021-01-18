@@ -192,7 +192,7 @@
 
 - **Gathering Skill:** Husbandry
 - **Tool:**  none
-- **Use:** Crafting Resource
+- **Use:** Crafting Resource / Part of cooking recipies / 
 - **More information:** at NPC's or ask IG / Discord   
 
 
@@ -205,7 +205,7 @@
 
 - **Gathering Skill:** 
 - **Tool:**  
-- **Use:** Crafting Resource
+- **Use:** Part of cooking recipies
 - **More information:** at NPC's or ask IG / Discord
 
 
@@ -217,24 +217,50 @@
 
 - **Gathering Skill:** Husbandry
 - **Tool:**  none
-- **Use:** Crafting Resource
+- **Use:** Part of cooking recipies
 - **More information:** at NPC's or ask IG / Discord
 
 ***
 
 ### Crops
 
+#### Grain  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/getreide1.png)  ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/getreide2.png)  ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/getreide3.png)  
+
+- **Gathering Skill:** Farming
+- **Tool:**  Scythe
+- **Use:** raw part of cooking recipies
+- **More information:** at NPC's or ask IG / Discord
+
 ***
 
 ### Fruits 
 
 #### Apple
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/apple.png)  
+#### Banana
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/banane.png)  
+#### Blackberries  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze15.png) 	
+#### Cherries  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/kirschen.png)    
+#### Grapes  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/weintrauben.png)  
+#### Orange  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/Orange_1.png)  
+#### Strawberries 
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze19.png)
+#### Tangerine
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/mandarine.png) 
 
-![alt text](https://illarion.org/~devserver/items/src/main/resources/items/apple.png)
+
+
 - **Harvestable**
-- **Tool:** None 
-- **Use:** Eatable, Part of cooking recipies  
-- **More information:** at NPC's or ask IG / Discord
+- **Tool:** Sickle or none
+- **Use:** Eatable, Part of cooking or brewing recipies  
+- **More information:** at NPC's or ask IG / Discord  
+
+
 ***
 
 ### Meat
