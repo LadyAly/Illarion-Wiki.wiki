@@ -93,6 +93,7 @@
 ***
 
 ### Clay  
+
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/clay_raw.png)  
 
 - **Gathering Skill:** Digging
@@ -115,27 +116,75 @@
 
 ***
 
-###  Coal
+###  Coal  
+
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/coal.png)  
+
+- **Gathering Skill:** Mining
+- **Tool:** Pick-axe
+- **Use:** Crafting Resource
+- **More information:** at NPC's or ask IG / Discord
+
 
 ***
 
-### Raw Stone
+### Raw Stone  
+
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/rawstone.png)  
+
+- **Gathering Skill:** Mining
+- **Tool:** Pick-axe
+- **Use:** Crafting Resource
+- **More information:** at NPC's or ask IG / Discord
 
 ***
 
-### Raw Leather
+### Raw Leather  
+
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/fell.png)   
+
+- **Gathering Skill:** 
+- **Tool:**  
+- **Use:** Crafting Resource
+- **More information:** at NPC's or ask IG / Discord
 
 ***
 
-### Fur
+### Fur  
+
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/fur2.png) 
+
+- **Gathering Skill:** 
+- **Tool:**  
+- **Use:** Crafting Resource
+- **More information:** at NPC's or ask IG / Discord
+
 
 ***
 
 ### Wool
 
+#### Bale of Wool
+
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/wolle.png)  
+
+- **Gathering Skill:** 
+- **Tool:**  Scissor
+- **Use:** Crafting Resource
+- **More information:** at NPC's or ask IG / Discord
+
 ***
 
-### Silk
+### Silk  
+
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/silk.png) 
+
+- **Gathering Skill:** 
+- **Tool:**  
+- **Use:** Crafting Resource
+- **More information:** at NPC's or ask IG / Discord
+
+
 
 ***
 
