@@ -165,7 +165,6 @@
 ### Wool
 
 #### Bale of Wool
-
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/wolle.png)  
 
 - **Gathering Skill:** 
@@ -184,19 +183,42 @@
 - **Use:** Crafting Resource
 - **More information:** at NPC's or ask IG / Discord
 
-
-
 ***
 
-### Honey
+### Honey  
+
+#### Honeycomb  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/cereals.png)  
+
+- **Gathering Skill:** Husbandry
+- **Tool:**  none
+- **Use:** Crafting Resource
+- **More information:** at NPC's or ask IG / Discord   
+
 
 *** 
 
-### Milk
+### Milk  
+
+#### Bottle of Milk  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/potion4_white.png)
+
+- **Gathering Skill:** 
+- **Tool:**  
+- **Use:** Crafting Resource
+- **More information:** at NPC's or ask IG / Discord
+
 
 ***
 
 ### Eggs
+
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/white_egg.png)  
+
+- **Gathering Skill:** Husbandry
+- **Tool:**  none
+- **Use:** Crafting Resource
+- **More information:** at NPC's or ask IG / Discord
 
 ***
 
