@@ -92,11 +92,26 @@
 
 ***
 
-### Clay
+### Clay  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/clay_raw.png)  
+
+- **Gathering Skill:** Digging
+- **Tool:** Shovel
+- **Use:** Crafting Resource
+- **More information:** at NPC's or ask IG / Discord  
+
 
 ***
 
-### Sand
+### Sand  
+ 
+#### Coarse Sand
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/coarsesand.png) 
+
+- **Gathering Skill:** Digging
+- **Tool:** Shovel
+- **Use:** Crafting Resource
+- **More information:** at NPC's or ask IG / Discord
 
 ***
 
