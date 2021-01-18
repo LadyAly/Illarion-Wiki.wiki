@@ -240,19 +240,24 @@
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/apple.png)  
 #### Banana
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/banane.png)  
+#### Berries
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/berries.png)   
 #### Blackberries  
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze15.png) 	
 #### Cherries  
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/kirschen.png)    
 #### Grapes  
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/weintrauben.png)  
+#### Nuts
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/nuesse.png)   
 #### Orange  
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/Orange_1.png)  
+#### Red Elder  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze11.png)  
 #### Strawberries 
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze19.png)
 #### Tangerine
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/mandarine.png) 
-
 
 
 - **Harvestable**
