@@ -323,7 +323,7 @@
 - **Tool:**  Sickle
 - **Groth Stages:**
 
-![Tabacco Plant Stage 1](https://illarion.org/~devserver/items/src/main/resources/items/tabak_0.png)  ![Tabacco Plant Stage 2](https://illarion.org/~devserver/items/src/main/resources/items/tabak_1.png)  ![Tabacco Plant Stage 3](https://illarion.org/~devserver/items/src/main/resources/items/tabak_3.png)  
+![Tabacco Plant Stage ](https://illarion.org/~devserver/items/src/main/resources/items/tabak_0.png)  ![Tabacco Plant Stage 2](https://illarion.org/~devserver/items/src/main/resources/items/tabak_1.png)  ![Tabacco Plant Stage 3](https://illarion.org/~devserver/items/src/main/resources/items/tabak_2.png) ![Tabacco Plant Stage 4](https://illarion.org/~devserver/items/src/main/resources/items/tabak_3.png)  
 
 #### Tomato
 
