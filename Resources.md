@@ -282,7 +282,7 @@
 
 #### Hop
 
-![Hop](https://illarion.org/~devserver/items/src/main/resources/items/hop.png)
+![Hop](https://illarion.org/~devserver/items/src/main/resources/items/hopfen.png)
 
 - **Tool:**  Sickle
 - **Groth Stages:**
