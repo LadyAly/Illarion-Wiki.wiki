@@ -29,7 +29,7 @@
 - **Processed to:** Boards
 - **More information:** at NPC's or ask IG / Discord
 
-#### Apple Wood 
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/logs_apple.png)  **Apple Wood**
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/logs_apple.png)  
 #### Cherry Wood  
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/logs_cherry.png)
