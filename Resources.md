@@ -26,12 +26,14 @@
 - **Gathering Skill:** Woodcutting  
 - **Tool:** Hatchet  
 - **Use:** Crafting Resource  
-- **Processed to:** Boards
+- **Processed to:** Boards / Potash
 - **More information:** at NPC's or ask IG / Discord
 
 #### Apple Wood
 
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/logs_apple.png)  
+
+#### Bough
 
 #### Cherry Wood
 
@@ -252,44 +254,81 @@
 
 #### Carrots
 
-![](https://illarion.org/~devserver/items/src/main/resources/items/carrots.png)
+![Carrots](https://illarion.org/~devserver/items/src/main/resources/items/carrots.png)
 
 - **Tool:**  Sickle
-- **Groth Stages**
+- **Groth Stages;**
 
-![](https://illarion.org/~devserver/items/src/main/resources/items/carrot1.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/carott2.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/carott3.png) 
+![Carrot Plants 1](https://illarion.org/~devserver/items/src/main/resources/items/carrot1.png)  ![Carrot Plants 2](https://illarion.org/~devserver/items/src/main/resources/items/carott2.png)  ![Carrot Plants 3](https://illarion.org/~devserver/items/src/main/resources/items/carott3.png) 
 
 #### Cabbages
 
-![](https://illarion.org/~devserver/items/src/main/resources/items/kohl1.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/kohl2.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/kohl5.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/kohl3.png)
+![Cabbage](https://illarion.org/~devserver/items/src/main/resources/items/kohl3.png)
+
+- **Tool:**  Sickle
+- **Groth Stages:**
+
+![Cabbage Plant Stage 1](https://illarion.org/~devserver/items/src/main/resources/items/kohl1.png)  ![Cabbage Plant Stage 2](https://illarion.org/~devserver/items/src/main/resources/items/kohl2.png) ![Cabbage Plant Stage 3](https://illarion.org/~devserver/items/src/main/resources/items/kohl5.png)  
 
 #### Grain
 
-![alt text](https://illarion.org/~devserver/items/src/main/resources/items/getreide1.png)  ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/getreide2.png)  ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/getreide3.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/getreidebuendel.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/getreidekoerner.png)  
+![Bundle of Grain](https://illarion.org/~devserver/items/src/main/resources/items/getreidebuendel.png)  ![Grain](https://illarion.org/~devserver/items/src/main/resources/items/getreidekoerner.png)
+
+- **Tool:**  Scythe and Flail
+- **Processed to**: Flour
+- **Groth Stages:**
+
+![alt Grain Stage 1](https://illarion.org/~devserver/items/src/main/resources/items/getreide1.png)  ![alt Grain Stage 2](https://illarion.org/~devserver/items/src/main/resources/items/getreide2.png)  ![alt Grain Stage 3](https://illarion.org/~devserver/items/src/main/resources/items/getreide3.png)    
 
 #### Hop
+
+- **Tool:**  Sickle
+- **Groth Stages:**
 
 ![Hop Plant Stage 1](https://illarion.org/~devserver/items/src/main/resources/items/hop1.png)  ![Hop Plant Stage 2](https://illarion.org/~devserver/items/src/main/resources/items/hop2.png)  ![Hop Plant Stage 3](https://illarion.org/~devserver/items/src/main/resources/items/hop3.png)  ![Hop Plant Stage 4](https://illarion.org/~devserver/items/src/main/resources/items/hop4.png)
 
 #### Onion
 
-![](https://illarion.org/~devserver/items/src/main/resources/items/onionsseedling.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/onionsmedium.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/onionsripe.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/zwiebel.png)
+![Onion](https://illarion.org/~devserver/items/src/main/resources/items/zwiebel.png)
+
+- **Tool:**  Sickle
+- **Groth Stages:**
+
+![Onion Plant Stage 1](https://illarion.org/~devserver/items/src/main/resources/items/onionsseedling.png)  ![[Onion Plant Stage 2](https://illarion.org/~devserver/items/src/main/resources/items/onionsmedium.png)  ![[Onion Plant Stage 3](https://illarion.org/~devserver/items/src/main/resources/items/onionsripe.png) 
 
 #### Potato
 
-![](https://illarion.org/~devserver/items/src/main/resources/items/potato.png)
+![Potato](https://illarion.org/~devserver/items/src/main/resources/items/potato.png)
+
+- **Tool:**  Sickle
+- **Groth Stages:**
 
 #### Sugar Cane
 
-![](https://illarion.org/~devserver/items/src/main/resources/items/zuckerrohr_0.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/zuckerrohr_1.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/zuckerrohr_2.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/zuckerrohr.png)
+![Sugar Cane](https://illarion.org/~devserver/items/src/main/resources/items/zuckerrohr.png)
+
+- **Tool:**  Sickle
+- **Groth Stages:**
+
+![Sugar Cane Plant Stage 1](https://illarion.org/~devserver/items/src/main/resources/items/zuckerrohr_0.png)  ![Sugar Cane Plant Stage 2](https://illarion.org/~devserver/items/src/main/resources/items/zuckerrohr_1.png)  ![Sugar Cane Plant Stage 3](https://illarion.org/~devserver/items/src/main/resources/items/zuckerrohr_2.png)
 
 #### Tabacco
 
-![](https://illarion.org/~devserver/items/src/main/resources/items/tabak_0.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/tabak_1.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/tabak_0.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/tabak_3.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/tabak.png)
+![Tabacco](https://illarion.org/~devserver/items/src/main/resources/items/tabak.png)
+
+- **Tool:**  Sickle
+- **Groth Stages:**
+
+![Tabacco Plant Stage 1](https://illarion.org/~devserver/items/src/main/resources/items/tabak_0.png)  ![Tabacco Plant Stage 2](https://illarion.org/~devserver/items/src/main/resources/items/tabak_1.png)  ![Tabacco Plant Stage 3](https://illarion.org/~devserver/items/src/main/resources/items/tabak_0.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/tabak_3.png)  
 
 #### Tomato
 
-![](https://illarion.org/~devserver/items/src/main/resources/items/tomatoesseedling.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/tomatoesmedium.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/tomatoesripe.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/tomate.png)
+![Tomato](https://illarion.org/~devserver/items/src/main/resources/items/tomate.png)
+
+- **Tool:**  Sickle
+- **Groth Stages:**
+
+![Tomato Plant Stage 1](https://illarion.org/~devserver/items/src/main/resources/items/tomatoesseedling.png)  ![Tomato Plant Stage 2](https://illarion.org/~devserver/items/src/main/resources/items/tomatoesmedium.png)  ![Tomato Plant Stage 3](https://illarion.org/~devserver/items/src/main/resources/items/tomatoesripe.png)
 
 ***
 
