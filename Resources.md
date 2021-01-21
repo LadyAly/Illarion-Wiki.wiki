@@ -29,16 +29,15 @@
 - **Processed to:** Boards
 - **More information:** at NPC's or ask IG / Discord
 
-![alt text](https://illarion.org/~devserver/items/src/main/resources/items/logs_apple.png)  **Apple Wood**
-![alt text](https://illarion.org/~devserver/items/src/main/resources/items/logs_apple.png)  
-#### Cherry Wood  
-![alt text](https://illarion.org/~devserver/items/src/main/resources/items/logs_cherry.png)
-#### Conifer Wood 
-![alt text](https://illarion.org/~devserver/items/src/main/resources/items/logs_fir.png) 
-#### Heartwood  
-![alt text](https://illarion.org/~devserver/items/src/main/resources/items/heartwood.png) 
-#### Naldor Wood
-![alt text](https://illarion.org/~devserver/items/src/main/resources/items/logs_naldor.png)
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/logs_apple.png)  **Apple Wood**  
+
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/logs_cherry.png) **Cherry Wood**  
+
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/logs_fir.png) **Conifer Wood**  
+
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/heartwood.png) **Heartwood**  
+
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/logs_naldor.png) **Naldor Wood**  
 
 ***
 
