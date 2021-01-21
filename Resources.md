@@ -229,16 +229,21 @@
 
 #### Grain  
 
-![alt text](https://illarion.org/~devserver/items/src/main/resources/items/getreide1.png)  ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/getreide2.png)  ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/getreide3.png)  
-
 - **Gathering Skill:** Farming
 - **Tool:**  Scythe
 - **Use:** raw part of cooking recipies
-- **More information:** at NPC's or ask IG / Discord
+- **More information:** at NPC's or ask IG / Discord  
+
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/getreide1.png)  ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/getreide2.png)  ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/getreide3.png)  
 
 ***
 
 ### Fruits 
+
+- **Harvestable**
+- **Tool:** Sickle or none
+- **Use:** Eatable, Part of cooking or brewing recipies  
+- **More information:** at NPC's or ask IG / Discord  
 
 #### Apple
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/apple.png)  
@@ -262,13 +267,6 @@
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze19.png)
 #### Tangerine
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/mandarine.png) 
-
-
-- **Harvestable**
-- **Tool:** Sickle or none
-- **Use:** Eatable, Part of cooking or brewing recipies  
-- **More information:** at NPC's or ask IG / Discord  
-
 
 ***
 
