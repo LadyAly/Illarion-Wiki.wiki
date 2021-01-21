@@ -114,8 +114,8 @@
 
 - **Gathering Skill:** Digging
 - **Tool:** Shovel
-- **Processed to:** Sand
 - **Use:** Crafting Resource
+- **Processed to:** Sand
 - **More information:** at NPC's or ask IG / Discord 
 
 ***
@@ -217,7 +217,7 @@
 
 - **Gathering Skill:** Husbandry
 - **Tool:** Large Bottle 
-- **Use:** Part of cooking recipies
+- **Use:** Eatable, Part of cooking recipies
 - **More information:** at NPC's or ask IG / Discord
 
 
