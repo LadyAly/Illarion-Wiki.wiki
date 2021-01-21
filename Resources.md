@@ -72,35 +72,35 @@
 - **Use:** Crafting Resource
 - **More information:** at NPC's or ask IG / Discord 
 
-#### raw Amethyst  
+#### Raw Amethyst  
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/amethystroh.png)  
 
-#### raw Diamond  
+#### Raw Diamond  
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/diamantroh.png)  
 
-#### raw Emerald
+#### Raw Emerald
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/smaragdroh.png) 
 
-#### raw Obsidian
+#### Raw Obsidian
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/blackstoneroh.png)  
 
-#### raw ruby  
+#### Raw Ruby  
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/rubinroh.png) 
 
-#### raw topaz  
+#### Raw Topaz  
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/topasroh.png)  
 
 ***
 
 ### Clay  
 
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/clay_raw.png)  
+
 - **Gathering Skill:** Digging
 - **Tool:** Shovel
 - **Use:** Crafting Resource
 - **More information:** at NPC's or ask IG / Discord 
-
-![alt text](https://illarion.org/~devserver/items/src/main/resources/items/clay_raw.png)  
-
+ 
 ***
 
 ### Sand  
