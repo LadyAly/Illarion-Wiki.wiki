@@ -253,11 +253,11 @@
 
 #### Carrots
 
-https://illarion.org/~devserver/items/src/main/resources/items/carrot1.png  https://illarion.org/~devserver/items/src/main/resources/items/carott2.png  https://illarion.org/~devserver/items/src/main/resources/items/carott3.png  https://illarion.org/~devserver/items/src/main/resources/items/carrots.png
+![](https://illarion.org/~devserver/items/src/main/resources/items/carrot1.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/carott2.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/carott3.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/carrots.png)
 
 #### Cabbages
 
-https://illarion.org/~devserver/items/src/main/resources/items/kohl5.png
+![](https://illarion.org/~devserver/items/src/main/resources/items/kohl5.png)
 
 #### Grain
 
@@ -269,11 +269,11 @@ https://illarion.org/~devserver/items/src/main/resources/items/kohl5.png
 
 #### Potato
 
-https://illarion.org/~devserver/items/src/main/resources/items/potato.png
+![](https://illarion.org/~devserver/items/src/main/resources/items/potato.png)
 
 #### Sugar Cane
 
-https://illarion.org/~devserver/items/src/main/resources/items/zuckerrohr_0.png  https://illarion.org/~devserver/items/src/main/resources/items/zuckerrohr_1.png  https://illarion.org/~devserver/items/src/main/resources/items/zuckerrohr_2.png  https://illarion.org/~devserver/items/src/main/resources/items/zuckerrohr.png
+![](https://illarion.org/~devserver/items/src/main/resources/items/zuckerrohr_0.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/zuckerrohr_1.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/zuckerrohr_2.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/zuckerrohr.png)
 
 #### Tabacco
 
