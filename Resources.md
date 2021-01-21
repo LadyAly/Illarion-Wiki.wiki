@@ -21,7 +21,7 @@
 
 ***
 
-#### Wood
+### Wood
 
 - **Gathering Skill:** Woodcutting  
 - **Tool:** Hatchet  
