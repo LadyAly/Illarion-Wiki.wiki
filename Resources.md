@@ -21,7 +21,7 @@
 
 ***
 
-### Wood
+#### Wood
 
 - **Gathering Skill:** Woodcutting  
 - **Tool:** Hatchet  
@@ -29,23 +29,23 @@
 - **Processed to:** Boards
 - **More information:** at NPC's or ask IG / Discord
 
-### Apple Wood
+#### Apple Wood
 
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/logs_apple.png)  
 
-### Cherry Wood
+#### Cherry Wood
 
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/logs_cherry.png)  
 
-### Cornifer Wood  
+#### Cornifer Wood  
 
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/logs_fir.png) 
 
-## Heartwood
+#### Heartwood
 
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/heartwood.png) 
 
-### Naldor Wood  
+#### Naldor Wood  
 
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/logs_naldor.png)
 
