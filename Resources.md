@@ -175,7 +175,7 @@
 
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/fur2.png) 
 
-- **Gathering Skill: none  
+- **Gathering Skill:** none  
 - **Tool:** none  
 - **Use:** Crafting Resource
 - **More information:** at NPC's or ask IG / Discord
