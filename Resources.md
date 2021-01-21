@@ -267,7 +267,7 @@
 
 #### Onion
 
-![](https://illarion.org/~devserver/items/src/main/resources/items/onionsseedling.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/onionsmedium.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/onionsripe.png)
+![](https://illarion.org/~devserver/items/src/main/resources/items/onionsseedling.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/onionsmedium.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/onionsripe.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/zwiebel.png)
 
 #### Potato
 
@@ -283,7 +283,7 @@
 
 #### Tomato
 
-![](https://illarion.org/~devserver/items/src/main/resources/items/tomatoesseedling.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/tomatoesmedium.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/tomatoesripe.png)
+![](https://illarion.org/~devserver/items/src/main/resources/items/tomatoesseedling.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/tomatoesmedium.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/tomatoesripe.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/tomate.png)
 
 ***
 
