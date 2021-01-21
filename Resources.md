@@ -23,6 +23,11 @@
 
 ### Wood
 
+- **Gathering Skill:** Woodcutting  
+- **Tool:** Hatchet  
+- **Use:** Crafting Resource  
+- **More information:** at NPC's or ask IG / Discord
+
 #### Apple Wood 
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/logs_apple.png)  
 #### Cherry Wood  
@@ -34,14 +39,14 @@
 #### Naldor Wood
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/logs_naldor.png)
 
-- **Gathering Skill:** Woodcutting  
-- **Tool:** Hatchet  
-- **Use:** Crafting Resource  
-- **More information:** at NPC's or ask IG / Discord
-
 ***
 
 ### Ores  
+
+- **Gathering Skill:** Mining
+- **Tool:** Pick-axe
+- **Use:** Crafting Resource
+- **More information:** at NPC's or ask IG / Discord
 
 #### Copper Ore  
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/copper_ore.png)
@@ -58,14 +63,14 @@
 #### Silver Ore  
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/silver_ore.png)  
 
-- **Gathering Skill:** Mining
-- **Tool:** Pick-axe
-- **Use:** Crafting Resource
-- **More information:** at NPC's or ask IG / Discord
-
 ***
 
 ###  Raw Gems  
+
+- **Gathering Skill:** Mining
+- **Tool:** Pick-axe
+- **Use:** Crafting Resource
+- **More information:** at NPC's or ask IG / Discord 
 
 #### raw Amethyst  
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/amethystroh.png)  
@@ -85,34 +90,29 @@
 #### raw topaz  
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/topasroh.png)  
 
-- **Gathering Skill:** Mining
-- **Tool:** Pick-axe
-- **Use:** Crafting Resource
-- **More information:** at NPC's or ask IG / Discord 
-
 ***
 
 ### Clay  
 
-![alt text](https://illarion.org/~devserver/items/src/main/resources/items/clay_raw.png)  
-
 - **Gathering Skill:** Digging
 - **Tool:** Shovel
 - **Use:** Crafting Resource
-- **More information:** at NPC's or ask IG / Discord  
+- **More information:** at NPC's or ask IG / Discord 
 
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/clay_raw.png)  
 
 ***
 
 ### Sand  
  
 #### Coarse Sand
-![alt text](https://illarion.org/~devserver/items/src/main/resources/items/coarsesand.png) 
 
 - **Gathering Skill:** Digging
 - **Tool:** Shovel
 - **Use:** Crafting Resource
-- **More information:** at NPC's or ask IG / Discord
+- **More information:** at NPC's or ask IG / Discord 
+
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/coarsesand.png) 
 
 ***
 
