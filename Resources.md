@@ -282,6 +282,8 @@
 
 #### Hop
 
+![Hop](https://illarion.org/~devserver/items/src/main/resources/items/hop.png)
+
 - **Tool:**  Sickle
 - **Groth Stages:**
 
@@ -294,7 +296,7 @@
 - **Tool:**  Sickle
 - **Groth Stages:**
 
-![Onion Plant Stage 1](https://illarion.org/~devserver/items/src/main/resources/items/onionsseedling.png)  ![[Onion Plant Stage 2](https://illarion.org/~devserver/items/src/main/resources/items/onionsmedium.png)  ![[Onion Plant Stage 3](https://illarion.org/~devserver/items/src/main/resources/items/onionsripe.png) 
+![Onion Plant Stage 1](https://illarion.org/~devserver/items/src/main/resources/items/onionsseedling.png)  ![Onion Plant Stage 2](https://illarion.org/~devserver/items/src/main/resources/items/onionsmedium.png)  ![Onion Plant Stage 3](https://illarion.org/~devserver/items/src/main/resources/items/onionsripe.png) 
 
 #### Potato
 
