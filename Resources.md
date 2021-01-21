@@ -247,8 +247,7 @@
 
 - **Gathering Skill:** Farming
 - **Tool:**  Sickle, Scythe and Flail
-- **Use:** Raw part of cooking recipies / Brewing
-- **Processed to:** Flour
+- **Use:** Raw part of cooking recipies / Brewing / Dyes
 - **More information:** at NPC's or ask IG / Discord  
 
 #### Carrots
@@ -264,6 +263,8 @@
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/getreide1.png)  ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/getreide2.png)  ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/getreide3.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/getreidebuendel.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/getreidekoerner.png)  
 
 #### Hop
+
+![Hop Plant Stage 1](https://illarion.org/~devserver/items/src/main/resources/items/hop1.png)  ![Hop Plant Stage 2](https://illarion.org/~devserver/items/src/main/resources/items/hop2.png)  ![Hop Plant Stage 3](https://illarion.org/~devserver/items/src/main/resources/items/hop3.png)  ![Hop Plant Stage 4](https://illarion.org/~devserver/items/src/main/resources/items/hop4.png)
 
 #### Onion
 
