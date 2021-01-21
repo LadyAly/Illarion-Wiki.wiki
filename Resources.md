@@ -277,7 +277,7 @@
 
 #### Tabacco
 
-![](https://illarion.org/~devserver/items/src/main/resources/items/tabak_0.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/tabak_1.png  https://illarion.org/~devserver/items/src/main/resources/items/tabak_2.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/tabak_3.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/tabak.png)
+![](https://illarion.org/~devserver/items/src/main/resources/items/tabak_0.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/tabak_1.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/tabak_0.png)) ![](https://illarion.org/~devserver/items/src/main/resources/items/tabak_3.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/tabak.png)
 
 #### Tomato
 
