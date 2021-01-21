@@ -26,6 +26,7 @@
 - **Gathering Skill:** Woodcutting  
 - **Tool:** Hatchet  
 - **Use:** Crafting Resource  
+- **Processed to:** Boards
 - **More information:** at NPC's or ask IG / Discord
 
 #### Apple Wood 
@@ -46,6 +47,7 @@
 - **Gathering Skill:** Mining
 - **Tool:** Pick-axe
 - **Use:** Crafting Resource
+- - **Processed to:** Ingots
 - **More information:** at NPC's or ask IG / Discord
 
 #### Copper Ore  
@@ -70,6 +72,7 @@
 - **Gathering Skill:** Mining
 - **Tool:** Pick-axe
 - **Use:** Crafting Resource
+- **Processed to:** Cut Gems
 - **More information:** at NPC's or ask IG / Discord 
 
 #### Raw Amethyst  
@@ -111,6 +114,7 @@
 
 - **Gathering Skill:** Digging
 - **Tool:** Shovel
+- **Processed to:** Sand
 - **Use:** Crafting Resource
 - **More information:** at NPC's or ask IG / Discord 
 
@@ -134,8 +138,10 @@
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/rawstone.png)  
 
 - **Gathering Skill:** Mining
-- **Tool:** Pick-axe
+- **Tool:** Pick-axe 
+- **Processed to:** Cut Stone
 - **Use:** Crafting Resource
+
 - **More information:** at NPC's or ask IG / Discord
 
 ***
@@ -149,6 +155,7 @@
 - **Gathering Skill:** none
 - **Tool:**  none
 - **Use:** Crafting Resource
+- **Processed to:** Tanned Lather
 - **More information:** at NPC's or ask IG / Discord
 
 ***
@@ -173,6 +180,7 @@
 - **Gathering Skill:** Tanning and Weaving
 - **Tool:**  Scissor
 - **Use:** Crafting Resource
+- **Processed to:** Cloth / Thread
 - **More information:** at NPC's or ask IG / Discord
 
 ***
@@ -196,6 +204,7 @@
 - **Gathering Skill:** Husbandry
 - **Tool:**  none
 - **Use:** Crafting Resource / Part of cooking recipies / 
+- **Processed to:** Wax
 - **More information:** at NPC's or ask IG / Discord   
 
 
@@ -227,11 +236,12 @@
 
 ### Crops
 
-#### Grain  
+#### Wheat / Grain
 
 - **Gathering Skill:** Farming
-- **Tool:**  Scythe
-- **Use:** raw part of cooking recipies
+- **Tool:**  Scythe and Flail
+- **Use:** Raw part of cooking recipies / Brewing
+- **Processed to:** Flour
 - **More information:** at NPC's or ask IG / Discord  
 
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/getreide1.png)  ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/getreide2.png)  ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/getreide3.png)  
