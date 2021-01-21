@@ -107,12 +107,12 @@
  
 #### Coarse Sand
 
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/coarsesand.png) 
+
 - **Gathering Skill:** Digging
 - **Tool:** Shovel
 - **Use:** Crafting Resource
 - **More information:** at NPC's or ask IG / Discord 
-
-![alt text](https://illarion.org/~devserver/items/src/main/resources/items/coarsesand.png) 
 
 ***
 
@@ -125,10 +125,11 @@
 - **Use:** Crafting Resource
 - **More information:** at NPC's or ask IG / Discord
 
-
 ***
 
-### Raw Stone  
+### Stone  
+
+#### Raw Stone
 
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/rawstone.png)  
 
@@ -139,12 +140,14 @@
 
 ***
 
-### Raw Leather  
+### Leather  
+
+#### Raw Leather
 
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/fell.png)   
 
-- **Gathering Skill:** 
-- **Tool:**  
+- **Gathering Skill:** none
+- **Tool:**  none
 - **Use:** Crafting Resource
 - **More information:** at NPC's or ask IG / Discord
 
@@ -154,8 +157,8 @@
 
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/fur2.png) 
 
-- **Gathering Skill:** 
-- **Tool:**  
+- **Gathering Skill: none  
+- **Tool:** none  
 - **Use:** Crafting Resource
 - **More information:** at NPC's or ask IG / Discord
 
@@ -167,7 +170,7 @@
 #### Bale of Wool
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/wolle.png)  
 
-- **Gathering Skill:** 
+- **Gathering Skill:** Tanning and Weaving
 - **Tool:**  Scissor
 - **Use:** Crafting Resource
 - **More information:** at NPC's or ask IG / Discord
@@ -178,8 +181,8 @@
 
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/silk.png) 
 
-- **Gathering Skill:** 
-- **Tool:**  
+- **Gathering Skill:** Tannong and Weaving  
+- **Tool:** Scissors  
 - **Use:** Crafting Resource
 - **More information:** at NPC's or ask IG / Discord
 
@@ -203,8 +206,8 @@
 #### Bottle of Milk  
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/potion4_white.png)
 
-- **Gathering Skill:** 
-- **Tool:**  
+- **Gathering Skill:** Husbandry
+- **Tool:** Large Bottle 
 - **Use:** Part of cooking recipies
 - **More information:** at NPC's or ask IG / Discord
 
@@ -225,6 +228,7 @@
 ### Crops
 
 #### Grain  
+
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/getreide1.png)  ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/getreide2.png)  ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/getreide3.png)  
 
 - **Gathering Skill:** Farming
