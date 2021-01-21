@@ -222,6 +222,7 @@
 ### Milk  
 
 #### Bottle of Milk  
+
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/potion4_white.png)
 
 - **Gathering Skill:** Husbandry
@@ -246,13 +247,17 @@
 ### Crops
 
 - **Gathering Skill:** Farming
-- **Tool:**  Sickle, Scythe and Flail
 - **Use:** Raw part of cooking recipies / Brewing / Dyes
 - **More information:** at NPC's or ask IG / Discord  
 
 #### Carrots
 
-![](https://illarion.org/~devserver/items/src/main/resources/items/carrot1.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/carott2.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/carott3.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/carrots.png)
+![](https://illarion.org/~devserver/items/src/main/resources/items/carrots.png)
+
+- **Tool:**  Sickle
+- **Groth Stages**
+
+![](https://illarion.org/~devserver/items/src/main/resources/items/carrot1.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/carott2.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/carott3.png) 
 
 #### Cabbages
 
