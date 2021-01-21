@@ -245,15 +245,41 @@
 
 ### Crops
 
-#### Wheat / Grain
-
 - **Gathering Skill:** Farming
-- **Tool:**  Scythe and Flail
+- **Tool:**  Sickle, Scythe and Flail
 - **Use:** Raw part of cooking recipies / Brewing
 - **Processed to:** Flour
 - **More information:** at NPC's or ask IG / Discord  
 
-![alt text](https://illarion.org/~devserver/items/src/main/resources/items/getreide1.png)  ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/getreide2.png)  ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/getreide3.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/getreidebuendel.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/getreidekoerner.png)
+#### Carrots
+
+https://illarion.org/~devserver/items/src/main/resources/items/carrot1.png  https://illarion.org/~devserver/items/src/main/resources/items/carott2.png  https://illarion.org/~devserver/items/src/main/resources/items/carott3.png  https://illarion.org/~devserver/items/src/main/resources/items/carrots.png
+
+#### Cabbages
+
+https://illarion.org/~devserver/items/src/main/resources/items/kohl5.png
+
+#### Grain
+
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/getreide1.png)  ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/getreide2.png)  ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/getreide3.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/getreidebuendel.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/getreidekoerner.png)  
+
+#### Hop
+
+#### Onion
+
+#### Potato
+
+https://illarion.org/~devserver/items/src/main/resources/items/potato.png
+
+#### Sugar Cane
+
+https://illarion.org/~devserver/items/src/main/resources/items/zuckerrohr_0.png  https://illarion.org/~devserver/items/src/main/resources/items/zuckerrohr_1.png  https://illarion.org/~devserver/items/src/main/resources/items/zuckerrohr_2.png  https://illarion.org/~devserver/items/src/main/resources/items/zuckerrohr.png
+
+#### Tabacco
+
+https://illarion.org/~devserver/items/src/main/resources/items/tabak_0.png  https://illarion.org/~devserver/items/src/main/resources/items/tabak_1.png  https://illarion.org/~devserver/items/src/main/resources/items/tabak_2.png  https://illarion.org/~devserver/items/src/main/resources/items/tabak_3.png  https://illarion.org/~devserver/items/src/main/resources/items/tabak.png
+
+#### Tomato
 
 ***
 
