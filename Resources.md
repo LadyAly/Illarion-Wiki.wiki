@@ -257,7 +257,7 @@
 ![Carrots](https://illarion.org/~devserver/items/src/main/resources/items/carrots.png)
 
 - **Tool:**  Sickle
-- **Groth Stages;**
+- **Groth Stages:**
 
 ![Carrot Plants 1](https://illarion.org/~devserver/items/src/main/resources/items/carrot1.png)  ![Carrot Plants 2](https://illarion.org/~devserver/items/src/main/resources/items/carott2.png)  ![Carrot Plants 3](https://illarion.org/~devserver/items/src/main/resources/items/carott3.png) 
 
@@ -304,6 +304,8 @@
 
 - **Tool:**  Sickle
 - **Groth Stages:**
+
+![Potato Plant Stage 1](https://illarion.org/~devserver/items/src/main/resources/items/potato_1.png)  ![Potato Plant Stage 2](https://illarion.org/~devserver/items/src/main/resources/items/potato_2.png)  ![Potato Plant Stage 3](https://illarion.org/~devserver/items/src/main/resources/items/potato_3.png) ![Potato Plant Stage 4](https://illarion.org/~devserver/items/src/main/resources/items/potato_4.png)
 
 #### Sugar Cane
 
