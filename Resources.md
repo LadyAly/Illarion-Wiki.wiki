@@ -47,7 +47,7 @@
 - **Gathering Skill:** Mining
 - **Tool:** Pick-axe
 - **Use:** Crafting Resource
-- - **Processed to:** Ingots
+- **Processed to:** Ingots
 - **More information:** at NPC's or ask IG / Discord
 
 #### Copper Ore  
