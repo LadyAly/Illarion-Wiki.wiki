@@ -200,7 +200,7 @@
 
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/silk.png) 
 
-- **Gathering Skill:** Tannong and Weaving  
+- **Gathering Skill:** Tanning and Weaving  
 - **Tool:** Scissors  
 - **Use:** Crafting Resource
 - **More information:** at NPC's or ask IG / Discord
@@ -370,7 +370,29 @@
 
 ### Meat
 
-***
+- **Gathering Skill:** none
+- **Tool:**  none
+- **Use:** Part of cooking recipies
+- **More information:** at NPC's or ask IG / Discord  
+
+####Chicken Meat    
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/chicken_meat.png) 
+
+#### Deer Meat    
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/meat_deer.png)  
+
+#### Lamb Meat    
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/meat_lamb.png)  
+
+#### Pork
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/schinkenroh.png)    
+
+#### Rabbit Meat  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/meat_rabbit.png)  
+
+#### Raw Steak
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/meat_steak.png)  
+ 
 
 ### Fish
 
