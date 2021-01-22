@@ -402,7 +402,7 @@
 - **More information:** at NPC's or ask IG / Discord  
 
 #### Horse Mackerel  
-![alt text](https://illarion.org/~devserver/items/src/main/resources/items/fisch01.png)  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/Fisch01.png)  
 
 #### Rose Fish  
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/fisch02.png)
