@@ -375,7 +375,7 @@
 - **Use:** Part of cooking recipies
 - **More information:** at NPC's or ask IG / Discord  
 
-####Chicken Meat    
+#### Chicken Meat    
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/chicken_meat.png) 
 
 #### Deer Meat    
@@ -395,6 +395,25 @@
  
 
 ### Fish
+
+- **Gathering Skill:** Fishing
+- **Tool:**  fishing rod
+- **Use:** Part of cooking recipies
+- **More information:** at NPC's or ask IG / Discord  
+
+#### Horse Mackerel  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/fish01.png)  
+
+#### Rose Fish  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/fish02.png)
+
+#### Salmon  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/forelle.png)
+
+#### Trout  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/fish.png)
+
+
 
 ***
 
