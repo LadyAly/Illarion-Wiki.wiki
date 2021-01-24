@@ -18,8 +18,7 @@
 > 17. [Meat](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Meat)
 > 18. [Fish](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Fish)
 > 19. [Herbs](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Herbs)
-> 20. [rare Herbs](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#rare Herbs)
-
+> 20. [rare Herbs](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources#rare-herbs)
 ***
 
 ### Wood
