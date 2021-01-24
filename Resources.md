@@ -18,6 +18,7 @@
 > 17. [Meat](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Meat)
 > 18. [Fish](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Fish)
 > 19. [Herbs](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Herbs)
+> 20. [rare Herbs](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#rare Herbs)
 
 ***
 
@@ -413,13 +414,99 @@
 #### Trout  
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/fish.png)
 
-
-
 ***
 
 ###  Herbs
 
+- **Gathering Skill:** Herblore  
+- **Tool:**  sickle or none  
+- **Use:** Part of Alchemy recipies / cooking recipes  / brewing recipes  /
+- **More information:** at NPC's or ask IG / Discord    
+
+#### anger berry  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze04.png)  
+
+#### bulbsponge mushroom
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze26.png)   
+
+#### donf blade  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze08.png)  
+
+#### birth mushroom
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze30.png)  
+
+#### black thistle  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze09.png)  
+
+#### desert sky capsule
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze14.png)  
+
+#### fir tree sprout
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze17.png)   
+
+#### firnis blossom
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze16.png)   
+
+#### flamegoblet blossom
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze05.png)  
+
+#### foot leaf
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze21.png)   
+
+#### fourleafed oneberry  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze02.png)  
+
+#### heath flower
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze13.png)  
+
+#### herder's mushroom
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze29.png)   
+
+#### red head
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze28.png)   
+
+#### rotten tree bark
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze25.png)    
+
+#### sand berry 
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze10.png)  
+
+#### sibanac leaf
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze23.png)  
+
+#### steppe fern
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze24.png)    
+ 
+#### sun herb  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze01.png)  
+
+#### toadstool
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze27.png)   
+
+#### virgin's weed  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze12.png)       
+
+#### yellow weed
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze03.png)  
+
+
+
 ***
 
+### rare Herbs  
+
+- **Gathering Skill:** Herblore  
+- **Tool:** none  - spawn
+- **Use:** Part of Alchemy recipies
+- **More information:** at NPC's or ask IG / Discord  
+
+#### life root
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze20.png)   
+
+#### night angels blossom  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze06.png)
+     
+
+***
 
 
