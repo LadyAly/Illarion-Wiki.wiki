@@ -440,6 +440,9 @@
 #### black thistle  
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze09.png)  
 
+#### blue birdsberry  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/blaue_vogelbeere.png)  
+
 #### desert sky capsule
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze14.png)  
 
@@ -462,10 +465,16 @@
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze13.png)  
 
 #### herder's mushroom
-![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze29.png)   
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze29.png)  
+
+#### mandrake  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/alraune.png)  
+
+#### marsh flower
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze28.png)
 
 #### red head
-![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze28.png)   
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/sumpfblume.png)   
 
 #### rotten tree bark
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze25.png)    
@@ -486,7 +495,10 @@
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze27.png)   
 
 #### virgin's weed  
-![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze12.png)       
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze12.png)  
+
+#### water blossom
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/wasserbluete.png)       
 
 #### yellow weed
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze03.png)  
@@ -502,11 +514,51 @@
 - **Use:** Part of Alchemy recipies
 - **More information:** at NPC's or ask IG / Discord  
 
+#### con blossom
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/trugbluete.png)
+
+#### dark moss  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/tagteufel.png)  
+
+#### daydream  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/tagtraum.png)  
+
+#### desert berry  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/wuestenbeere.png)  
+
+#### fire root  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/feuerwurz.png)  
+
+#### gold crack herb
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/schwefelkraut.png)  
+
+#### heart blood
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/herzblut.png)  
+
+#### ice leaf
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/rauchblatt.png)  
+
 #### life root
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze20.png)   
 
 #### night angels blossom  
-![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze06.png)
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze06.png)  
+
+#### oneleafed fourberry
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/einblättrige_vierbeere.png)  
+
+#### pious berry
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/frommbeeren.png)  
+
+#### rain weed
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/regenkraut.png)  
+
+#### tybalt star
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/gottesblume.png)  
+
+#### wolverine fern
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/wolfsfarn.png)
+
      
 
 ***
