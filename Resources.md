@@ -545,7 +545,7 @@
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze06.png)  
 
 #### oneleafed fourberry
-![alt text](https://illarion.org/~devserver/items/src/main/resources/items/einblättrige_vierbeere.png)  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/einblaettrige_vierbeere.png)  
 
 #### pious berry
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/frommbeeren.png)  
