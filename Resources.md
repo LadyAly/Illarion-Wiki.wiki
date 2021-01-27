@@ -443,9 +443,6 @@
 #### blue birdsberry  
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/blaue_vogelbeere.png)  
 
-#### desert sky capsule
-![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze14.png)  
-
 #### fir tree sprout
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze17.png)   
 
