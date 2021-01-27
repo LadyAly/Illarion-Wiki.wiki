@@ -471,10 +471,10 @@
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/alraune.png)  
 
 #### marsh flower
-![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze28.png)
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/sumpfblume.png)
 
 #### red head
-![alt text](https://illarion.org/~devserver/items/src/main/resources/items/sumpfblume.png)   
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze28.png)   
 
 #### rotten tree bark
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze25.png)    
