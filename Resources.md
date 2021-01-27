@@ -526,6 +526,9 @@
 #### desert berry  
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/wuestenbeere.png)  
 
+#### desert sky capsule  
+![alt text](https://illarion.org/~devserver/items/src/main/resources/items/pflanze14.png)  
+
 #### fire root  
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/feuerwurz.png)  
 
