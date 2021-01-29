@@ -19,12 +19,16 @@ More informations here [Dwarf - Race](https://illarion.org/illarion/races/us_dwa
 
 ### **Elves**
 
-Text
+Elves are a mysterious race of which information is difficult to obtain. They try to avoid attracting attention and very few have ever had the opportunity to gain a deeper insight into their society and their peculiar way of life. Therefore most of the information accessible is derived from rumours and third hand reports, whose reliability is disputable.
+The elves were one of the first races to appear in Illarion. They are taller than humans and have slender, almost gracile limbs. Their ears are pointed and their facial features appear to most as being noble and fair. Another distinctive feature of the Elves is their fabled longevity.
+More informations here [Elves - Race](https://illarion.org/illarion/races/us_elves.php)
 
 ***
 ### **Halflings**
 
-Text  
+To the ignorant, Halflings look like the children of humans and indeed their appearance is similar to them. The most significant difference besides their small height are their big and hairy feet, which they proudly present in public as they avoid wearing any kind of footwear. They also tend to live longer than humans.
+Halflings prefer to live in areas dominated by hills and thin forests.  
+More informations here [Halflings - Race](https://illarion.org/illarion/races/us_halflings.php)
 
 ***
 
