@@ -13,7 +13,7 @@
 Dwarves are an old race. 
 A dwarf is smaller than a human, but taller than a halfling. Dwarves have very broad shoulders and strong, stable bones. 
 In their legends, Irmorom, the God of Craftsmanship, carved the first dwarves out of a rock that was given to him by Ushara, the Goddess of Earth.
-More informations here [Dwarf - Race](https://illarion.org/illarion/races/us_dwarves.php)
+More informations here [Dwarves - Race](https://illarion.org/illarion/races/us_dwarves.php)
 
 ***
 
@@ -34,7 +34,9 @@ More informations here [Halflings - Race](https://illarion.org/illarion/races/us
 
 ### **Humans**
 
-Text
+Humans remember few of their own history. A reason may be the facts that humans even lead wars against other human cities (which resulted in the destruction of much knowledge), and only the richer or educated human societies or people teach their children reading and writing.
+Old human dialects mixed with dwarven, elven, and some orcish words, and so, the now known common language has been formed. Humans speak the common language natively, sometimes influenced by local dialects.
+More informations here [Humans - Race](https://illarion.org/illarion/races/us_humans.php)
 
 ***  
 
