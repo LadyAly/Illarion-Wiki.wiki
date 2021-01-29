@@ -10,7 +10,10 @@
 
 ### **Dwarves**
 
-Text
+Dwarves are an old race. 
+A dwarf is smaller than a human, but taller than a halfling. Dwarves have very broad shoulders and strong, stable bones. 
+In their legends, Irmorom, the God of Craftsmanship, carved the first dwarves out of a rock that was given to him by Ushara, the Goddess of Earth.
+More informations here [Dwarf - Race](https://illarion.org/illarion/races/us_dwarves.php)
 
 ***
 
