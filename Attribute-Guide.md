@@ -1,5 +1,5 @@
-Alchemy: Essence
-Carpentry: Dexterity
+>Alchemy: Essence    
+>Carpentry: Dexterity  
 Concussion Weapons: Strength
 Cooking And Baking: Dexterity
 Distance Weapons: Perception
