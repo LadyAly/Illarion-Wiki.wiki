@@ -26,4 +26,4 @@
 > **Woodcutting**: Constitution 
 > **Wrestling**: Strength
 
-**Please note: **This list might be subject of change any time. Also, we'll add new skills in future and these skills will be associated with attributes you might consider "useless" today.
+**Please note:**  This list might be subject of change any time. Also, we'll add new skills in future and these skills will be associated with attributes you might consider "useless" today.
