@@ -1,7 +1,7 @@
 > **Alchemy**: Essence  /  Intelligence  / Perception  
 > **Carpentry**: Dexterity    
 > **Concussion Weapons**: Strength  
-> **Cooking And Baking**: Dexterity  /Perception
+> **Cooking And Baking**: Dexterity  /Perception  
 > **Distance Weapons**: Perception  
 > **Dodge**: Agility  
 > **Farming**: Constitution  
