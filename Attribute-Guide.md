@@ -1,17 +1,17 @@
->Alchemy: Essence    
->Carpentry: Dexterity  
-Concussion Weapons: Strength
-Cooking And Baking: Dexterity
-Distance Weapons: Perception
-Dodge: Agility
-Farming: Constitution
-Firing Bricks: Constitution
-Fishing: Constitution
-Flute: Dexterity
-Gemcutting: Dexterity
-Glass Blowing: Dexterity
-Goldsmithing: Dexterity
-Harp: Dexterity
+> **Alchemy**: Essence    
+> **Carpentry**: Dexterity    
+> **Concussion Weapons**: Strength  
+> **Cooking And Baking**: Dexterity  
+> **Distance Weapons**: Perception  
+> **Dodge**: Agility  
+> **Farming**: Constitution  
+> **Firing Bricks**: Constitution  
+> **Fishing**: Constitution  
+> **Flute**: Dexterity  
+> **Gemcutting**: Dexterity  
+> **Glass Blowing**: Dexterity  
+> **Goldsmithing**: Dexterity  
+> **Harp**: Dexterity
 Herblore: Constitution
 Horn: Dexterity
 Lute: Dexterity
