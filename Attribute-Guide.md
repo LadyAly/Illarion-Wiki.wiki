@@ -15,7 +15,8 @@
 > **Herblore**: Constitution  
 > **Horn**: Dexterity  
 > **Lute**: Dexterity  
-> **Mining**: Constitution 
+> **Magic Resistance** : Essence (not active ) 
+> **Mining**: Constitution   
 > **Parry**: Agility  
 > **Poisoning**: Perception (not active)  
 > **Puncture Weapons**: Agility  
