@@ -23,8 +23,8 @@
 > **Slashing Weapons**: Strength  
 > **Smithing**: Dexterity  
 > **Tactics**: Perception (not active)  
-> **Tailoring**: Dexterity  
-> **Woodcutting**: Constitution 
+> **Tailoring**: Dexterity    
+> **Woodcutting**: Constitution   
 > **Wrestling**: Strength  
 
 **Note**: Strength also determines how much your character can carry on his person.  
