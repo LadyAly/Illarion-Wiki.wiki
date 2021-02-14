@@ -4,7 +4,7 @@ Illarion is a fantasy online game where genuine roleplay is enforced. The main d
 
 ***
 
-### Game design
+### Game Design
 
 #### Graphics
 
@@ -12,13 +12,13 @@ Those who appreciate the good old games will love the design with its isometric 
 
 #### Living History
 
-There’s always a main story line ongoing, like a demonic plague or a great war, to keep the game alive and history ongoing. Both, Gamemasters and players alike, take influence in these development and shape history of the world actively. 
+There’s always a main story line ongoing, like a demonic plague or a great war, to keep the game alive and history ongoing. Both, gamemasters and players alike, take influence in these developments and shape the history of the world actively. 
 
 #### Lore
 
 Illarion comes with rich lore to the world and races, history and cultures. But the boundaries are not in stone, so they leave enough space to develop the background and story of a character just along with great individuality along some framing guidelines, but give enough information to give deep details to it. Though there are a few limits, like no other races than the 6 given ones, you are free to create the character you want, with all those little details and memories, you se fit.
 
-#### Quests and content
+#### Quests and Content
 
 Though the main focus lies on roleplay, there are quests and hidden adventures to be found and solved. Treasure maps and dungeons wait for fearless adventures, with various riddles and hidden places which tell of the land’s history.
 For more dynamic contents, gamemasters hold events and quests off all sorts. Also, Players can hold quests themselves, with support of the gamemasters, if needed. That means, every player can contribute to the world and history of the realms of Illarion.
