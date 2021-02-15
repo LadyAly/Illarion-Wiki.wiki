@@ -5,7 +5,7 @@ However, try to find a balance that fits both, your character as such, as well a
 Below you will find all attributes described and with hints what they are needed for. Those are only guide lines though, you are free to mix and match them as you like.
 
 **Note:** Alchemy and Magic need a sum of 30 points of there leading attributes or they won’t work!  
-**Note:** Aztibutes can be changed in game with a trainer NPC, but the costs rise with every point.
+**Note:** Attributes can be changed in game with a trainer NPC, but the costs rise with every point.
 
 ***
 
