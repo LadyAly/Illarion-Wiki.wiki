@@ -8,7 +8,7 @@ Illarion is a fantasy online game where genuine roleplay is enforced. The main d
 
 #### Graphics
 
-Those who appreciate the good old games will love the design with its isometric viewpoint and much love for details. Paper dolling supports the individuality of every single character. Every little bit is carefully designed, from avatars of the 6 races with clothing and armour, over various building styles to littles details like goblets or jewellery. 
+Those who appreciate the good old games will love the design with its isometric viewpoint and much love for details. Paper dolling supports the individuality of every single character. Every little bit is carefully designed, from avatars of the 6 races with clothing and armour, over various building styles to little details like goblets or jewellery. 
 
 #### Living History
 
