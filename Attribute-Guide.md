@@ -8,6 +8,8 @@
 > 7. [Perception](https://github.com/LadyAly/Illarion-Wiki/wiki/Attribute-Guide/#Perception)
 > 8. [Essence](https://github.com/LadyAly/Illarion-Wiki/wiki/Attribute-Guide/#Essence)
 
+***
+
 ### Strength
 
 Strength determines how much your character can carry, but also the damage you cause in close combat.
