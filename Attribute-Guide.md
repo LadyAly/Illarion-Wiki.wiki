@@ -12,7 +12,7 @@
 
 ### Strength
 
-Strength determines how much your character can carry, but also the damage you cause in close combat.
+Strength determines how much your character can carry, but also the damage you cause in close combat, which makes it a major attribute for most fighters.
 
 **Affected Skills:**
 > - Blunt Weapons 
