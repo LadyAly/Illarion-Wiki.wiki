@@ -1,12 +1,12 @@
 ### Content
-> [Strength](https://github.com/LadyAly/Illarion-Wiki/wiki/Attribute-Guide/#Strength)
-> [Strength](https://github.com/LadyAly/Illarion-Wiki/wiki/Attribute-Guide/#Constitution)
-> [Strength](https://github.com/LadyAly/Illarion-Wiki/wiki/Attribute-Guide/#Dexterity)
-> [Strength](https://github.com/LadyAly/Illarion-Wiki/wiki/Attribute-Guide/#Agility)
-> [Strength](https://github.com/LadyAly/Illarion-Wiki/wiki/Attribute-Guide/#Intelligence)
-> [Strength](https://github.com/LadyAly/Illarion-Wiki/wiki/Attribute-Guide/#Willpower)
-> [Strength](https://github.com/LadyAly/Illarion-Wiki/wiki/Attribute-Guide/#Perception)
-> [Strength](https://github.com/LadyAly/Illarion-Wiki/wiki/Attribute-Guide/#Essence)
+> 1. [Strength](https://github.com/LadyAly/Illarion-Wiki/wiki/Attribute-Guide/#Strength)
+> 2. [Constitution](https://github.com/LadyAly/Illarion-Wiki/wiki/Attribute-Guide/#Constitution)
+> 3. [Dexterity](https://github.com/LadyAly/Illarion-Wiki/wiki/Attribute-Guide/#Dexterity)
+> 4. [Agility](https://github.com/LadyAly/Illarion-Wiki/wiki/Attribute-Guide/#Agility)
+> 5. [Intelligence](https://github.com/LadyAly/Illarion-Wiki/wiki/Attribute-Guide/#Intelligence)
+> 6. [Willpower](https://github.com/LadyAly/Illarion-Wiki/wiki/Attribute-Guide/#Willpower)
+> 7. [Perception](https://github.com/LadyAly/Illarion-Wiki/wiki/Attribute-Guide/#Perception)
+> 8. [Essence](https://github.com/LadyAly/Illarion-Wiki/wiki/Attribute-Guide/#Essence)
 
 ### Strength
 
