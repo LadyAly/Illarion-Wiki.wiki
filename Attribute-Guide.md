@@ -26,7 +26,7 @@ Constitution determines how fast your health recovers and influences all gatheri
 Dexterity is used for distant weapons as well as instruments and most crafting skills. 
 It also influences your targeting and hitting chances all kinds of combat.
 
- **Affected Skills:
+ **Affected Skills:**
 > - Most crafting skills except for candle making, stonemason, firing bricks and enchanting of jewels
 > - Distant weapons 
 > - All music skills
@@ -38,7 +38,7 @@ It also influences your targeting and hitting chances all kinds of combat.
 
 Agility influences your movement speed as well as your hitting or shooting rate. It also influences some fighting skills.
 
- **Affected Skills:
+ **Affected Skills:**
 > - Armour Skills
 > - Punctuating weapons 
 > - Parry
@@ -51,7 +51,7 @@ Intelligence influences your overall learning speed.
 **Note:** It is one of the 3 leading attributes for becoming a mage.
 **Note:** It is one of the 3 leading attributes becoming an alchemist.
 
- **Affected Skills:
+ **Affected Skills:**
 > - Alchemy
 > - Magic Wand
 > - Enchanting of Jewels
@@ -64,7 +64,7 @@ Willpower determines your character’s mental resistance.
 **Note:** It is one of the 3 leading attributes for becoming a mage.
 **Note:** Willpower will have great influence on priest magic, once it gets implemented.
 
- **Affected Skills:
+ **Affected Skills:**
 > - Priest Magic ( Not active)
 
 ***
@@ -75,7 +75,7 @@ Perception influences your ability to pinpoint treasures but also on your hittin
 **Note:** It is one of the 3 leading attributes becoming an alchemist.
 **Note:** It will also affect fighting skills, that are not yet implemented.
 
- **Affected Skills:
+ **Affected Skills:**
 > - Alchemy
 > - Distant Weapons
 > - Throwing Weapons
@@ -91,7 +91,7 @@ Essence resembles your character’s connection to the mystical and ethereal wor
 **Note:** It is one of the 3 leading attributes becoming an alchemist.
 **Note:** It will also affect skills, that are not yet implemented.
 
- **Affected Skills:
+ **Affected Skills:**
 > - Alchemy
 > - Enchanting of Jewels
 > - Magic Wand
