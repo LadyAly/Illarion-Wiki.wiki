@@ -1,3 +1,15 @@
+Like in every roleplaying game attributes determine the talents and abilities of your character. But unlike the standard MMORPG, Illarion focuses on roleplay, meaning, you should not only consider what’s best for the skills you want for your character, but also think about his physical assets, as you imagine him. Let’s say you want your character to be a bit clumsy, they probably won’t have extremely high dexterity, even if they seek to become a crafter.
+
+However, try to find a balance that fits both, your character as such, as well as their goals. Though if is funny for sure, to play a weak guy who wants to be a knight, you should be sure you don’t want to make him a knight for real later on, without some useful attributes, unless the failing is part of the roleplay you want.
+
+Below you will find all attributes described and with hints what they are needed for. Those are only guide lines though, you are free to mix and match them as you like.
+
+**Note:** Alchemy and Magic need a sum of 30 points of there leading attributes or they won’t work!  
+**Note:** Aztibutes can be changed in game with a trainer NPC, but the costs rise with every point.
+
+***
+
+
 ### Content
 > 1. [Strength](https://github.com/LadyAly/Illarion-Wiki/wiki/Attribute-Guide/#Strength)
 > 2. [Constitution](https://github.com/LadyAly/Illarion-Wiki/wiki/Attribute-Guide/#Constitution)
