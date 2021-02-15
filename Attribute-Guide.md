@@ -57,8 +57,8 @@ Agility influences your movement speed as well as your hitting or shooting rate.
 ***
 ### Intelligence
 
-Intelligence influences your overall learning speed.
-**Note:** It is one of the 3 leading attributes for becoming a mage.
+Intelligence influences your overall learning speed.  
+**Note:** It is one of the 3 leading attributes for becoming a mage.  
 **Note:** It is one of the 3 leading attributes becoming an alchemist.
 
  **Affected Skills:**
@@ -70,8 +70,8 @@ Intelligence influences your overall learning speed.
 
 ### Willpower
 
-Willpower determines your character’s mental resistance.
-**Note:** It is one of the 3 leading attributes for becoming a mage.
+Willpower determines your character’s mental resistance.  
+**Note:** It is one of the 3 leading attributes for becoming a mage.  
 **Note:** Willpower will have great influence on priest magic, once it gets implemented.
 
  **Affected Skills:**
@@ -81,8 +81,8 @@ Willpower determines your character’s mental resistance.
 
 ### Perception
 
-Perception influences your ability to pinpoint treasures but also on your hitting chances in combat, especially for ranged weapons. 
-**Note:** It is one of the 3 leading attributes becoming an alchemist.
+Perception influences your ability to pinpoint treasures but also on your hitting chances in combat, especially for ranged weapons.  
+**Note:** It is one of the 3 leading attributes becoming an alchemist.  
 **Note:** It will also affect fighting skills, that are not yet implemented.
 
  **Affected Skills:**
@@ -96,10 +96,10 @@ Perception influences your ability to pinpoint treasures but also on your hittin
 
 ### Essence
 
-Essence resembles your character’s connection to the mystical and ethereal world. It determines the speed of regeneration of Mana.
-**Note:** It is one of the 3 leading attributes for becoming a mage.
-**Note:** It is one of the 3 leading attributes becoming an alchemist.
-**Note:** It will also affect skills, that are not yet implemented.
+Essence resembles your character’s connection to the mystical and ethereal world. It determines the speed of regeneration of Mana.  
+**Note:** It is one of the 3 leading attributes for becoming a mage.  
+**Note:** It is one of the 3 leading attributes becoming an alchemist.  
+**Note:** It will also affect skills, that are not yet implemented.  
 
  **Affected Skills:**
 > - Alchemy
@@ -109,4 +109,5 @@ Essence resembles your character’s connection to the mystical and ethereal wor
 
 ***
 
-**Please note:**  This list might be subject of change any time. Also, we'll add new skills in future and these skills will be associated with attributes you might consider "useless" today.
+**Please note:**  
+This list might be subject of change any time. Also, we'll add new skills in future and these skills will be associated with attributes you might consider "useless" today.
