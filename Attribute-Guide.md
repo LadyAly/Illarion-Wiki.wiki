@@ -1,5 +1,5 @@
 ### Content
-> [Strength](tps://github.com/LadyAly/Illarion-Wiki/wiki/Attribute-Guide/#Strength)
+> [Strength](https://github.com/LadyAly/Illarion-Wiki/wiki/Attribute-Guide/#Strength)
 
 ### Strength
 
