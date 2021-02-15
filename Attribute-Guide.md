@@ -21,7 +21,7 @@ Constitution determines how fast your health recovers and influences all gatheri
 
 ***
 
-#### Dexterity
+### Dexterity
 
 Dexterity is used for distant weapons as well as instruments and most crafting skills. 
 It also influences your targeting and hitting chances all kinds of combat.
@@ -34,7 +34,7 @@ It also influences your targeting and hitting chances all kinds of combat.
 
 ***
 
-#### Agility
+### Agility
 
 Agility influences your movement speed as well as your hitting or shooting rate. It also influences some fighting skills.
 
@@ -45,7 +45,7 @@ Agility influences your movement speed as well as your hitting or shooting rate.
 > - Dodge
 
 ***
-#### Intelligence
+### Intelligence
 
 Intelligence influences your overall learning speed.
 **Note:** It is one of the 3 leading attributes for becoming a mage.
@@ -58,7 +58,7 @@ Intelligence influences your overall learning speed.
 
 ***
 
-#### Willpower
+### Willpower
 
 Willpower determines your character’s mental resistance.
 **Note:** It is one of the 3 leading attributes for becoming a mage.
@@ -69,7 +69,7 @@ Willpower determines your character’s mental resistance.
 
 ***
 
-#### Perception
+### Perception
 
 Perception influences your ability to pinpoint treasures but also on your hitting chances in combat, especially for ranged weapons. 
 **Note:** It is one of the 3 leading attributes becoming an alchemist.
@@ -84,7 +84,7 @@ Perception influences your ability to pinpoint treasures but also on your hittin
 
 ***
 
-#### Essence
+### Essence
 
 Essence resembles your character’s connection to the mystical and ethereal world. It determines the speed of regeneration of Mana.
 **Note:** It is one of the 3 leading attributes for becoming a mage.
