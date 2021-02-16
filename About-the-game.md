@@ -18,7 +18,7 @@ There’s always a main story line ongoing, like a demonic plague or a great war
 
 Illarion comes with rich lore to the world and races, history and cultures. But the boundaries are not written in stone, so they leave enough space to develop the background and story of a character just along with great individuality along some framing guidelines, but give enough information to give deep details to it. Though there are a few limits, like no other races than the 6 given ones, you are free to create the character you want, with all those little details and memories, you see fit.
 
-for a deep dive into the History see this page
+For a deep dive into the History see this page
 [History of Illarion](https://illarion.org/illarion/history/us_overview.php)
 
 #### Quests and Content
