@@ -63,6 +63,6 @@
 > 8. [Raw Food](https://github.com/LadyAly/Illarion-Wiki/wiki/Raw-Food)
 > 9. [Light Sources](https://github.com/LadyAly/Illarion-Wiki/wiki/Light-Sources)
 > 10. [Magical Gems](https://github.com/LadyAly/Illarion-Wiki/wiki/Magical-Gems)
-> 11. [Glyphs/Shards](https://github.com/LadyAly/Illarion-Wiki/wiki/Glyphs-Shards)
+> 11. [Glyph Shards](https://github.com/LadyAly/Illarion-Wiki/wiki/Glyph-Shards)
 > 12. [Pure Elements](https://github.com/LadyAly/Illarion-Wiki/wiki/Pure-Elements)
 > 13. [Others](https://github.com/LadyAly/Illarion-Wiki/wiki/Others)
