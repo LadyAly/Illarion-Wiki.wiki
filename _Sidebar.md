@@ -52,7 +52,7 @@
 
 9. **Items**
 > 1.  [Recources](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources)
-> 2.  Crafting Material
+> 2.  [Crafting Material](https://github.com/LadyAly/Illarion-Wiki/wiki/Crafting-Material)
 > 3.  Tools
 > 4.  Instruments
 > 5.  Jewellry
