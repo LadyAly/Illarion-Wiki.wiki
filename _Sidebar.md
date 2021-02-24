@@ -51,17 +51,17 @@
 8. **Magic Gems**
 
 9. **Items**
-> 1.  [Recources](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources)
-> 2.  [Crafting Material](https://github.com/LadyAly/Illarion-Wiki/wiki/Crafting-Material)
-> 3.  Tools
-> 4.  Instruments
-> 5.  Jewellry
-> 6.  Armour
+> 1. [Recources](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources)
+> 2. [Crafting Material](https://github.com/LadyAly/Illarion-Wiki/wiki/Crafting-Material)
+> 3. [Tools](https://github.com/LadyAly/Illarion-Wiki/wiki/Tools)
+> 4. Instruments
+> 5. Jewellery
+> 6. Armour
 > 7. Weapons
 > 8. Drinks
-> 7.  Cooked Food
-> 8.  Raw Food
-> 9.  Light sources
+> 7. Cooked Food
+> 8. Raw Food
+> 9. Light sources
 > 10. Magic Gems
 > 11. Glyphs / Shards
 > 12. Pure Elements
