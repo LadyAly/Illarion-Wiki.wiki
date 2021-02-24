@@ -1,5 +1,5 @@
 Instruments are useable by all players. They have no purpose then pure entertaining.
-Bards, Artists, Dancers and Story-Tellers are using often different instruments to perfection.
+Bards, Artists, Dancers and Story-Tellers are use often different instruments to perfection.
 Instruments are pure Roleplay Elements with a skill added you can learn.  
 
 ### Drum
