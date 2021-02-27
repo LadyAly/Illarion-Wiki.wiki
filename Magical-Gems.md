@@ -5,7 +5,7 @@ Magical Diamond   =  not a realm reward
 ![](https://illarion.org/~devserver/items/src/main/resources/items/diamond_magic.png) 
 
 Magical Emerald
-https://illarion.org/~devserver/items/src/main/resources/items/emerald_magic.png  
+![](https://illarion.org/~devserver/items/src/main/resources/items/emerald_magic.png) 
 
 Magical Obsidian  =  source Galmair
 ![](https://illarion.org/~devserver/items/src/main/resources/items/obsidian_magic.png)  
@@ -17,7 +17,7 @@ Magical Sapphire
 ![](https://illarion.org/~devserver/items/src/main/resources/items/sapphire_magic.png)  
 
 Magical Topaz
-https://illarion.org/~devserver/items/src/main/resources/items/topaz_magic.png 
+![](https://illarion.org/~devserver/items/src/main/resources/items/topaz_magic.png)
 
 
 
