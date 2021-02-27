@@ -7,7 +7,7 @@ Magical Diamond   =  not a realm reward
 Magical Emerald  = source Runewick  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/emerald_magic.png) 
 
-Magical Obsidian  =  source Galmair  
+Magical Obsidian  =  source Galmair    
 ![](https://illarion.org/~devserver/items/src/main/resources/items/obsidian_magic.png)  
 
 Magical Ruby  =  source Runewick  
@@ -16,7 +16,7 @@ Magical Ruby  =  source Runewick
 Magical Sapphire   =  source Galmair
 ![](https://illarion.org/~devserver/items/src/main/resources/items/sapphire_magic.png)  
 
-Magical Topaz  
+Magical Topaz   = source Cadomyr  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/topaz_magic.png)
 
 
