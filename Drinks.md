@@ -11,7 +11,7 @@ Absinthe
 Bear Slayer  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/potion3_green.png)  
 
-Berry Booze
+Berry Booze  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/potion3_blue.png)  
 
 Cherry Schnapps  
