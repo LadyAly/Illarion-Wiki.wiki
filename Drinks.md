@@ -3,16 +3,39 @@
 Orange Juice  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/trank_orangejuice.png)
 
-### Hard Liquors  
+### Hard Liquors   
+
+Absinthe
+![](https://illarion.org/~devserver/items/src/main/resources/items/potion3_darkgreen.png)
+
+Mulled Wine
+![](https://illarion.org/~devserver/items/src/main/resources/items/potion3_violet.png)
+
+Orange Schnapps  
+![](https://illarion.org/~devserver/items/src/main/resources/items/potion4_brown.png)  
 
 Rum  
-![](https://illarion.org/~devserver/items/src/main/resources/items/bottle_full1.png)
+![](https://illarion.org/~devserver/items/src/main/resources/items/bottle_full1.png)  
+
+Stone Face Schnapps
+![](https://illarion.org/~devserver/items/src/main/resources/items/potion3_darkblue.png)
+
 
 
 ### Soft Liquors 
 
-Beer 
-![](https://illarion.org/~devserver/items/src/main/resources/items/potion4_black.png)
+Beer   
+![](https://illarion.org/~devserver/items/src/main/resources/items/potion4_black.png)   
+
+Cider  
+![](https://illarion.org/~devserver/items/src/main/resources/items/potion4_green.png)   
+
+Mead  
+![](https://illarion.org/~devserver/items/src/main/resources/items/potion4_brown.png)  
+
+Wine  
+![](https://illarion.org/~devserver/items/src/main/resources/items/potion4_red.png)  
+
 
 ### Teas 
 
