@@ -1,5 +1,15 @@
 ### Juices  
 
+Carrot Juice  
+![](https://illarion.org/~devserver/items/src/main/resources/items/trank_orange.png)
+
+Grape Juice  
+![](https://illarion.org/~devserver/items/src/main/resources/items/trank_violett.png)  
+
+Strawberry Juice  
+![](https://illarion.org/~devserver/items/src/main/resources/items/trank_rot.png)
+
+
 Orange Juice  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/trank_orangejuice.png)
 
@@ -58,6 +68,12 @@ Fir Needle Tea
 ![](https://illarion.org/~devserver/items/src/main/resources/items/trank_gruentea.png)
 
 Green tea  
-![](https://illarion.org/~devserver/items/src/main/resources/items/trank_green_tea.png)
+![](https://illarion.org/~devserver/items/src/main/resources/items/trank_green_tea.png)  
+
+Virgins Weed Tea  
+![](https://illarion.org/~devserver/items/src/main/resources/items/trank_hellblau.png)
+
+
+
 
 
