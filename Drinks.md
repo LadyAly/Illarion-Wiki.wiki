@@ -5,19 +5,19 @@ Orange Juice
 
 ### Hard Liquors   
 
-Absinthe
+Absinthe  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/potion3_darkgreen.png)
 
-Mulled Wine
+Mulled Wine  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/potion3_violet.png)
 
 Orange Schnapps  
-![](https://illarion.org/~devserver/items/src/main/resources/items/potion4_brown.png)  
+![](https://illarion.org/~devserver/items/src/main/resources/items/potion3_brown.png)  
 
 Rum  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/bottle_full1.png)  
 
-Stone Face Schnapps
+Stone Face Schnapps  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/potion3_darkblue.png)
 
 
