@@ -6,7 +6,19 @@ Orange Juice
 ### Hard Liquors   
 
 Absinthe  
-![](https://illarion.org/~devserver/items/src/main/resources/items/potion3_darkgreen.png)
+![](https://illarion.org/~devserver/items/src/main/resources/items/potion3_darkgreen.png)  
+
+Bear Slayer  
+![](https://illarion.org/~devserver/items/src/main/resources/items/potion3_green.png)  
+
+Berry Booze
+![](https://illarion.org/~devserver/items/src/main/resources/items/potion3_blue.png)  
+
+Cherry Schnapps  
+![](https://illarion.org/~devserver/items/src/main/resources/items/potion3_red.png) 
+
+Elven Wine  
+![](https://illarion.org/~devserver/items/src/main/resources/items/potion3_yellow.png)
 
 Mulled Wine  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/potion3_violet.png)
