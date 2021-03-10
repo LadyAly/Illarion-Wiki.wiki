@@ -1,9 +1,11 @@
 The Gem's can be combined at a GemCrafter NPC in every realm.
 Then they can be put into armor and weapons. 
-Strongly adviced = put only combined gems of the **same **size in a piece of armor/weapon
+Strongly adviced = put only combined gems of the **same** size in a piece of armor/weapon
 If not the effect is wasted.
 
-To get all Gem's trading with players from the other realms is necessary.
+To get all Gem's trading with players from the other realms is necessary.  
+
+(Placeholder = History of the Gem's = Link )
 
 Magical Amethyst  =  source Cadomyr  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/amethyst_magic.png)  
