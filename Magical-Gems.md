@@ -3,7 +3,7 @@ Then they can be put into armor and weapons.
 Strongly adviced = put only combined gems of the **same** size in a piece of armor/weapon
 If not the effect is wasted.
 
-To get all Gem's trading with players from the other realms is necessary.  
+To get all Gem's for a set trading with players from the other realms is necessary.  
 
 (Placeholder = History of the Gem's = Link )
 
