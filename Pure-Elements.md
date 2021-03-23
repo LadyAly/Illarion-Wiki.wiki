@@ -1,3 +1,9 @@
+You get pure Elements during work like mining, farming etc.
+They are needed for high skill crafting ( perfect items )
+
+Also they have a high RP value for Priests, Mages and Druids used in rituals.
+
+
 ### Pure Air  = Element Elara  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/pure_air.png)
 
