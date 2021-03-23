@@ -11,6 +11,9 @@ Instruments are pure Roleplay Elements with a skill added you can learn.
 ### Harp  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/harfe.png)  
 
+### Horn
+![](https://illarion.org/~devserver/items/src/main/resources/items/horn.png)  
+
 ### Lute  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/laute.png)
 
