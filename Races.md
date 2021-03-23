@@ -8,7 +8,8 @@
 
 ***
 
-### **Dwarves**
+### **Dwarves**  
+![](https://illarion.org/shared/pics/races/dwarf_m.png)  ![](https://illarion.org/shared/pics/races/dwarf_f.png)
 
 Dwarves are an old race. 
 A dwarf is smaller than a human, but taller than a halfling. Dwarves have very broad shoulders and strong, stable bones. 
