@@ -53,7 +53,7 @@ More detailed informations here [Lizards - Race](https://illarion.org/illarion/r
 ***
 
 ### **Orcs**  
-![](https://illarion.org/shared/pics/races/orc_m.png)  
+![](https://illarion.org/shared/pics/races/orc_m.png)  ![](https://illarion.org/shared/pics/races/orc_f.png)
 
 
 The average orc is a little shorter than a human. Their skin is greenish, and two of the lower jaw teeth are longer than the others, and reach a little over the lips.
