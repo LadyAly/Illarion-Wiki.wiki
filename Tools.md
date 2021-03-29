@@ -4,14 +4,20 @@
 ### Armourer's Hammer 
 ![](https://illarion.org/~devserver/items/src/main/resources/items/hammer_carpenter.png)  
 
+### Bloomery  
+![](https://illarion.org/~devserver/items/src/main/resources/items/bloom_s.png)  
+
 ### Brick Mould 
 ![](https://illarion.org/~devserver/items/src/main/resources/items/brickmold.png)  
+
+### Carving Tools  
+![](https://illarion.org/~devserver/items/src/main/resources/items/carv_tool.png)  
 
 ### Candle Mould  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/candlemold.png)  
 
 ### Cauldron  
-![](https://illarion.org/~devserver/items/src/main/resources/items/cauldron.png)  
+![](https://illarion.org/~devserver/items/src/main/resources/items/cauldron_empty.png)  
 
 ### Chandler Table 
 ![](https://illarion.org/~devserver/items/src/main/resources/items/chandlertable.png)  
@@ -27,7 +33,8 @@
 
 ### Cooking Spoon
 ![](https://illarion.org/~devserver/items/src/main/resources/items/kochloeffel.png)  
-
+### Dyeing Rod 
+![](https://illarion.org/~devserver/items/src/main/resources/items/i_2781.png)  
 
 ### Empty Stretcher // Stretcher
 ![](https://illarion.org/~devserver/items/src/main/resources/items/leather_frame_e.png)  
@@ -75,6 +82,9 @@
 ### Peel
 ![](https://illarion.org/~devserver/items/src/main/resources/items/peel.png)  
 
+### Pickaxe  
+![](https://illarion.org/~devserver/items/src/main/resources/items/pickaxe1.png)  
+
 ### Pins and Cotters  // Pins 
 ![](https://illarion.org/~devserver/items/src/main/resources/items/wood_nails.png)  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/nails.png)  
@@ -109,6 +119,9 @@
 ### Sieve 
 ![](https://illarion.org/~devserver/items/src/main/resources/items/sieve.png)  
 
+### Soup Bowl
+![](https://illarion.org/~devserver/items/src/main/resources/items/soupbowl_emy.png)  
+
 ### Spinning Wheel
 ![](https://illarion.org/~devserver/items/src/main/resources/items/spinnrad.png)  
 
@@ -117,6 +130,9 @@
 
 ### Trap Set 
 ![](https://illarion.org/~devserver/items/src/main/resources/items/spiketrapset.png)   
+
+### Wooden Plate  
+![](https://illarion.org/~devserver/items/src/main/resources/items/plate_empty.png)  
 
 ### Wooden Shovel
 ![](https://illarion.org/~devserver/items/src/main/resources/items/holzkelle.png)  
