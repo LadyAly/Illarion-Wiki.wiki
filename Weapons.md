@@ -1,12 +1,18 @@
 ### Blunt Weapons 
 
 Cleric's Staff
-![](https://illarion.org/~devserver/items/src/main/resources/items/stab2.png)
+![](https://illarion.org/~devserver/items/src/main/resources/items/stab2.png)  
+
+Halberd  
+![](https://illarion.org/~devserver/items/src/main/resources/items/stab6.png)  
 
 Skull Staff
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab.png)  
 
 ### Magical Weapons  
+
+Mage's Staff 
+![](https://illarion.org/~devserver/items/src/main/resources/items/stab5.png)  
 
 Simple Mage's Staff
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab4.png)   
@@ -21,11 +27,17 @@ Shortbow
 
 ### Slashing Weapons  
 
+Longswords - gilded/coppered 
+![](https://illarion.org/~devserver/items/src/main/resources/items/longsword_gold.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/longsword_copper.png)  
+
 Sabre  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/sabre2.png)    
 
 Serinjah Sword  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/schwert1.png)   
+
+Shortsword 
+![](https://illarion.org/~devserver/items/src/main/resources/items/schwert3.png)  
 
 ### Stabbing Weapons  
 
