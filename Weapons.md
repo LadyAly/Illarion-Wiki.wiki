@@ -44,7 +44,7 @@ Shortsword
 
 ### Slashing Weapons two handed  
 
-Battleaxe gilded/coppered 
+Battleaxe gilded/coppered   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe_gold.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe_copper.png)   
 
 Doube Axe  
