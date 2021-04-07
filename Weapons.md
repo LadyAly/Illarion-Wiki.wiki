@@ -1,18 +1,33 @@
 ### Blunt Weapons 
 
+Battle Flail (Morning Star)  
+![](https://illarion.org/~devserver/items/src/main/resources/items/morningstar.png)    
+
 Battle Staff  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/kampfstab.png)  
 
 Cleric's Staff  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab2.png)  
 
+Mace  
+![](https://illarion.org/~devserver/items/src/main/resources/items/mace.png)  
+
 Skull Staff  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab.png)  
 
+Warhammer  
+![](https://illarion.org/~devserver/items/src/main/resources/items/warhammer.png)  
+
 ### Magical Weapons  
+
+Elven Mage's Staff  
+![](https://illarion.org/~devserver/items/src/main/resources/items/staff2.png)  
 
 Mage's Staff   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab5.png)  
+
+Ornate Mage's Staff  
+![](https://illarion.org/~devserver/items/src/main/resources/items/staff.png)  
 
 Simple Mage's Staff  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab4.png)   
@@ -21,6 +36,9 @@ Simple Mage's Staff
 
 Crossbow   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/crossbow.png)  
+
+Javelin 
+![](https://illarion.org/~devserver/items/src/main/resources/items/wurfspeer.png)  
 
 Shortbow    
 ![](https://illarion.org/~devserver/items/src/main/resources/items/bogen.png)  
@@ -44,8 +62,8 @@ Shortsword
 
 ### Slashing Weapons two handed  
 
-Battleaxe gilded/coppered   
-![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe_gold.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe_copper.png)   
+Battleaxe gilded/silvered/coppered   
+![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe_gold.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe_silver.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe_copper.png)   
 
 Doube Axe  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/doppelaxt.png)  
