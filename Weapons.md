@@ -69,7 +69,7 @@ Shortsword
 Waraxe  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/zwergenaxt.png)  
 
-Wooden Sword ( used for training )
+Wooden Sword ( used for training )  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/wooden_sword.png)  
 
 ### Slashing Weapons two handed  
