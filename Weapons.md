@@ -32,16 +32,22 @@ Ornate Mage's Staff
 Simple Mage's Staff  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab4.png)   
 
+Wand  
+![](https://illarion.org/~devserver/items/src/main/resources/items/magicwand.png)  
+
 ### Ranged Weapons   
 
 Crossbow   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/crossbow.png)  
 
-Javelin 
+Javelin   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/wurfspeer.png)  
 
 Shortbow    
 ![](https://illarion.org/~devserver/items/src/main/resources/items/bogen.png)  
+
+Throwing Star  
+![](https://illarion.org/~devserver/items/src/main/resources/items/wurfstern.png)  
 
 ### Slashing Weapons  one handed
 
@@ -58,12 +64,18 @@ Serinjah Sword
 ![](https://illarion.org/~devserver/items/src/main/resources/items/schwert1.png)   
 
 Shortsword   
-![](https://illarion.org/~devserver/items/src/main/resources/items/schwert3.png)  
+![](https://illarion.org/~devserver/items/src/main/resources/items/schwert3.png)   
+
+Waraxe  
+![](https://illarion.org/~devserver/items/src/main/resources/items/zwergenaxt.png)  
+
+Wooden Sword ( used for training )
+![](https://illarion.org/~devserver/items/src/main/resources/items/wooden_sword.png)  
 
 ### Slashing Weapons two handed  
 
-Battleaxe gilded/silvered/coppered   
-![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe_gold.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe_silver.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe_copper.png)   
+Battleaxe merinium/gilded/silvered/coppered   
+![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe_merinium.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe_gold.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe_silver.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe_copper.png)   
 
 Doube Axe  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/doppelaxt.png)  
@@ -84,6 +96,9 @@ Longaxe
 
 Dagger  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch2.png)  
+
+Dagger merinium/gilded/silvered/coppered    
+![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_merinium.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_gold.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_silver.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_copper.png)     
 
 Malachin Dagger  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/opferdolch.png)  
