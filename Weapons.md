@@ -3,9 +3,6 @@
 Cleric's Staff  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab2.png)  
 
-Halberd   
-![](https://illarion.org/~devserver/items/src/main/resources/items/stab6.png)  
-
 Skull Staff  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab.png)  
 
@@ -25,10 +22,10 @@ Crossbow
 Shortbow    
 ![](https://illarion.org/~devserver/items/src/main/resources/items/bogen.png)  
 
-### Slashing Weapons  
+### Slashing Weapons  one handed
 
-Longswords - gilded/coppered   
-![](https://illarion.org/~devserver/items/src/main/resources/items/longsword_gold.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/longsword_copper.png)  
+Longswords - gilded/silvered/coppered   
+![](https://illarion.org/~devserver/items/src/main/resources/items/longsword_gold.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/longsword_silver.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/longsword_copper.png)  
 
 Sabre  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/sabre2.png)    
@@ -39,7 +36,18 @@ Serinjah Sword
 Shortsword   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/schwert3.png)  
 
-### Stabbing Weapons  
+### Slashing Weapons two handed  
+
+Halberd   
+![](https://illarion.org/~devserver/items/src/main/resources/items/stab6.png)  
+
+Longaxe  
+![](https://illarion.org/~devserver/items/src/main/resources/items/langaxt.png)  
+
+### Stabbing Weapons   
+
+Malachin Dagger
+![](https://illarion.org/~devserver/items/src/main/resources/items/opferdolch.png)  
 
 simple Dagger  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch1.png)  
