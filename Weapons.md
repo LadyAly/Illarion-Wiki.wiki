@@ -112,10 +112,10 @@ Malachin Dagger
 Ornate Dagger  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3.png)  
 
-Partisan **_lvl 60_ **  
+Partisan **_lvl 60_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/weapon3.png)
 
-Ranseur **_lvl 30_ **    
+Ranseur **_lvl 30_**    
 ![](https://illarion.org/~devserver/items/src/main/resources/items/weapon.png)
 
 simple Dagger  
