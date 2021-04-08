@@ -36,7 +36,7 @@ Simple Mage's Staff  **_lvl 30_**
 Spiked Mace **_lvl 80_**   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/weapon4.png)  
 
-Skull Staff  
+Skull Staff  **_lvl 10_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab.png)  
 
 Warhammer  
