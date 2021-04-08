@@ -109,6 +109,9 @@ Dagger
 Dagger merinium/gilded/silvered/coppered    
 ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_merinium.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_gold.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_silver.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_copper.png)    
 
+Glaive  **_lvl 20_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/spear2.png) 
+
 Halberd   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab6.png)   
 
@@ -126,6 +129,9 @@ Ranseur **_lvl 30_**
 
 simple Dagger  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch1.png)  
+
+simple Spear **(used for training _lvl 0_)**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/spear.png)  
 
 Snake Spear **_lvl 10_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/weapon1.png)  
