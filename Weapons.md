@@ -3,11 +3,17 @@
 Battle Flail (Morning Star)  **_lvl 30_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/morningstar.png)    
 
+Battle Hammer **_lvl 60_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/hammertime.png)
+
 Battle Staff  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/kampfstab.png)  
 
 Cleric's Staff  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab2.png)   
+
+Dwarven Hammer  **_lvl 90_**   
+![](https://illarion.org/~devserver/items/src/main/resources/items/heavy_hammer.png)  
 
 Elven Mage's Staff   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/staff2.png)    
@@ -126,3 +132,6 @@ Snake Spear **_lvl 10_**
 
 Twinblade Ranseur  **_lvl 80_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/weapon2.png)  
+
+Wooden Dagger **( used for training only _lvl 0_)**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/wooden_dagger.png) 
