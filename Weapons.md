@@ -21,7 +21,7 @@ Elven Mage's Staff   **_lvl 70_**
 Mace  **_lvl 10_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/mace.png)  
 
-Mage's Staff   **_lvl 50_**
+Mage's Staff   **_lvl 50_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab5.png)   
 
 Maul  **_lvl 40_**  
