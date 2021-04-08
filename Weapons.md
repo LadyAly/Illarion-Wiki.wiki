@@ -1,6 +1,6 @@
 ### Blunt Weapons 
 
-Battle Flail (Morning Star)  **_lvl 30_  **
+Battle Flail (Morning Star)  **_lvl 30_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/morningstar.png)    
 
 Battle Staff  
