@@ -1,6 +1,6 @@
 ### Blunt Weapons 
 
-Battle Flail (Morning Star)  _lvlo 30_  
+Battle Flail (Morning Star)  **_lvl 30_  **
 ![](https://illarion.org/~devserver/items/src/main/resources/items/morningstar.png)    
 
 Battle Staff  
@@ -12,13 +12,13 @@ Cleric's Staff
 Elven Mage's Staff   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/staff2.png)    
 
-Mace  _lvl 10_  
+Mace  **_lvl 10_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/mace.png)  
 
 Mage's Staff   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab5.png)   
 
-Maul _lvl 40_  
+Maul  **_lvl 40_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/hammertime.png)  
 
 Ornate Mage's Staff  
@@ -27,7 +27,7 @@ Ornate Mage's Staff
 Simple Mage's Staff  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab4.png)   
 
-Spiked Mace _lvl 80_  
+Spiked Mace** _lvl 80_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/weapon4.png)  
 
 Skull Staff  
@@ -75,7 +75,7 @@ Shortsword
 Waraxe  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/zwergenaxt.png)  
 
-Wooden Sword ( used for training _lvl 0_)   
+Wooden Sword ( u**sed for training _lvl 0_**)   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/wooden_sword.png)  
 
 ### Slashing Weapons two handed  
@@ -112,17 +112,17 @@ Malachin Dagger
 Ornate Dagger  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3.png)  
 
-Partisan  _lvl 60_  
+Partisan ** _lvl 60_  **
 ![](https://illarion.org/~devserver/items/src/main/resources/items/weapon3.png)
 
-Ranseur _lvl 30_   
+Ranseur **_lvl 30**_   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/weapon.png)
 
 simple Dagger  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch1.png)  
 
-Snake Spear  _lvl 10_  
+Snake Spear ** _lvl 10_  **
 ![](https://illarion.org/~devserver/items/src/main/resources/items/weapon1.png)  
 
-Twinblade Ranseur  _lvl 80_  
+Twinblade Ranseur  **_lvl 80_  **
 ![](https://illarion.org/~devserver/items/src/main/resources/items/weapon2.png)  
