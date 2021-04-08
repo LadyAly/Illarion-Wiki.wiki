@@ -12,7 +12,7 @@ Cleric's Staff
 Elven Mage's Staff   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/staff2.png)    
 
-Mace  
+Mace  _lvl 10_  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/mace.png)  
 
 Mage's Staff   
@@ -69,7 +69,7 @@ Shortsword
 Waraxe  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/zwergenaxt.png)  
 
-Wooden Sword ( used for training )  
+Wooden Sword ( used for training _lvl 0_)   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/wooden_sword.png)  
 
 ### Slashing Weapons two handed  
@@ -106,14 +106,14 @@ Malachin Dagger
 Ornate Dagger  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3.png)  
 
-Ranseur _lvl 30_ 
+Ranseur _lvl 30_   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/weapon.png)
 
 simple Dagger  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch1.png)  
 
-Snake Spear  
+Snake Spear  _lvl 10_  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/weapon1.png)  
 
-Twinblade Ranseur  
+Twinblade Ranseur  _lvl 80_  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/weapon2.png)  
