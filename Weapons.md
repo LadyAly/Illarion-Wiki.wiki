@@ -6,10 +6,10 @@ Battle Flail (Morning Star)  **_lvl 30_**
 Battle Hammer **_lvl 60_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/hammertime.png)
 
-Battle Staff  
+Battle Staff  **_lvl 80_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/kampfstab.png)  
 
-Cleric's Staff  
+Cleric's Staff  **_lvl 15_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab2.png)   
 
 Dwarven Hammer  **_lvl 90_**   
@@ -44,18 +44,18 @@ Warhammer
 
 ### Magical Weapons    
 
-Wand  
+Wand  **_lvl 60_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/magicwand.png)  
 
 ### Ranged/Distance Weapons   
 
-Crossbow   
+Crossbow   **_lvl 60_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/crossbow.png)  
 
-Javelin   
+Javelin   **_lvl 70_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/wurfspeer.png)  
 
-Shortbow    
+Shortbow    **_lvl 10_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/bogen.png)  
 
 Throwing Star  
@@ -122,10 +122,16 @@ Ornate Dagger
 ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3.png)  
 
 Partisan **_lvl 60_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/weapon3.png)
+![](https://illarion.org/~devserver/items/src/main/resources/items/weapon3.png)  
+
+Partisan of Light  **_lvl 100_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/weapon3_magical.png)  
 
 Ranseur **_lvl 30_**    
-![](https://illarion.org/~devserver/items/src/main/resources/items/weapon.png)
+![](https://illarion.org/~devserver/items/src/main/resources/items/weapon.png)  
+
+Shadow Ranseur **_lvl 90_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/weapon2_magical.png)  
 
 simple Dagger  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch1.png)  
@@ -138,6 +144,12 @@ Snake Spear **_lvl 10_**
 
 Twinblade Ranseur  **_lvl 80_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/weapon2.png)  
+
+Viper Spear  **_lvl 20_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_1049.png) 
+
+Volgue **_lvl 40_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/spear3.png)  
 
 Wooden Dagger **( used for training _lvl 0_)**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/wooden_dagger.png) 
