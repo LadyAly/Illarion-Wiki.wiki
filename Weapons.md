@@ -27,7 +27,7 @@ Ornate Mage's Staff
 Simple Mage's Staff  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab4.png)   
 
-Spiked Mace** _lvl 80_**  
+Spiked Mace **_lvl 80_**   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/weapon4.png)  
 
 Skull Staff  
