@@ -133,5 +133,5 @@ Snake Spear **_lvl 10_**
 Twinblade Ranseur  **_lvl 80_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/weapon2.png)  
 
-Wooden Dagger **( used for training only _lvl 0_)**  
+Wooden Dagger **( used for training _lvl 0_)**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/wooden_dagger.png) 
