@@ -15,22 +15,22 @@ Cleric's Staff  **_lvl 15_**
 Dwarven Hammer  **_lvl 90_**   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/heavy_hammer.png)  
 
-Elven Mage's Staff   
+Elven Mage's Staff   **_lvl 70_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/staff2.png)    
 
 Mace  **_lvl 10_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/mace.png)  
 
-Mage's Staff   
+Mage's Staff   **_lvl 50_**
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab5.png)   
 
 Maul  **_lvl 40_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/hammertime.png)  
 
-Ornate Mage's Staff  
+Ornate Mage's Staff  **_lvl 90_**
 ![](https://illarion.org/~devserver/items/src/main/resources/items/staff.png)   
 
-Simple Mage's Staff  
+Simple Mage's Staff  **_lvl 30_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab4.png)   
 
 Spiked Mace **_lvl 80_**   
