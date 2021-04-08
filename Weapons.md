@@ -27,7 +27,7 @@ Mage's Staff   **_lvl 50_**
 Maul  **_lvl 40_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/hammertime.png)  
 
-Ornate Mage's Staff  **_lvl 90_**
+Ornate Mage's Staff  **_lvl 90_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/staff.png)   
 
 Simple Mage's Staff  **_lvl 30_**  
