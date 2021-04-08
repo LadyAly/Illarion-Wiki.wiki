@@ -1,6 +1,6 @@
 ### Blunt Weapons 
 
-Battle Flail (Morning Star)  
+Battle Flail (Morning Star)  _lvlo 30_  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/morningstar.png)    
 
 Battle Staff  
@@ -18,11 +18,17 @@ Mace  _lvl 10_
 Mage's Staff   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab5.png)   
 
+Maul _lvl 40_  
+![](https://illarion.org/~devserver/items/src/main/resources/items/hammertime.png)  
+
 Ornate Mage's Staff  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/staff.png)   
 
 Simple Mage's Staff  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab4.png)   
+
+Spiked Mace _lvl 80_  
+![](https://illarion.org/~devserver/items/src/main/resources/items/weapon4.png)  
 
 Skull Staff  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab.png)  
@@ -105,6 +111,9 @@ Malachin Dagger
 
 Ornate Dagger  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3.png)  
+
+Partisan  _lvl 60_  
+![](https://illarion.org/~devserver/items/src/main/resources/items/weapon3.png)
 
 Ranseur _lvl 30_   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/weapon.png)
