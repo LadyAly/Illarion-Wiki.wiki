@@ -7,10 +7,22 @@ Battle Staff
 ![](https://illarion.org/~devserver/items/src/main/resources/items/kampfstab.png)  
 
 Cleric's Staff  
-![](https://illarion.org/~devserver/items/src/main/resources/items/stab2.png)  
+![](https://illarion.org/~devserver/items/src/main/resources/items/stab2.png)   
+
+Elven Mage's Staff   
+![](https://illarion.org/~devserver/items/src/main/resources/items/staff2.png)    
 
 Mace  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/mace.png)  
+
+Mage's Staff   
+![](https://illarion.org/~devserver/items/src/main/resources/items/stab5.png)   
+
+Ornate Mage's Staff  
+![](https://illarion.org/~devserver/items/src/main/resources/items/staff.png)   
+
+Simple Mage's Staff  
+![](https://illarion.org/~devserver/items/src/main/resources/items/stab4.png)   
 
 Skull Staff  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab.png)  
@@ -18,24 +30,12 @@ Skull Staff
 Warhammer  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/warhammer.png)  
 
-### Magical Weapons  
-
-Elven Mage's Staff  
-![](https://illarion.org/~devserver/items/src/main/resources/items/staff2.png)  
-
-Mage's Staff   
-![](https://illarion.org/~devserver/items/src/main/resources/items/stab5.png)  
-
-Ornate Mage's Staff  
-![](https://illarion.org/~devserver/items/src/main/resources/items/staff.png)  
-
-Simple Mage's Staff  
-![](https://illarion.org/~devserver/items/src/main/resources/items/stab4.png)   
+### Magical Weapons    
 
 Wand  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/magicwand.png)  
 
-### Ranged Weapons   
+### Ranged/Distance Weapons   
 
 Crossbow   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/crossbow.png)  
@@ -83,9 +83,6 @@ Doube Axe
 Greatsword  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/bihaender.png)  
 
-Halberd   
-![](https://illarion.org/~devserver/items/src/main/resources/items/stab6.png)  
-
 Large Waraxe  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/waraxe.png)  
 
@@ -98,7 +95,10 @@ Dagger
 ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch2.png)  
 
 Dagger merinium/gilded/silvered/coppered    
-![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_merinium.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_gold.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_silver.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_copper.png)     
+![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_merinium.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_gold.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_silver.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_copper.png)    
+
+Halberd   
+![](https://illarion.org/~devserver/items/src/main/resources/items/stab6.png)   
 
 Malachin Dagger  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/opferdolch.png)  
@@ -106,5 +106,14 @@ Malachin Dagger
 Ornate Dagger  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3.png)  
 
+Ranseur _lvl 30_ 
+![](https://illarion.org/~devserver/items/src/main/resources/items/weapon.png)
+
 simple Dagger  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch1.png)  
+
+Snake Spear  
+![](https://illarion.org/~devserver/items/src/main/resources/items/weapon1.png)  
+
+Twinblade Ranseur  
+![](https://illarion.org/~devserver/items/src/main/resources/items/weapon2.png)  
