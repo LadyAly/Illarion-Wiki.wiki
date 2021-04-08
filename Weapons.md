@@ -1,4 +1,4 @@
-### Blunt Weapons 
+### Blunt Weapons One/Two handed
 
 Battle Flail (Morning Star)  **_lvl 30_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/morningstar.png)    
@@ -39,7 +39,7 @@ Spiked Mace **_lvl 80_**
 Skull Staff  **_lvl 10_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab.png)  
 
-Warhammer  
+Warhammer  **_lvl 60_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/warhammer.png)  
 
 ### Magical Weapons    
