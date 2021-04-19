@@ -130,7 +130,7 @@ Throwing Star
 
 ### Slashing Weapons  one handed  
 
-Light Battleaxe **_lvl 0_**
+Light Battleaxe **_lvl 0_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe.png) 
 
 Longswords - merinium/gilded/silvered/coppered   
@@ -159,7 +159,7 @@ Wooden Sword ( u**sed for training _lvl 0_**)
 Battleaxe merinium/gilded/silvered/coppered   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe_merinium.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe_gold.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe_silver.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe_copper.png)   
 
-Doube Axe  
+Double Axe  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/doppelaxt.png)  
 
 Greatsword  
