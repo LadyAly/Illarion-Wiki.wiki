@@ -42,8 +42,8 @@ Spiked Mace **_lvl 80_**
 Skull Staff  **_lvl 10_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab.png)  
 
-War Flail **_lvl 40_**
-![](https://illarion.org/~devserver/items/src/main/resources/items/morningstar_old.png)  
+War Flail **_lvl 40_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/morningstar_old.png)   
 
 Warhammer  **_lvl 60_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/warhammer.png)  
