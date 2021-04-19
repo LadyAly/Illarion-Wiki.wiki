@@ -57,7 +57,7 @@ Spiked Mace **_lvl 80_**
 Skull Staff  **_lvl 10_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab.png)  
 
-Walking Stick **_lvl 0_** (RP uses mostly)
+Walking Stick **_lvl 0_** (RP uses mostly)  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/Wanderstab.png)
 
 War Flail **_lvl 50_**  
