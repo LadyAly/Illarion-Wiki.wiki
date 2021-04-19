@@ -27,6 +27,9 @@ Mage's Staff   **_lvl 50_**
 Maul  **_lvl 40_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/hammertime.png)  
 
+Nail Club **_lvl 20_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/club.png)
+
 Ornate Mage's Staff  **_lvl 90_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/staff.png)   
 
@@ -39,8 +42,14 @@ Spiked Mace **_lvl 80_**
 Skull Staff  **_lvl 10_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab.png)  
 
+War Flail **_lvl 40_**
+![](https://illarion.org/~devserver/items/src/main/resources/items/morningstar_old.png)  
+
 Warhammer  **_lvl 60_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/warhammer.png)  
+
+Wooden Club  **( used for training _lvl 0_)**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/club.png)  
 
 ### Magical Weapons    
 
