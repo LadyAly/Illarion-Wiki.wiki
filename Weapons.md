@@ -15,8 +15,14 @@ Cleric's Staff  **_lvl 15_**
 Dwarven Hammer  **_lvl 90_**   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/heavy_hammer.png)  
 
+Dwarven Stormhammer  **_lvl 100_**   
+![](https://illarion.org/~devserver/items/src/main/resources/items/heavy_hammer_magical.png)  
+
 Elven Mage's Staff   **_lvl 70_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/staff2.png)    
+![](https://illarion.org/~devserver/items/src/main/resources/items/staff2.png)  
+
+Heavy Hammer **_lvl 70_**   
+![](https://illarion.org/~devserver/items/src/main/resources/items/heavy_hammer.png)  
 
 Mace  **_lvl 10_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/mace.png)  
@@ -42,7 +48,7 @@ Spiked Mace **_lvl 80_**
 Skull Staff  **_lvl 10_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab.png)  
 
-War Flail **_lvl 40_**  
+War Flail **_lvl 50_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/morningstar_old.png)   
 
 Warhammer  **_lvl 60_**  
@@ -61,8 +67,23 @@ Wand  **_lvl 60_**
 Crossbow   **_lvl 60_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/crossbow.png)  
 
+Elven Shortbow  **_lvl 70_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/bow_bright1.png)  
+
+Hunting Bow  **_lvl 40_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/strange_bow1.png)  
+
 Javelin   **_lvl 70_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/wurfspeer.png)  
+
+Long Bow **_lvl 50_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/longbow1.png)  
+
+Riders Bow  **_lvl 20_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/strange_recurve_bow.png)  
+
+Serinjah's Riders Bow **_lvl 30_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/strange_recurve_bow.png)
 
 Shortbow    **_lvl 10_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/bogen.png)  
