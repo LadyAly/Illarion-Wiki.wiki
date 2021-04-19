@@ -128,7 +128,10 @@ Shortbow    **_lvl 10_**
 Throwing Star  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/wurfstern.png)  
 
-### Slashing Weapons  one handed
+### Slashing Weapons  one handed  
+
+Light Battleaxe **_lvl 0_**
+![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe.png) 
 
 Longswords - merinium/gilded/silvered/coppered   
  ![](https://illarion.org/~devserver/items/src/main/resources/items/longsword_merinium.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/longsword_gold.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/longsword_silver.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/longsword_copper.png)  
@@ -163,7 +166,7 @@ Greatsword
 ![](https://illarion.org/~devserver/items/src/main/resources/items/bihaender.png)  
 
 Large Waraxe  
-![](https://illarion.org/~devserver/items/src/main/resources/items/waraxe.png)  
+![](https://illarion.org/~devserver/items/src/main/resources/items/waraxe.png)   
 
 Longaxe  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/langaxt.png)  
@@ -173,7 +176,7 @@ Longaxe
 Dagger  **_lvl 10_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch2.png)  
 
-Dagger merinium/gilded **_lvl 70_**/silvered **_lvl 60_**/coppered **_lvl 30_**    
+Dagger merinium  **_lvl 90_**/gilded **_lvl 70_**/silvered **_lvl 60_**/coppered **_lvl 30_**    
 ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_merinium.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_gold.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_silver.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_copper.png)    
 
 Divine Volgue **_lvl 70_**  
@@ -182,8 +185,11 @@ Divine Volgue **_lvl 70_**
 Glaive  **_lvl 20_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/spear2.png) 
 
-Halberd   **_lvl 50_**
+Halberd   **_lvl 50_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab6.png)   
+
+Magical Dagger  **_lvl 100_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/dagger_blue_glow.png)  
 
 Malachin Dagger  **_lvl 85_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/opferdolch.png)  
@@ -205,6 +211,9 @@ Rapier **_lvl 80_**
 
 Red Dagger  **_lvl 50_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/sml_dagger.png)  
+
+Ref Fire Dagger  **_lvl 100_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/sml_mag_dagger.png)  
 
 Ritual Dagger  **_lvl 75_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/dagger_glow.png)  
