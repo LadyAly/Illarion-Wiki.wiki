@@ -127,10 +127,10 @@ Serinjah's Riders Bow **_lvl 30_**
 Shortbow    **_lvl 10_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/bogen.png)  
 
-Throwing Star  
+Throwing Star  **_lvl 80_**
 ![](https://illarion.org/~devserver/items/src/main/resources/items/wurfstern.png)    
 
-Drow Bow ( loot drop )  
+Drow Bow ( loot drop )  **_lvl 100_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/dark_spiked_bow.png) 
 
 ### Slashing Weapons  one handed  
