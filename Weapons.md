@@ -127,7 +127,7 @@ Serinjah's Riders Bow **_lvl 30_**
 Shortbow    **_lvl 10_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/bogen.png)  
 
-Throwing Star  **_lvl 80_**
+Throwing Star  **_lvl 80_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/wurfstern.png)    
 
 Drow Bow ( loot drop )  **_lvl 100_**  
