@@ -130,6 +130,9 @@ Shortbow    **_lvl 10_**
 Throwing Star  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/wurfstern.png)  
 
+Drow Bow ( loot drop )
+![](https://illarion.org/~devserver/items/src/main/resources/items/dark_spiked_bow.png) 
+
 ### Slashing Weapons  one handed  
 
 Light Battleaxe **_lvl 0_**  
