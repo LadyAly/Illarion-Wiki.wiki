@@ -1,43 +1,19 @@
 ### Blunt Weapons One/Two handed  
 
-Adept's Staff  **_lvl 40_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/stab4.png)  
+Walking Stick **_lvl 0_** (RP uses mostly)  
+![](https://illarion.org/~devserver/items/src/main/resources/items/Wanderstab.png)  
 
-Battle Flail (Morning Star)  **_lvl 30_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/morningstar.png)    
+Wooden Club  **( used for training _lvl 0_)**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/club.png)  
 
-Battle Hammer **_lvl 60_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/hammertime.png)
+Mace  **_lvl 10_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/mace.png)   
 
-Battle Staff  **_lvl 80_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/kampfstab.png)  
+Skull Staff  **_lvl 10_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/stab.png)   
 
 Cleric's Staff  **_lvl 15_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab2.png)   
-
-Dwarven Hammer  **_lvl 90_**   
-![](https://illarion.org/~devserver/items/src/main/resources/items/heavy_hammer.png)  
-
-Dwarven Stormhammer  **_lvl 100_**   
-![](https://illarion.org/~devserver/items/src/main/resources/items/heavy_hammer_magical.png)  
-
-Elven Mage's Staff   **_lvl 70_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/staff2.png)  
-
-Heavy Hammer **_lvl 70_**   
-![](https://illarion.org/~devserver/items/src/main/resources/items/heavy_hammer.png)  
-
-Mace  **_lvl 10_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/mace.png)  
-
-Mage's Staff   **_lvl 50_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/stab5.png)   
-
-Master's Staff  **_lvl 100_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/staff.png)  
-
-Maul  **_lvl 40_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/hammertime.png)  
 
 Nail Club **_lvl 20_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/club.png)  
@@ -45,29 +21,55 @@ Nail Club **_lvl 20_**
 Novice's Staff **_lvl 20_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab5.png)  
 
-Ornate Mage's Staff  **_lvl 90_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/staff.png)   
-
 Simple Mage's Staff  **_lvl 30_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab4.png)   
 
-Spiked Mace **_lvl 80_**   
-![](https://illarion.org/~devserver/items/src/main/resources/items/weapon4.png)  
+Battle Flail (Morning Star)  **_lvl 30_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/morningstar.png)   
 
-Skull Staff  **_lvl 10_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/stab.png)  
+Maul  **_lvl 40_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/hammertime.png)  
 
-Walking Stick **_lvl 0_** (RP uses mostly)  
-![](https://illarion.org/~devserver/items/src/main/resources/items/Wanderstab.png)
+Adept's Staff  **_lvl 40_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/stab4.png)   
+
+Mage's Staff   **_lvl 50_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/stab5.png)   
 
 War Flail **_lvl 50_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/morningstar_old.png)   
 
+Battle Hammer **_lvl 60_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/hammertime.png)   
+
 Warhammer  **_lvl 60_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/warhammer.png)  
 
-Wooden Club  **( used for training _lvl 0_)**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/club.png)  
+Heavy Hammer **_lvl 70_**   
+![](https://illarion.org/~devserver/items/src/main/resources/items/heavy_hammer.png)    
+
+Elven Mage's Staff   **_lvl 70_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/staff2.png)   
+
+Battle Staff  **_lvl 80_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/kampfstab.png) 
+
+Spiked Mace **_lvl 80_**   
+![](https://illarion.org/~devserver/items/src/main/resources/items/weapon4.png)    
+
+Ornate Mage's Staff  **_lvl 90_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/staff.png)   
+
+Dwarven Hammer  **_lvl 90_**   
+![](https://illarion.org/~devserver/items/src/main/resources/items/heavy_hammer.png)   
+
+Dwarven Stormhammer  **_lvl 100_**   
+![](https://illarion.org/~devserver/items/src/main/resources/items/heavy_hammer_magical.png)    
+
+Master's Staff  **_lvl 100_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/staff.png)  
+
+
 
 ### Magical Weapons    
 
