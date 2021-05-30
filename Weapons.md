@@ -138,6 +138,9 @@ Drow Bow ( loot drop )  **_lvl 100_**
 Light Battleaxe **_lvl 0_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe.png) 
 
+Halfling Axe **lvl 10**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/small_axe.png)  
+
 Longswords - merinium/gilded/silvered/coppered   
  ![](https://illarion.org/~devserver/items/src/main/resources/items/longsword_merinium.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/longsword_gold.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/longsword_silver.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/longsword_copper.png)  
 
@@ -156,10 +159,11 @@ Shortsword
 Waraxe  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/zwergenaxt.png)  
 
-Wooden Sword ( u**sed for training _lvl 0_**)   
+Wooden Sword ( **used for training _lvl 0_**)   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/wooden_sword.png)  
 
 ### Slashing Weapons two handed  
+
 
 Battleaxe merinium/gilded/silvered/coppered   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe_merinium.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe_gold.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe_silver.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe_copper.png)   
