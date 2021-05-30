@@ -133,13 +133,40 @@ Throwing Star  **_lvl 80_**
 Drow Bow ( loot drop )  **_lvl 100_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/dark_spiked_bow.png) 
 
-### Slashing Weapons  one handed  
+### Slashing Weapons/Axes  one handed  
 
 Light Battleaxe **_lvl 0_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe.png) 
+![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe.png)  
 
-Halfling Axe **lvl 10**  
+Halfling Axe _**lvl 10**  _
 ![](https://illarion.org/~devserver/items/src/main/resources/items/small_axe.png)  
+
+Battle Axe **_lvl 30_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/axe2.png)  
+
+Coppered Battleaxe **_lvl 40_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe_copper.png)  
+
+Silvered Battleaxe **_lvl 50_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe_silver.png)  
+
+Gilded Battleaxe **_lvl 60_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe_gold.png)  
+
+Orc Axe **_lvl 70_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/doubleaxe2.png)  
+
+Dwarven Axe **_lvl 80_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/round_axe.png)  
+
+Merinium-plated Battleaxe **_lvl 90_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe_merinium.png)  
+
+Magical Dwarven Axe **_lvl 100_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/round_axe_blue.png)  
+
+
+### Slashing Weapons Swords one handed
 
 Longswords - merinium/gilded/silvered/coppered   
  ![](https://illarion.org/~devserver/items/src/main/resources/items/longsword_merinium.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/longsword_gold.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/longsword_silver.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/longsword_copper.png)  
