@@ -242,7 +242,7 @@ Waraxe  **_lvl 50_**
 Large Waraxe  **_lvl 60_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/waraxe.png)   
 
-Cleaver Axe **_lvl 70_**
+Cleaver Axe **_lvl 70_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/langaxt.png)  
 
 Double Axe **_lvl 80_**  
