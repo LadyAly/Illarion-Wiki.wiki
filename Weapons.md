@@ -174,10 +174,10 @@ Wooden Sword ( **used for training _lvl 0_**)
 Machete **_lvl 0_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/schwert3.png)  
 
-Sabre  **_lvl 10_**
+Sabre  **_lvl 10_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/sabre2.png) 
 
-Shortsword   **_lvl 20_**
+Shortsword   **_lvl 20_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/schwert3.png)  
 
 Serinjah Sword  **_lvl 30_**  
