@@ -138,7 +138,7 @@ Drow Bow ( loot drop )  **_lvl 100_**
 Light Battleaxe **_lvl 0_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe.png)  
 
-Halfling Axe _**lvl 10**  _
+Halfling Axe **_lvl 10_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/small_axe.png)  
 
 Battle Axe **_lvl 30_**  
@@ -166,46 +166,108 @@ Magical Dwarven Axe **_lvl 100_**
 ![](https://illarion.org/~devserver/items/src/main/resources/items/round_axe_blue.png)  
 
 
-### Slashing Weapons Swords one handed
-
-Longswords - merinium/gilded/silvered/coppered   
- ![](https://illarion.org/~devserver/items/src/main/resources/items/longsword_merinium.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/longsword_gold.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/longsword_silver.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/longsword_copper.png)  
-
-Longsword Fire  
-![](https://illarion.org/~devserver/items/src/main/resources/items/fsword-0.png)  
-
-Sabre  
-![](https://illarion.org/~devserver/items/src/main/resources/items/sabre2.png)    
-
-Serinjah Sword  
-![](https://illarion.org/~devserver/items/src/main/resources/items/schwert1.png)   
-
-Shortsword   
-![](https://illarion.org/~devserver/items/src/main/resources/items/schwert3.png)   
-
-Waraxe  
-![](https://illarion.org/~devserver/items/src/main/resources/items/zwergenaxt.png)  
+### Slashing Weapons Swords one handed  
 
 Wooden Sword ( **used for training _lvl 0_**)   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/wooden_sword.png)  
 
-### Slashing Weapons two handed  
+Machete **_lvl 0_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/schwert3.png)  
 
+Sabre  **_lvl 10_**
+![](https://illarion.org/~devserver/items/src/main/resources/items/sabre2.png) 
 
-Battleaxe merinium/gilded/silvered/coppered   
-![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe_merinium.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe_gold.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe_silver.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe_copper.png)   
+Shortsword   **_lvl 20_**
+![](https://illarion.org/~devserver/items/src/main/resources/items/schwert3.png)  
 
-Double Axe  
-![](https://illarion.org/~devserver/items/src/main/resources/items/doppelaxt.png)  
+Serinjah Sword  **_lvl 30_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/schwert1.png)    
 
-Greatsword  
-![](https://illarion.org/~devserver/items/src/main/resources/items/bihaender.png)  
+Scimitar **_lvl 40_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/krummsaebel.png)  
 
-Large Waraxe  
+Longsword **_lvl 50_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/longsword1.png)  
+
+Longsword coppered **_lvl 60_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/longsword_copper.png)  
+
+Broadsword **_lvl 70_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/broadsword.png)  
+
+Elven Sword **_lvl 70_**
+![](https://illarion.org/~devserver/items/src/main/resources/items/sabre1.png)  
+
+Longsword silvered **_lvl 70_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/longsword_silver.png)  
+
+Elven Rainbowsword **_lvl 80_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/rainbowsword.png)  
+
+Longsword gilded **_lvl 80_**   
+![](https://illarion.org/~devserver/items/src/main/resources/items/longsword_gold.png)  
+
+Snake Sword **_lvl 80_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/snake_sword.png)  
+
+Fire Longsword **_lvl 90_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/fsword-0.png)  
+
+Magical Longsword **_lvl 90_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/longsword_magic1.png)  
+
+Magical Serinjah Sword **_lvl 90_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/lightningswd-0.png)  
+
+Longsword merinium plated **_lvl 90_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/longsword_merinium.png)  
+
+Fire Broadsword **_lvl 100_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/magic_broadsword3.png)  
+
+Magical Broadsword **_lvl 100_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/magic_broadsword1.png)  
+
+### Slashing Weapons two handed  Axes
+
+Executioner Axe **_lvl 0_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/longaxe.png)  
+
+Longaxe  **_lvl 10_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/langaxt.png)  
+
+Waraxe  **_lvl 50_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/zwergenaxt.png)  
+
+Large Waraxe  **_lvl 60_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/waraxe.png)   
 
-Longaxe  
+Cleaver Axe **_lvl 70_**
 ![](https://illarion.org/~devserver/items/src/main/resources/items/langaxt.png)  
+
+Double Axe **_lvl 80_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/doppelaxt.png)  
+
+Fire War Axe **_lvl 90_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/fire_axe.png)  
+
+Large Fire War Axe **_lvl 90_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/fire_axe2.png)  
+
+Magical War Axe **_lvl 100_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ice_axe.png)  
+
+### Slashing Weapons two handed Swords  
+
+Flamberge **_lvl 20_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/longsword2.png)  
+
+Greatsword **_lvl 30_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/bihaender.png)  
+
+Claymore **_lvl 40_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/bihaender.png)  
+
 
 ### Stabbing Weapons   
 
