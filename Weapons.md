@@ -268,6 +268,9 @@ Greatsword **_lvl 30_**
 Claymore **_lvl 40_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/bihaender.png)  
 
+Two handed Sword **_lvl 80_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/longsword2.png)
+
 
 ### Stabbing Weapons   
 
