@@ -195,7 +195,7 @@ Longsword coppered **_lvl 60_**
 Broadsword **_lvl 70_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/broadsword.png)  
 
-Elven Sword **_lvl 70_**
+Elven Sword **_lvl 70_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/sabre1.png)  
 
 Longsword silvered **_lvl 70_**  
