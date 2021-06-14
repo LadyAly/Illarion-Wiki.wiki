@@ -272,7 +272,7 @@ Two handed Sword **_lvl 80_**
 ![](https://illarion.org/~devserver/items/src/main/resources/items/longsword2.png)
 
 
-### Stabbing Weapons   
+### Stabbing Weapons One/Two handed  
 
 Wooden Dagger **( used for training _lvl 0_)**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/wooden_dagger.png) 
