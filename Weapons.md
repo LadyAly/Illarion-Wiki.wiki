@@ -94,8 +94,32 @@ Wand of Water  **_lvl 90_**
 
 ### Ranged/Distance Weapons   
 
+Shortbow    **_lvl 10_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/bogen.png)  
+
+Riders Bow  **_lvl 20_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/strange_recurve_bow.png)  
+
+Serinjah's Riders Bow **_lvl 30_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/strange_recurve_bow.png)  
+
+Hunting Bow  **_lvl 40_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/strange_bow1.png)  
+
+Long Bow **_lvl 50_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/longbow1.png)   
+
 Crossbow   **_lvl 60_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/crossbow.png)  
+
+Elven Shortbow  **_lvl 70_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/bow_bright1.png)  
+
+Javelin   **_lvl 70_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/wurfspeer.png)  
+
+Throwing Star  **_lvl 80_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/wurfstern.png)    
 
 Ebony Woodbow  **_lvl 80_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/drow_bow.png)  
@@ -103,32 +127,8 @@ Ebony Woodbow  **_lvl 80_**
 Elven Composite Longbow  **_lvl 90_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/strange_bow2.png)  
 
-Elven Shortbow  **_lvl 70_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/bow_bright1.png)  
-
 Fire Hunter's Bow  **_lvl 100_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/recurvebow2.png)  
-
-Hunting Bow  **_lvl 40_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/strange_bow1.png)  
-
-Javelin   **_lvl 70_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/wurfspeer.png)  
-
-Long Bow **_lvl 50_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/longbow1.png)  
-
-Riders Bow  **_lvl 20_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/strange_recurve_bow.png)  
-
-Serinjah's Riders Bow **_lvl 30_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/strange_recurve_bow.png)
-
-Shortbow    **_lvl 10_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/bogen.png)  
-
-Throwing Star  **_lvl 80_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/wurfstern.png)    
 
 Drow Bow ( loot drop )  **_lvl 100_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/dark_spiked_bow.png) 
@@ -274,74 +274,83 @@ Two handed Sword **_lvl 80_**
 
 ### Stabbing Weapons   
 
-Dagger  **_lvl 10_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/dolch2.png)  
-
-Dagger merinium  **_lvl 90_**/gilded **_lvl 70_**/silvered **_lvl 60_**/coppered **_lvl 30_**    
-![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_merinium.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_gold.png) ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_silver.png)  ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_copper.png)    
-
-Divine Volgue **_lvl 70_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/spear3_magical.png)  
-
-Glaive  **_lvl 20_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/spear2.png) 
-
-Halberd   **_lvl 50_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/stab6.png)   
-
-Magical Dagger  **_lvl 100_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/dagger_blue_glow.png)  
-
-Malachin Dagger  **_lvl 85_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/opferdolch.png)  
-
-Ornate Dagger  **_lvl 40_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3.png)  
-
-Partisan **_lvl 60_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/weapon3.png)  
-
-Partisan of Light  **_lvl 100_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/weapon3_magical.png)  
-
-Ranseur **_lvl 30_**    
-![](https://illarion.org/~devserver/items/src/main/resources/items/weapon.png)  
-
-Rapier **_lvl 80_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/sabre3.png)  
-
-Red Dagger  **_lvl 50_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/sml_dagger.png)  
-
-Ref Fire Dagger  **_lvl 100_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/sml_mag_dagger.png)  
-
-Ritual Dagger  **_lvl 75_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/dagger_glow.png)  
-
-Shadow Ranseur **_lvl 90_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/weapon2_magical.png)  
-
-sharp Dagger  **_lvl 20_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/dolch2.png)  
+Wooden Dagger **( used for training _lvl 0_)**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/wooden_dagger.png) 
 
 simple Dagger  **_lvl 0_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch1.png)  
 
-simple Spear **(used for training _lvl 0_)**  
+simple Spear **_lvl 0_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/spear.png)  
+
+Dagger  **_lvl 10_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/dolch2.png)  
 
 Snake Spear **_lvl 10_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/weapon1.png)  
 
-Twinblade Ranseur  **_lvl 80_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/weapon2.png)  
+Glaive  **_lvl 20_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/spear2.png) 
 
 Viper Spear  **_lvl 20_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/ID_1049.png) 
 
+sharp Dagger  **_lvl 20_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/dolch2.png)  
+
+Ranseur **_lvl 30_**    
+![](https://illarion.org/~devserver/items/src/main/resources/items/weapon.png)  
+
+Dagger coppered **_lvl 30_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_copper.png)  
+
+Ornate Dagger  **_lvl 40_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3.png)  
+
 Volgue **_lvl 40_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/spear3.png)  
 
-Wooden Dagger **( used for training _lvl 0_)**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/wooden_dagger.png) 
+Red Dagger  **_lvl 50_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/sml_dagger.png)  
+
+Halberd   **_lvl 50_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/stab6.png)   
+
+Dagger silvered **_lvl 60_**   
+![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_silver.png) 
+
+Partisan **_lvl 60_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/weapon3.png)  
+
+Dagger gilded **_lvl 70_** 
+![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_gold.png)  
+
+Divine Volgue **_lvl 70_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/spear3_magical.png)  
+
+Ritual Dagger  **_lvl 75_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/dagger_glow.png) 
+
+Rapier **_lvl 80_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/sabre3.png)  
+
+Twinblade Ranseur  **_lvl 80_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/weapon2.png)  
+
+Malachin Dagger  **_lvl 85_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/opferdolch.png)  
+
+Dagger merinium  **_lvl 90_**
+![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_merinium.png) 
+
+Shadow Ranseur **_lvl 90_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/weapon2_magical.png)  
+
+Red Fire Dagger  **_lvl 100_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/sml_mag_dagger.png)  
+
+Magical Dagger  **_lvl 100_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/dagger_blue_glow.png)   
+
+Partisan of Light  **_lvl 100_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/weapon3_magical.png)  
