@@ -322,7 +322,7 @@ Dagger silvered **_lvl 60_**
 Partisan **_lvl 60_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/weapon3.png)  
 
-Dagger gilded **_lvl 70_** 
+Dagger gilded **_lvl 70_**   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_gold.png)  
 
 Divine Volgue **_lvl 70_**  
@@ -340,7 +340,7 @@ Twinblade Ranseur  **_lvl 80_**
 Malachin Dagger  **_lvl 85_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/opferdolch.png)  
 
-Dagger merinium  **_lvl 90_**
+Dagger merinium  **_lvl 90_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_merinium.png) 
 
 Shadow Ranseur **_lvl 90_**  
