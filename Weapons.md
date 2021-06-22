@@ -363,4 +363,4 @@ Partisan of Light  **_lvl 100_**
 
 
 
-## **The poisoned weapons you get as a lootdrop are not poison anymore IG - you can't sell them either. So the uses are for RP purpose or drop into the treasury of your realm **
+### **The poisoned weapons you get as a lootdrop are not poison anymore IG - you can't sell them either. So the uses are for RP purpose or drop into the treasury of your realm **
