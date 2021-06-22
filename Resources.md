@@ -35,11 +35,13 @@
 
 #### Bough
 
+![](https://illarion.org/~devserver/items/src/main/resources/items/stab3.png)
+
 #### Cherry Wood
 
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/logs_cherry.png)  
 
-#### Cornifer Wood  
+#### Conifer Wood  
 
 ![alt text](https://illarion.org/~devserver/items/src/main/resources/items/logs_fir.png) 
 
