@@ -69,9 +69,6 @@ Battle Staff  **_lvl 80_**
 Ornate Mage's Staff  **_lvl 90_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/staff.png)   
 
-Dwarven Hammer  **_lvl 90_**   
-![](https://illarion.org/~devserver/items/src/main/resources/items/heavy_hammer.png)   
-
 Master's Staff  **_lvl 100_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/staff.png)  
 
