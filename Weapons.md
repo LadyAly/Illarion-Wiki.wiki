@@ -272,7 +272,7 @@ Two handed Sword **_lvl 80_**
 ![](https://illarion.org/~devserver/items/src/main/resources/items/longsword2.png)
 
 
-### Stabbing Weapons One/Two handed  
+### Stabbing Weapons One handed  
 
 Wooden Dagger **( used for training _lvl 0_)**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/wooden_dagger.png) 
@@ -280,11 +280,47 @@ Wooden Dagger **( used for training _lvl 0_)**
 simple Dagger  **_lvl 0_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch1.png)  
 
-simple Spear **_lvl 0_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/spear.png)  
-
 Dagger  **_lvl 10_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch2.png)  
+
+sharp Dagger  **_lvl 20_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/dolch2.png)  
+
+Dagger coppered **_lvl 30_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_copper.png)  
+
+Ornate Dagger  **_lvl 40_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3.png)  
+
+Red Dagger  **_lvl 50_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/sml_dagger.png)  
+
+Dagger silvered **_lvl 60_**   
+![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_silver.png)  
+
+Dagger gilded **_lvl 70_**   
+![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_gold.png)  
+
+Ritual Dagger  **_lvl 75_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/dagger_glow.png)  
+
+Malachin Dagger  **_lvl 85_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/opferdolch.png)  
+
+Dagger merinium  **_lvl 90_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_merinium.png)  
+
+Red Fire Dagger  **_lvl 100_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/sml_mag_dagger.png)  
+
+Magical Dagger  **_lvl 100_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/dagger_blue_glow.png)   
+
+
+### Stabbing Weapons Two handed  
+
+simple Spear **_lvl 0_**  
+![](https://illarion.org/~devserver/items/src/main/resources/items/spear.png)  
 
 Snake Spear **_lvl 10_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/weapon1.png)  
@@ -295,41 +331,20 @@ Glaive  **_lvl 20_**
 Viper Spear  **_lvl 20_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/ID_1049.png) 
 
-sharp Dagger  **_lvl 20_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/dolch2.png)  
-
 Ranseur **_lvl 30_**    
 ![](https://illarion.org/~devserver/items/src/main/resources/items/weapon.png)  
-
-Dagger coppered **_lvl 30_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_copper.png)  
-
-Ornate Dagger  **_lvl 40_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3.png)  
 
 Volgue **_lvl 40_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/spear3.png)  
 
-Red Dagger  **_lvl 50_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/sml_dagger.png)  
-
 Halberd   **_lvl 50_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab6.png)   
-
-Dagger silvered **_lvl 60_**   
-![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_silver.png) 
 
 Partisan **_lvl 60_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/weapon3.png)  
 
-Dagger gilded **_lvl 70_**   
-![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_gold.png)  
-
 Divine Volgue **_lvl 70_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/spear3_magical.png)  
-
-Ritual Dagger  **_lvl 75_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/dagger_glow.png) 
 
 Rapier **_lvl 80_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/sabre3.png)  
@@ -337,20 +352,8 @@ Rapier **_lvl 80_**
 Twinblade Ranseur  **_lvl 80_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/weapon2.png)  
 
-Malachin Dagger  **_lvl 85_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/opferdolch.png)  
-
-Dagger merinium  **_lvl 90_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_merinium.png) 
-
 Shadow Ranseur **_lvl 90_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/weapon2_magical.png)  
-
-Red Fire Dagger  **_lvl 100_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/sml_mag_dagger.png)  
-
-Magical Dagger  **_lvl 100_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/dagger_blue_glow.png)   
 
 Partisan of Light  **_lvl 100_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/weapon3_magical.png)  
