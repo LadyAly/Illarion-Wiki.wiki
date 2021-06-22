@@ -359,3 +359,8 @@ Shadow Ranseur **_lvl 90_**
 
 Partisan of Light  **_lvl 100_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/weapon3_magical.png)  
+
+
+
+
+## **The poisoned weapons you get as a lootdrop are not poison anymore IG - you can't sell them either. So the uses are for RP purpose or drop into the treasury of your realm **
