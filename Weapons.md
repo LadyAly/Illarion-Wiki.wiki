@@ -7,6 +7,8 @@
 > 5. [Magic Wands](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#Magic-Wands)
 > 5. [Ranged/Distance Weapons](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#RangedDistance-Weapons)
 
+***  
+
 ### NOTE:
 **The poisoned weapons you get as a lootdrop are not poisoning anymore IG - you can't sell them either. So the uses are for RP purpose or drop into the treasury of your realm**
 
