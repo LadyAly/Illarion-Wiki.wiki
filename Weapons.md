@@ -6,11 +6,11 @@
 > 4. [Blunt Weapons Two handed](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Blunt-Weapons-Two-handed)
 
 ### NOTE:
-- **The poisoned weapons you get as a lootdrop are not poisoning anymore IG - you can't sell them either. So the uses are for RP purpose or drop into the treasury of your realm**
+**The poisoned weapons you get as a lootdrop are not poisoning anymore IG - you can't sell them either. So the uses are for RP purpose or drop into the treasury of your realm**
 
 ***
 
-###Quality  
+### Quality  
 - Weapons of normal quality can be bought from NPC vendor's in the different realms
 - If you want to buy better quality, you will have to trade with other players who do black smithing
 - Very bad and bad quality are commonly dropped as loot  
@@ -28,6 +28,8 @@
 ***
 
 ###Blunt Weapons One handed  
+
+**Skill: Blunt Weapons**
 
 #### Wooden Club
 ![](https://illarion.org/~devserver/items/src/main/resources/items/club.png) 
