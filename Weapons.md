@@ -5,7 +5,7 @@
 > 3. [Blunt Weapons One handed](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#Blunt-Weapons-One-handed)
 > 4. [Blunt Weapons Two handed](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#Blunt-Weapons-Two-handed)
 > 5. [Magic Wands](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#Magic-Wands)
-> 5. [Ranged Weapons](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#RangedDistance-Weapons)
+> 5. [Ranged/Distance Weapons](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#RangedDistance-Weapons)
 
 ### NOTE:
 **The poisoned weapons you get as a lootdrop are not poisoning anymore IG - you can't sell them either. So the uses are for RP purpose or drop into the treasury of your realm**
@@ -32,7 +32,7 @@
 ### Blunt Weapons One handed  
 
 - **Skill:** Blunt Weapons
-- **Magic Gems Influence:** Attack Strength  
+- **Magic Gems Influence:** Damage 
 
 #### Wooden Club
 ![](https://illarion.org/~devserver/items/src/main/resources/items/club.png) 
@@ -84,7 +84,7 @@
 ### Blunt Weapons Two handed
 
 - **Skill:** Blunt Weapons
-- **Magic Gems Influence:** Attack Strength  
+- **Magic Gems Influence:** Damage
 
 #### Walking Stick   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/Wanderstab.png)  
@@ -170,45 +170,63 @@
 ***  
 
 ### Ranged/Distance Weapons   
+- **Skill:** Ranged Weapons
+- **Magic Gems Influence:** Damage
 
-Shortbow    **_lvl 10_**  
+#### Shortbow  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/bogen.png)  
+- Level 10  
 
-Riders Bow  **_lvl 20_**  
+#### Riders Bow 
 ![](https://illarion.org/~devserver/items/src/main/resources/items/strange_recurve_bow.png)  
+- Level 20
 
-Serinjah's Riders Bow **_lvl 30_**  
+#### Serinjah's Riders Bow  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/strange_recurve_bow.png)  
+- Level 30  
 
-Hunting Bow  **_lvl 40_**  
+#### Hunting Bow   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/strange_bow1.png)  
+- Level 40
 
-Long Bow **_lvl 50_**  
+#### Long Bow  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/longbow1.png)   
+- Level 50  
 
-Crossbow   **_lvl 60_**  
+#### Crossbow    
 ![](https://illarion.org/~devserver/items/src/main/resources/items/crossbow.png)  
+- Level 60  
 
-Elven Shortbow  **_lvl 70_**  
+#### Elven Shortbow  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/bow_bright1.png)  
+- Level 70  
 
-Javelin   **_lvl 70_**  
+#### Javelin   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/wurfspeer.png)  
+- Level 70
 
-Throwing Star  **_lvl 80_**  
+#### Throwing Star  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/wurfstern.png)    
+- Level 80  
 
-Ebony Woodbow  **_lvl 80_**  
+#### Ebony Woodbow  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/drow_bow.png)  
+- Level 80  
 
-Elven Composite Longbow  **_lvl 90_**  
+#### Elven Composite Longbow  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/strange_bow2.png)  
+- Level 90
 
-Fire Hunter's Bow  **_lvl 100_**  
+#### Fire Hunter's Bow   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/recurvebow2.png)  
+- Level 100  
 
-Drow Bow ( loot drop )  **_lvl 100_**  
+#### Drow Bow      
 ![](https://illarion.org/~devserver/items/src/main/resources/items/dark_spiked_bow.png) 
+- Level 100
+- Only dropped as loot
+
+***  
 
 ### Slashing Weapons/Axes  one handed  
 
