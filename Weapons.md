@@ -1,6 +1,8 @@
 ##Content
 
-> 1. [Blunt Weapons One handed](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Blunt-Weapons-One-handed)
+> 3. [Note](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Note)
+> 2. [Quality](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Quality)
+> 3. [Blunt Weapons One handed](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Blunt-Weapons-One-handed)
 
 ### NOTE:
 - **The poisoned weapons you get as a lootdrop are not poisoning anymore IG - you can't sell them either. So the uses are for RP purpose or drop into the treasury of your realm**
@@ -26,8 +28,9 @@
 
 ### Blunt Weapons One handed  
 
-Wooden Club  **( used for training _lvl 0_)**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/club.png)   
+#### Wooden Club
+![](https://illarion.org/~devserver/items/src/main/resources/items/club.png) 
+- Level: 0 | Used for Training
 
 Mace  **_lvl 10_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/mace.png)   
