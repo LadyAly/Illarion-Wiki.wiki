@@ -28,50 +28,50 @@
 
 ###Blunt Weapons One handed  
 
-####Wooden Club
+#### Wooden Club
 ![](https://illarion.org/~devserver/items/src/main/resources/items/club.png) 
 - Level: 0 
 - Used for training
 
-####Mace   
+#### Mace   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/mace.png)  
 - Level: 10 
 
-####Nail Club 
+#### Nail Club 
 ![](https://illarion.org/~devserver/items/src/main/resources/items/club.png)  
 - Level: 20 
 
-####Battle Flail (Morning Star) 
+#### Battle Flail (Morning Star) 
 ![](https://illarion.org/~devserver/items/src/main/resources/items/morningstar.png)   
 - Level 30
 
-####Maul  
+#### Maul  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/hammertime.png)  
 - Level 40
 
-####War Flail  
+#### War Flail  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/morningstar_old.png)   
 - Level 50
 
-####Battle Hammer  
+#### Battle Hammer  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/hammertime.png)   
 - Level 60  
 
-####Heavy Hammer 
+#### Heavy Hammer 
 ![](https://illarion.org/~devserver/items/src/main/resources/items/heavy_hammer.png)    
 - Level 70  
 
-####Spiked Mace  
+#### Spiked Mace  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/weapon4.png)    
 - Level 80  
 
-####Dwarven Hammer  
+#### Dwarven Hammer  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/heavy_hammer.png)   
 - Level 90
 
-####Dwarven Stormhammer     
+#### Dwarven Stormhammer     
 ![](https://illarion.org/~devserver/items/src/main/resources/items/heavy_hammer_magical.png)    
--Level 100  
+- Level 100  
 
 ***  
 
