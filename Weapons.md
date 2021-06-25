@@ -29,7 +29,9 @@
 ### Blunt Weapons One handed  
 
 #### Wooden Club
-![](https://illarion.org/~devserver/items/src/main/resources/items/club.png) | - Level: 0 | Used for Training
+![](https://illarion.org/~devserver/items/src/main/resources/items/club.png) 
+- **Level:** 0 
+- Used for training
 
 Mace  **_lvl 10_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/mace.png)   
