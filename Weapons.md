@@ -3,13 +3,13 @@ But to get better quality you need a Weaponsmith/Blacksmith
 
 The Quality Levels are =
 
-very bad
-bad
-normal
-good 
-very good
-excellent 
-perfect
+very bad  
+bad  
+normal  
+good   
+very good  
+excellent   
+perfect  
 
 Very bad and bad quality drop as loot
 
