@@ -13,9 +13,9 @@
 ***
 
 ### Quality  
-- Weapons of normal quality can be bought from NPC vendor's in the different realms
-- If you want to buy better quality, you will have to trade with other players who do black smithing
-- Very bad and bad quality are commonly dropped as loot  
+- Weapons of normal quality can be bought from NPC vendor's in the different realms.
+- If you want to buy better quality, you will have to trade with other players who do black smithing or carpentery.  
+- Very bad and bad quality are commonly dropped as loot.  
 
 **Quality Levels:**
 
