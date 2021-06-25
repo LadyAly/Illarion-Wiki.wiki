@@ -1,6 +1,6 @@
 ##Content
 
-> 3. [Note](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Note)
+> 1. [Note](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Note)
 > 2. [Quality](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Quality)
 > 3. [Blunt Weapons One handed](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Blunt-Weapons-One-handed)
 > 4. [Blunt Weapons Two handed](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Blunt-Weapons-Two-handed)
