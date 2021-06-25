@@ -6,9 +6,9 @@
 ***
 
 ### Quality  
-- **Weapons of normal quality can be bought from NPC vendor's in the different realms**  
-- **If you want to buy better quality, you will have to trade with other players who do black smithing**  
-- **Very bad and bad quality are commonly dropped as loot**Note:  
+- Weapons of normal quality can be bought from NPC vendor's in the different realms
+- If you want to buy better quality, you will have to trade with other players who do black smithing
+- Very bad and bad quality are commonly dropped as loot  
 
 **Quality Levels:**
 
@@ -16,13 +16,11 @@
 - bad  
 - normal  
 - good  
-. very good   
-. excellent    
-. perfect  
+- very good   
+- excellent    
+- perfect  
 
-
-
-
+***
 
 ### Blunt Weapons One handed  
 
