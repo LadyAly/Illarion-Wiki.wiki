@@ -1,5 +1,5 @@
-**You can buy Weapons at normal quality from NPC vendor's in the different realms**  
-**But to get better quality you need a Weaponsmith/Blacksmith**  
+**Weapons of normal quality can be bought from NPC vendor's in the different realms**  
+**If you want to buy better quality, you will have to trade with other players who do black smithing**  
 
 **The Quality Levels are =**  
 
