@@ -30,14 +30,16 @@
 
 #### Wooden Club
 ![](https://illarion.org/~devserver/items/src/main/resources/items/club.png) 
-- **Level:** 0 
+- Level: 0 
 - Used for training
 
-Mace  **_lvl 10_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/mace.png)   
+#### Mace   
+![](https://illarion.org/~devserver/items/src/main/resources/items/mace.png)  
+- Level: 10 
 
-Nail Club **_lvl 20_**  
+#### Nail Club 
 ![](https://illarion.org/~devserver/items/src/main/resources/items/club.png)  
+- Level: 20 
 
 Battle Flail (Morning Star)  **_lvl 30_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/morningstar.png)   
