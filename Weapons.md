@@ -1,20 +1,32 @@
+##Content
+
+### NOTE:
 **Weapons of normal quality can be bought from NPC vendor's in the different realms**  
 **If you want to buy better quality, you will have to trade with other players who do black smithing**  
+**Very bad and bad quality are commonly dropped as loot**
+**The poisoned weapons you get as a lootdrop are not poisoning anymore IG - you can't sell them either. So the uses are for RP purpose or drop into the treasury of your realm**
 
-**The Quality Levels are =**  
+***
 
-very bad  
-bad  
-normal  
-good  
-very good   
-excellent    
-perfect  
-
-Very bad and bad quality drop as loot  
-
+### Quality  
+**Weapons of normal quality can be bought from NPC vendor's in the different realms**  
+**If you want to buy better quality, you will have to trade with other players who do black smithing**  
 Note:  
-### **The poisoned weapons you get as a lootdrop are not poisoning anymore IG - you can't sell them either. So the uses are for RP purpose or drop into the treasury of your realm **
+
+
+
+**Quality Levels:**
+
+- very bad  
+- bad  
+- normal  
+- good  
+. very good   
+. excellent    
+. perfect  
+
+
+
 
 
 ### Blunt Weapons One handed  
