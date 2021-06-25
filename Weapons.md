@@ -1,17 +1,20 @@
-You can buy Weapons at normal quality from NPC vendor's in the different realms 
-But to get better quality you need a Weaponsmith/Blacksmith
+**You can buy Weapons at normal quality from NPC vendor's in the different realms **
+**But to get better quality you need a Weaponsmith/Blacksmith**
 
-The Quality Levels are =
+**The Quality Levels are =**
 
-very bad  
-bad  
-normal  
-good   
-very good  
-excellent   
-perfect  
+**very bad  **
+**bad  **
+**normal  **
+**good   **
+**very good  **
+**excellent   **
+**perfect  **
 
-Very bad and bad quality drop as loot
+**Very bad and bad quality drop as loot**
+
+Note:
+### **The poisoned weapons you get as a lootdrop are not poison anymore IG - you can't sell them either. So the uses are for RP purpose or drop into the treasury of your realm **
 
 
 ### Blunt Weapons One handed  
@@ -377,6 +380,3 @@ Partisan of Light  **_lvl 100_**
 ![](https://illarion.org/~devserver/items/src/main/resources/items/weapon3_magical.png)  
 
 
-
-
-### **The poisoned weapons you get as a lootdrop are not poison anymore IG - you can't sell them either. So the uses are for RP purpose or drop into the treasury of your realm **
