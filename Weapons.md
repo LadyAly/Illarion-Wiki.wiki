@@ -9,7 +9,7 @@
 
 ***
 
-### Quality  
+###Quality  
 - Weapons of normal quality can be bought from NPC vendor's in the different realms
 - If you want to buy better quality, you will have to trade with other players who do black smithing
 - Very bad and bad quality are commonly dropped as loot  
@@ -26,43 +26,54 @@
 
 ***
 
-### Blunt Weapons One handed  
+###Blunt Weapons One handed  
 
-#### Wooden Club
-![](https://illarion.org/~devserver/items/src/main/resources/items/club.png) **| Level: 0 | Used for training**
+####Wooden Club
+![](https://illarion.org/~devserver/items/src/main/resources/items/club.png) 
+- Level: 0 
+- Used for training
 
-#### Mace   
+####Mace   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/mace.png)  
 - Level: 10 
 
-#### Nail Club 
+####Nail Club 
 ![](https://illarion.org/~devserver/items/src/main/resources/items/club.png)  
 - Level: 20 
 
-Battle Flail (Morning Star)  **_lvl 30_**  
+####Battle Flail (Morning Star) 
 ![](https://illarion.org/~devserver/items/src/main/resources/items/morningstar.png)   
+- Level 30
 
-Maul  **_lvl 40_**  
+####Maul  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/hammertime.png)  
+- Level 40
 
-War Flail **_lvl 50_**  
+####War Flail  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/morningstar_old.png)   
+- Level 50
 
-Battle Hammer **_lvl 60_**  
+####Battle Hammer  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/hammertime.png)   
+- Level 60  
 
-Heavy Hammer **_lvl 70_**   
+####Heavy Hammer 
 ![](https://illarion.org/~devserver/items/src/main/resources/items/heavy_hammer.png)    
+- Level 70  
 
-Spiked Mace **_lvl 80_**   
+####Spiked Mace  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/weapon4.png)    
+- Level 80  
 
-Dwarven Hammer  **_lvl 90_**   
+####Dwarven Hammer  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/heavy_hammer.png)   
+- Level 90
 
-Dwarven Stormhammer  **_lvl 100_**   
+####Dwarven Stormhammer     
 ![](https://illarion.org/~devserver/items/src/main/resources/items/heavy_hammer_magical.png)    
+-Level 100  
 
+***  
 
 ### Blunt Weapons Two handed
 
