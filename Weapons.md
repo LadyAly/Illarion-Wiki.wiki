@@ -4,6 +4,7 @@
 > 2. [Quality](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Quality)
 > 3. [Blunt Weapons One handed](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Blunt-Weapons-One-handed)
 > 4. [Blunt Weapons Two handed](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Blunt-Weapons-Two-handed)
+> 5. [Magic Wands](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Magic-Wands)
 
 ### NOTE:
 **The poisoned weapons you get as a lootdrop are not poisoning anymore IG - you can't sell them either. So the uses are for RP purpose or drop into the treasury of your realm**
@@ -136,26 +137,36 @@
 
 ***  
 
-### Magical Weapons    
+### Magic Wands
+- **Skill:** Wand | No Skill Level required | Skill Level affects Attack Strength
+- **Magic Gems Influence:** Reduces Mana Costs    
+- **Ranged Weapon**
 
-Wand  **_lvl 60_**  
+#### Wand    
 ![](https://illarion.org/~devserver/items/src/main/resources/items/magicwand.png)  
+- Mana Blow
 
-Wand of Air  **_lvl 90_**  
+#### Wand of Air    
 ![](https://illarion.org/~devserver/items/src/main/resources/items/i_2785.png)
+- Air Damage
 
-Wand of Earth  **_lvl 90_**  
+#### Wand of Earth  **_lvl 90_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/i_2782.png)  
+- Earth Damage
 
-Wand of Fire  **_lvl 90_**  
+#### Wand of Fire  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/i_2783.png)  
+- Fire Damage
 
-Wand of Spirit **_lvl 90_**   
+#### Wand of Spirit    
 ![](https://illarion.org/~devserver/items/src/main/resources/items/pure_spirit_wand.png)  
+- Mana Blow
 
-Wand of Water  **_lvl 90_**  
+#### Wand of Water    
 ![](https://illarion.org/~devserver/items/src/main/resources/items/i_2784.png)  
+- Water Damage
 
+***  
 
 ### Ranged/Distance Weapons   
 
