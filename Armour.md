@@ -1,4 +1,4 @@
-**You can buy Armour at normal quality from  NPC vendor's in the different realms **   
+**You can buy Armour at normal quality from  NPC vendor's in the different realms**   
 **But to get better quality you need a Tailor / Armoursmith**   
 
 **The Quality Levels are =**  
