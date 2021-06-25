@@ -3,6 +3,7 @@
 > 3. [Note](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Note)
 > 2. [Quality](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Quality)
 > 3. [Blunt Weapons One handed](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Blunt-Weapons-One-handed)
+> 4. [Blunt Weapons Two handed](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources/#Blunt-Weapons-Two-handed)
 
 ### NOTE:
 - **The poisoned weapons you get as a lootdrop are not poisoning anymore IG - you can't sell them either. So the uses are for RP purpose or drop into the treasury of your realm**
@@ -77,42 +78,57 @@
 
 ### Blunt Weapons Two handed
 
-Walking Stick **_lvl 0_** (RP uses mostly)  
+#### Walking Stick   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/Wanderstab.png)  
+- Level 0
+- Mostly used for RP
+- Used for Training
 
-Skull Staff  **_lvl 10_**  
+#### Skull Staff   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab.png)   
+- Level 10    
 
-Cleric's Staff  **_lvl 15_**  
+#### Cleric's Staff   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab2.png)   
-
-Novice's Staff **_lvl 20_**  
+- Level 15  
+  
+#### Novice's Staff   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab5.png)  
-
-Simple Mage's Staff  **_lvl 30_**  
+- Level 20  
+  
+#### Simple Mage's Staff   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab4.png)   
+- Level 30  
 
-Adept's Staff  **_lvl 40_**  
+#### Adept's Staff     
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab4.png)   
+- Level 40  
 
-Mage's Staff   **_lvl 50_**  
+#### Mage's Staff   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab5.png)   
+- Level 50  
 
-Warhammer  **_lvl 60_**  
+#### Warhammer   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/warhammer.png)  
+- Level 60  
 
-Elven Mage's Staff   **_lvl 70_**  
+#### Elven Mage's Staff   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/staff2.png)   
+- Level 70  
 
-Battle Staff  **_lvl 80_**  
+#### Battle Staff     
 ![](https://illarion.org/~devserver/items/src/main/resources/items/kampfstab.png) 
+- Level 80  
 
-Ornate Mage's Staff  **_lvl 90_**  
+#### Ornate Mage's Staff   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/staff.png)   
+- Level 90  
 
-Master's Staff  **_lvl 100_**  
+#### Master's Staff   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/staff.png)  
+- Level 100  
 
+***  
 
 ### Magical Weapons    
 
