@@ -27,9 +27,9 @@
 
 ***
 
-###Blunt Weapons One handed  
+### Blunt Weapons One handed  
 
-**Skill: Blunt Weapons**
+- **Skill: Blunt Weapons**
 
 #### Wooden Club
 ![](https://illarion.org/~devserver/items/src/main/resources/items/club.png) 
@@ -79,6 +79,8 @@
 ***  
 
 ### Blunt Weapons Two handed
+
+- **Skill: Blunt Weapons**
 
 #### Walking Stick   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/Wanderstab.png)  
