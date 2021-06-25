@@ -29,7 +29,8 @@
 
 ### Blunt Weapons One handed  
 
-- **Skill: Blunt Weapons**
+- **Skill:** Blunt Weapons
+- **Magic Gems Influence:** Attack Strength  
 
 #### Wooden Club
 ![](https://illarion.org/~devserver/items/src/main/resources/items/club.png) 
@@ -80,7 +81,8 @@
 
 ### Blunt Weapons Two handed
 
-- **Skill: Blunt Weapons**
+- **Skill:** Blunt Weapons
+- **Magic Gems Influence:** Attack Strength  
 
 #### Walking Stick   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/Wanderstab.png)  
