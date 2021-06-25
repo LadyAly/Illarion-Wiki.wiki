@@ -1,3 +1,19 @@
+You can buy Weapons at normal quality from NPC vendor's in the different realms 
+But to get better quality you need a Weaponsmith/Blacksmith
+
+The Quality Levels are =
+
+very bad
+bad
+normal
+good 
+very good
+excellent 
+perfect
+
+Very bad and bad quality drop as loot
+
+
 ### Blunt Weapons One handed  
 
 Wooden Club  **( used for training _lvl 0_)**  
