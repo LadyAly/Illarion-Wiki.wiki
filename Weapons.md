@@ -1,4 +1,4 @@
-##Content
+## Content  
 
 > 1. [Note](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#Note)
 > 2. [Quality](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#Quality)
