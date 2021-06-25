@@ -153,7 +153,7 @@
 ![](https://illarion.org/~devserver/items/src/main/resources/items/i_2785.png)
 - Air Damage
 
-#### Wand of Earth  **_lvl 90_**  
+#### Wand of Earth  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/i_2782.png)  
 - Earth Damage
 
