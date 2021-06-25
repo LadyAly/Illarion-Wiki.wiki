@@ -7,13 +7,13 @@ Instruments are pure Roleplay Elements with a skill added you can learn.
 
 **The Quality Levels are =**  
 
-very bad
-bad
-normal
-good
-very good
-excellent
-perfect
+very bad  
+bad  
+normal  
+good  
+very good  
+excellent  
+perfect  
 
 Very bad and bad quality drop as loot
 
