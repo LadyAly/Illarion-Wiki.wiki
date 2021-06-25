@@ -14,7 +14,7 @@ perfect
 Very bad and bad quality drop as loot  
 
 Note:  
-### **The poisoned weapons you get as a lootdrop are not poison anymore IG - you can't sell them either. So the uses are for RP purpose or drop into the treasury of your realm **
+### **The poisoned weapons you get as a lootdrop are not poisoning anymore IG - you can't sell them either. So the uses are for RP purpose or drop into the treasury of your realm **
 
 
 ### Blunt Weapons One handed  
