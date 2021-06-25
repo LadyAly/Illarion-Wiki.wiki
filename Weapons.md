@@ -5,7 +5,7 @@
 > 3. [Blunt Weapons One handed](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#Blunt-Weapons-One-handed)
 > 4. [Blunt Weapons Two handed](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#Blunt-Weapons-Two-handed)
 > 5. [Magic Wands](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#Magic-Wands)
-> 5. [Ranged Weapons](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#Ranged-Distanved-Weapons)
+> 5. [Ranged Weapons](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#Ranged-Distance-Weapons)
 
 ### NOTE:
 **The poisoned weapons you get as a lootdrop are not poisoning anymore IG - you can't sell them either. So the uses are for RP purpose or drop into the treasury of your realm**
