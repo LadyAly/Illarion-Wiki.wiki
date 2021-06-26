@@ -135,7 +135,7 @@ Very bad and bad quality drop as loot
 - Bull horned helmet  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/vikinghelmet2_.png)  
 
-**lvl 65**  
+**lvl 65**  (( the only item for this level ))
 
 - Light elven armour   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/elven_light_armor.png)  
@@ -156,6 +156,23 @@ Very bad and bad quality drop as loot
 
 - Norodaj horned helmet  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/ID_7_Rot.png)  
+
+**lvl 80 Set**  
+
+- Serinjah leather gloves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/leather_gloves2.png)  
+
+- Robust fur boots  
+![](https://illarion.org/~devserver/items/src/main/resources/items/fellstiefel.png)  
+
+- Reinforced short fur trousers    
+![](https://illarion.org/~devserver/items/src/main/resources/items/leatherlegs2.png)  
+
+- Reinforced hunting armour  
+![](https://illarion.org/~devserver/items/src/main/resources/items/huntingarmor.png)  
+
+- Demonic horned helmet  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_7_green.png)  
 
  
 
