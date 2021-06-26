@@ -174,6 +174,24 @@ Very bad and bad quality drop as loot
 - Demonic horned helmet  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/ID_7_green.png)  
 
+**lvl 90 Set**   
+
+- Reinforced serinjah leather gloves   
+![](https://illarion.org/~devserver/items/src/main/resources/items/leather_gloves2.png)  
+
+- Serinjah leather boots  
+![](https://illarion.org/~devserver/items/src/main/resources/items/lederstiefel.png)  
+
+- Fur trousers  
+![](https://illarion.org/~devserver/items/src/main/resources/items/leatherlegs.png)  
+
+- Full leather armour  
+![](https://illarion.org/~devserver/items/src/main/resources/items/leatherarmor_long.png)  
+
+- Merinium plated horned helmet  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_7_blau.png)  
+
+
  
 
 
