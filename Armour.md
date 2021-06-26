@@ -66,6 +66,29 @@ Very bad and bad quality drop as loot
 - Horned Helmet  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/vikinghelmet2_.png)  
 
+**lvl 30 Set**
+
+- Reinforced leather gloves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/gloves.png)  
+
+- Simple leather boots  
+![](https://illarion.org/~devserver/items/src/main/resources/items/stiefel.png)  
+
+- Simple leather leggings  
+![](https://illarion.org/~devserver/items/src/main/resources/items/leatherlegs_long.png)  
+
+- Light rogue armour  
+![](https://illarion.org/~devserver/items/src/main/resources/items/i_2407.png)  
+
+- Coppered horned helmet  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_7_Kupfer.png)  
+
+
+
+
+
+
+
 
 
 
