@@ -250,7 +250,7 @@
 ![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe_silver.png)  
 - Level 50
 
-###0 Gilded Battleaxe    
+### Gilded Battleaxe    
 ![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe_gold.png)  
 - Level 60
 
