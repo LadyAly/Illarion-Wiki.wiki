@@ -135,6 +135,31 @@ Very bad and bad quality drop as loot
 - Bull horned helmet  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/vikinghelmet2_.png)  
 
+**lvl 65**  
+
+- Light elven armour 
+![](https://illarion.org/~devserver/items/src/main/resources/items/elven_light_armor.png)  
+
+**lvl 70 Set**  
+
+- Gold studded leather gloves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_526_Gold.png)  
+
+- Fur Boots  
+![](https://illarion.org/~devserver/items/src/main/resources/items/fellstiefel.png)  
+
+- Short fur trousers  
+![](https://illarion.org/~devserver/items/src/main/resources/items/leatherlegs2.png)  
+
+- Assassin's armour 
+![](https://illarion.org/~devserver/items/src/main/resources/items/evilarmor.png)  
+
+- Norodaj horned helmet  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_7_Rot.png)  
+
+ 
+
+
 
 
 
