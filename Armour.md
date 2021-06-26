@@ -1,6 +1,6 @@
 **You can buy Armour at normal quality from  NPC vendor's in the different realms**   
 **But to get better quality you need a Tailor / Armoursmith**   
-**as a side note: to wear higher level armour then your current skill causes in heavy penalty**  
+**note: to wear higher level armour then your current skill causes in heavy penalty**  
 
 **The Quality Levels are =**  
 
