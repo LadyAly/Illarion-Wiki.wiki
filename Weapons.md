@@ -6,6 +6,8 @@
 > 4. [Blunt Weapons Two handed](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#Blunt-Weapons-Two-handed)
 > 5. [Magic Wands](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#Magic-Wands)
 > 5. [Ranged/Distance Weapons](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#RangedDistance-Weapons)
+> 5. [Ranged/Distance Weapons](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#Slashing WeaponsAxes-one-handed)
+
 
 ***  
 
@@ -147,27 +149,21 @@
 
 #### Wand    
 ![](https://illarion.org/~devserver/items/src/main/resources/items/magicwand.png)  
-- Mana Blow
 
 #### Wand of Air    
 ![](https://illarion.org/~devserver/items/src/main/resources/items/i_2785.png)
-- Air Damage
 
 #### Wand of Earth  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/i_2782.png)  
-- Earth Damage
 
 #### Wand of Fire  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/i_2783.png)  
-- Fire Damage
 
 #### Wand of Spirit    
 ![](https://illarion.org/~devserver/items/src/main/resources/items/pure_spirit_wand.png)  
-- Mana Blow
 
 #### Wand of Water    
 ![](https://illarion.org/~devserver/items/src/main/resources/items/i_2784.png)  
-- Water Damage
 
 ***  
 
@@ -230,38 +226,51 @@
 
 ***  
 
-### Slashing Weapons/Axes  one handed  
+### Slashing Weapons: Axes  one handed  
+- **Skill:** Slashing Weapons
+- **Magic Gems Influence:** Damage
 
-Light Battleaxe **_lvl 0_**  
+#### Light Battleaxe  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe.png)  
+- Level 0  
 
-Halfling Axe **_lvl 10_**  
+#### Halfling Axe  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/small_axe.png)  
+- Level 10
 
-Battle Axe **_lvl 30_**  
+#### Battle Axe   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/axe2.png)  
+- Level 30
 
-Coppered Battleaxe **_lvl 40_**  
+#### Coppered Battleaxe    
 ![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe_copper.png)  
+- Level 40
 
-Silvered Battleaxe **_lvl 50_**  
+#### Silvered Battleaxe  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe_silver.png)  
+- Level 50
 
-Gilded Battleaxe **_lvl 60_**  
+###0 Gilded Battleaxe    
 ![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe_gold.png)  
+- Level 60
 
-Orc Axe **_lvl 70_**  
+#### Orc Axe **_lvl 70_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/doubleaxe2.png)  
+- Level 70
 
-Dwarven Axe **_lvl 80_**  
+#### Dwarven Axe 
 ![](https://illarion.org/~devserver/items/src/main/resources/items/round_axe.png)  
+- Level 80
 
-Merinium-plated Battleaxe **_lvl 90_**  
+#### Merinium-plated Battleaxe  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe_merinium.png)  
+- Level 90
 
-Magical Dwarven Axe **_lvl 100_**  
+#### Magical Dwarven Axe  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/round_axe_blue.png)  
+- Level 100
 
+***  
 
 ### Slashing Weapons Swords one handed  
 
