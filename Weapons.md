@@ -6,7 +6,7 @@
 > 4. [Blunt Weapons Two handed](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#Blunt-Weapons-Two-handed)
 > 5. [Magic Wands](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#Magic-Wands)
 > 5. [Ranged/Distance Weapons](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#RangedDistance-Weapons)
-> 5. [Ranged/Distance Weapons](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#Slashing WeaponsAxes-one-handed)
+> 5. [Ranged/Distance Weapons](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#Slashing-WeaponsAxes-one-handed)
 
 
 ***  
