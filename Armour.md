@@ -13,7 +13,29 @@ perfect
 
 Very bad and bad quality drop as loot  
 
-### Light Armour 
+### Light Armour / NPC and Tailor  
+
+**lvl 0 Set**  
+
+- Simple leather gloves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/gloves.png)  
+
+- Simple leather shoes  
+![](https://illarion.org/~devserver/items/src/main/resources/items/schuhe.png)  
+
+- Simple short leather leggings  
+![](https://illarion.org/~devserver/items/src/main/resources/items/leatherlegs_short.png)  
+
+- Padded Armour
+![](https://illarion.org/~devserver/items/src/main/resources/items/leatherarmor_short.png)
+
+- Hat  
+![](https://illarion.org/~devserver/items/src/main/resources/items/schlapphutbraun.png)
+
+
+
+
+
 
 
 
