@@ -360,34 +360,47 @@
 
 ***  
 
-### Slashing Weapons two handed  Axes
+### Slashing Weapons/Axes Two handed
+- **Skill:** Slashing Weapons
+- **Magic Gems Influence:** Damage  
 
-Executioner Axe **_lvl 0_**  
+#### Executioner 
 ![](https://illarion.org/~devserver/items/src/main/resources/items/longaxe.png)  
+- Level 0
 
-Longaxe  **_lvl 10_**  
+#### Longaxe  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/langaxt.png)  
+- Level 10
 
-Waraxe  **_lvl 50_**  
+#### Waraxe  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/zwergenaxt.png)  
+- Level 50
 
-Large Waraxe  **_lvl 60_**  
+#### Large Waraxe  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/waraxe.png)   
+- Level 60
 
-Cleaver Axe **_lvl 70_**  
+#### Cleaver Axe 
 ![](https://illarion.org/~devserver/items/src/main/resources/items/langaxt.png)  
+- Level 70
 
-Double Axe **_lvl 80_**  
+#### Double Axe  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/doppelaxt.png)  
+- Level 80
 
-Fire War Axe **_lvl 90_**  
+#### Fire War Axe  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/fire_axe.png)  
+- Level 90
 
-Large Fire War Axe **_lvl 90_**  
+#### Large Fire War Axe  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/fire_axe2.png)  
+- Level 90
 
-Magical War Axe **_lvl 100_**  
+#### Magical War Axe  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/ice_axe.png)  
+- Level 100
+
+***
 
 ### Slashing Weapons two handed Swords  
 
