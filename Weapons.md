@@ -8,6 +8,7 @@
 > 6. [Ranged/Distance Weapons](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#RangedDistance-Weapons)
 > 7. [Slashing Weapons/Axes One handed](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#Slashing-WeaponsAxes-One-handed)
 > 8. [Slashing Weapons/Swords One handed](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#Slashing-WeaponsSwords-One-handed)
+> 9. [Slashing Weapons/Axes Two handed](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#Slashing-WeaponsAxes-Two-handed)
 
 
 ***  
@@ -402,20 +403,29 @@
 
 ***
 
-### Slashing Weapons two handed Swords  
+### Slashing Weapons Two handed Swords  
 
-Flamberge **_lvl 20_**  
+#### Flamberge   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/longsword2.png)  
+- Level 20
 
-Greatsword **_lvl 30_**  
+#### Greatsword    
 ![](https://illarion.org/~devserver/items/src/main/resources/items/bihaender.png)  
+- Level 30
 
-Claymore **_lvl 40_**  
+#### Claymore  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/bihaender.png)  
+- Level 40
 
-Two handed Sword **_lvl 80_**  
+#### Two-handed Sword    
 ![](https://illarion.org/~devserver/items/src/main/resources/items/longsword2.png)
+- Level 80
 
+#### Drow Blade Sword    
+![](https://illarion.org/~devserver/items/src/main/resources/items/dark_blade.png)
+- Level 100
+
+***
 
 ### Stabbing Weapons One handed  
 
