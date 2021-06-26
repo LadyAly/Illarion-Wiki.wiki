@@ -126,7 +126,7 @@ Very bad and bad quality drop as loot
 - Simple fur boots  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/fellstiefel.png)  
 
-- Simple short fur trousers 
+- Simple short fur trousers   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/leatherlegs2.png)  
 
 - Hunting Armour  
