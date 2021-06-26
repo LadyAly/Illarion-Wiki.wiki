@@ -9,7 +9,7 @@
 > 7. [Slashing Weapons/Axes One handed](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#Slashing-WeaponsAxes-One-handed)
 > 8. [Slashing Weapons/Swords One handed](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#Slashing-WeaponsSwords-One-handed)
 > 9. [Slashing Weapons/Axes Two handed](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#Slashing-WeaponsAxes-Two-handed)
-> 10. [Slashing Weapons/Swords One handed](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#Slashing-WeaponsSwords-Two-handed)
+> 10. [Slashing Weapons/Swords Two handed](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#Slashing-WeaponsSwords-Two-handed)
 
 ***  
 
