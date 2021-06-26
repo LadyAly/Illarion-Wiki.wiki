@@ -5,8 +5,9 @@
 > 3. [Blunt Weapons One handed](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#Blunt-Weapons-One-handed)
 > 4. [Blunt Weapons Two handed](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#Blunt-Weapons-Two-handed)
 > 5. [Magic Wands](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#Magic-Wands)
-> 5. [Ranged/Distance Weapons](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#RangedDistance-Weapons)
-> 5. [Slashing Weapons/Axes one handed](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#Slashing-WeaponsAxes-one-handed)
+> 6. [Ranged/Distance Weapons](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#RangedDistance-Weapons)
+> 7. [Slashing Weapons/Axes One handed](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#Slashing-WeaponsAxes-One-handed)
+> 8. [Slashing Weapons/Swords One handed](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#Slashing-WeaponsSwords-One-handed)
 
 
 ***  
@@ -226,7 +227,7 @@
 
 ***  
 
-### Slashing Weapons/Axes one handed  
+### Slashing Weapons/Axes One handed  
 - **Skill:** Slashing Weapons
 - **Magic Gems Influence:** Damage
 
@@ -272,67 +273,92 @@
 
 ***  
 
-### Slashing Weapons Swords one handed  
+### Slashing Weapons/Swords One handed  
+- **Skill:** Slashing Weapons
+- **Magic Gems Influence:** Damage
 
-Wooden Sword ( **used for training _lvl 0_**)   
+#### Wooden Sword   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/wooden_sword.png)  
+- Level 0
+- Used for training
 
-Machete **_lvl 0_**  
+#### Machete    
 ![](https://illarion.org/~devserver/items/src/main/resources/items/schwert3.png)  
+- Level 0
 
-Sabre  **_lvl 10_**  
+#### Sabre    
 ![](https://illarion.org/~devserver/items/src/main/resources/items/sabre2.png) 
+- Level 10
 
-Shortsword   **_lvl 20_**  
+#### Shortsword   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/schwert3.png)  
+- Level 20
 
-Serinjah Sword  **_lvl 30_**  
+#### Serinjah Sword    
 ![](https://illarion.org/~devserver/items/src/main/resources/items/schwert1.png)    
+- Level 30
 
-Scimitar **_lvl 40_**  
+#### Scimitar 
 ![](https://illarion.org/~devserver/items/src/main/resources/items/krummsaebel.png)  
+- Level 40
 
-Longsword **_lvl 50_**  
+#### Longsword 
 ![](https://illarion.org/~devserver/items/src/main/resources/items/longsword1.png)  
+- Level 50
 
-Longsword coppered **_lvl 60_**  
+####  Coppered Longsword 
 ![](https://illarion.org/~devserver/items/src/main/resources/items/longsword_copper.png)  
+- Level 60
 
-Broadsword **_lvl 70_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/broadsword.png)  
+#### Broadsword  
+![](https://illarion.org/~devserver/items/src/main/resources/items/broadsword.png) 
+- Level 70 
 
-Elven Sword **_lvl 70_**  
+#### Elven Sword 
 ![](https://illarion.org/~devserver/items/src/main/resources/items/sabre1.png)  
+- Level 70 
 
-Longsword silvered **_lvl 70_**  
+#### Silvered Longsword   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/longsword_silver.png)  
+- Level 70
 
-Elven Rainbowsword **_lvl 80_**  
+#### Elven Rainbowsword 
 ![](https://illarion.org/~devserver/items/src/main/resources/items/rainbowsword.png)  
+- Level 80
 
-Longsword gilded **_lvl 80_**   
+#### Gilded Longsword  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/longsword_gold.png)  
+- Level 80
 
-Snake Sword **_lvl 80_**  
+#### Snake Sword   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/snake_sword.png)  
+- Level 80
 
-Fire Longsword **_lvl 90_**  
+#### Fire Longsword 
 ![](https://illarion.org/~devserver/items/src/main/resources/items/fsword-0.png)  
+- Level 90
 
-Magical Longsword **_lvl 90_**  
+#### Magical Longsword 
 ![](https://illarion.org/~devserver/items/src/main/resources/items/longsword_magic1.png)  
+- Level 90
 
-Magical Serinjah Sword **_lvl 90_**  
+#### Magical Serinjah Sword    
 ![](https://illarion.org/~devserver/items/src/main/resources/items/lightningswd-0.png)  
+- Level 90
 
-Longsword merinium plated **_lvl 90_**  
+#### Merinium Plated Longsword  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/longsword_merinium.png)  
+- Level 90
 
-Fire Broadsword **_lvl 100_**  
+#### Fire Broadsword    
 ![](https://illarion.org/~devserver/items/src/main/resources/items/magic_broadsword3.png)  
+- Level 100
 
-Magical Broadsword **_lvl 100_**  
+#### Magical Broadsword 
 ![](https://illarion.org/~devserver/items/src/main/resources/items/magic_broadsword1.png)  
+- Level 100
+
+***  
 
 ### Slashing Weapons two handed  Axes
 
