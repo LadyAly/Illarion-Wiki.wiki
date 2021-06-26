@@ -112,7 +112,7 @@ Very bad and bad quality drop as loot
 - Reinforced leather leggings  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/leatherlegs_long.png)  
  
--Simple hunting armour  
+- Simple hunting armour   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/huntingarmor.png)  
 
 - Gilded horned helmet  
