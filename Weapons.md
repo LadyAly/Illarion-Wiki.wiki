@@ -427,50 +427,72 @@
 
 ***
 
-### Stabbing Weapons One handed  
+### Stabbing Weapons One handed
+- **Skill:** Stabbing Weapons
+- **Magic Gems Influence:** Damage  
 
-Wooden Dagger **( used for training _lvl 0_)**  
+#### Wooden Dagger   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/wooden_dagger.png) 
+- Level 0
+- Used for Training
 
-simple Dagger  **_lvl 0_**  
+#### Simple Dagger  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch1.png)  
+- Level 0
 
-Dagger  **_lvl 10_**  
+#### Dagger  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch2.png)  
+- Level 10  
 
-sharp Dagger  **_lvl 20_**  
+#### Sharp Dagger  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch2.png)  
+- Level 20
 
-Dagger coppered **_lvl 30_**  
+#### Coppered Dagger  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_copper.png)  
+- - Level 30
 
-Ornate Dagger  **_lvl 40_**  
+#### Ornate Dagger  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3.png)  
+- Level 40
 
-Red Dagger  **_lvl 50_**  
+#### Red Dagger  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/sml_dagger.png)  
+- Level 50
 
-Dagger silvered **_lvl 60_**   
+#### Silvered Dagger    
 ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_silver.png)  
+- Level 60
 
-Dagger gilded **_lvl 70_**   
+#### Gilded Dagger  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_gold.png)  
+- Level 70
 
-Ritual Dagger  **_lvl 75_**  
+#### Ritual Dagger  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/dagger_glow.png)  
+- Level 75
 
-Malachin Dagger  **_lvl 85_**  
+#### Rapier   
+![](https://illarion.org/~devserver/items/src/main/resources/items/sabre3.png)  
+- Level 80
+
+#### Malachin Dagger  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/opferdolch.png)  
+- Level 85
 
-Dagger merinium  **_lvl 90_**  
+#### Merinium Dagger   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_merinium.png)  
+- Level 90
 
-Red Fire Dagger  **_lvl 100_**  
+#### Red Fire Dagger  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/sml_mag_dagger.png)  
+- Level 100
 
-Magical Dagger  **_lvl 100_**  
+#### Magical Dagger  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/dagger_blue_glow.png)   
+- Level 100
 
+***  
 
 ### Stabbing Weapons Two handed  
 
@@ -500,9 +522,6 @@ Partisan **_lvl 60_**
 
 Divine Volgue **_lvl 70_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/spear3_magical.png)  
-
-Rapier **_lvl 80_**  
-![](https://illarion.org/~devserver/items/src/main/resources/items/sabre3.png)  
 
 Twinblade Ranseur  **_lvl 80_**  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/weapon2.png)  
