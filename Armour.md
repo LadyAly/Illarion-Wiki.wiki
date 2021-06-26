@@ -51,7 +51,7 @@ Very bad and bad quality drop as loot
 
 **lvl 20 Set**  
 
-- Leather gloves
+- Leather gloves  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/gloves.png)  
 
 - Robust leather shoes  
