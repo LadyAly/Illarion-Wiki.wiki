@@ -191,6 +191,24 @@ Very bad and bad quality drop as loot
 - Merinium plated horned helmet  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/ID_7_blau.png)  
 
+**lvl 100 Set**  
+
+- Ranger's gloves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_527_green.png)  
+
+- Leather boots of the winds  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_698_Blau.png)  
+
+- Fur trousers of dawn   
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_2113_Rot.png)  
+
+- Assassin's armour of darkness  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_2357_Schwarz.png)  
+
+- Dragon horned helmet  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_7_schwarz.png)  
+
+
 
  
 
