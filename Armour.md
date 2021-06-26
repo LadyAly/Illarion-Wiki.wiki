@@ -1,5 +1,6 @@
 **You can buy Armour at normal quality from  NPC vendor's in the different realms**   
 **But to get better quality you need a Tailor / Armoursmith**   
+**as a side note: to wear higher level armour then your current skill causes in heavy penalty**  
 
 **The Quality Levels are =**  
 
@@ -100,23 +101,22 @@ Very bad and bad quality drop as loot
 - Silvered horned helmet  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/ID_7_Silber.png)  
 
+**lvl 50 Set**  
 
+- Coppered studded leather gloves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_526_Kupfer.png)  
 
+- Robust leather boots  
+![](https://illarion.org/~devserver/items/src/main/resources/items/stiefel.png)  
 
+- Reinforced leather leggings  
+![](https://illarion.org/~devserver/items/src/main/resources/items/leatherlegs_long.png)  
+ 
+-Simple hunting armour  
+![](https://illarion.org/~devserver/items/src/main/resources/items/huntingarmor.png)  
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+- Gilded horned helmet  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_7_Gold.png)  
 
 
 
