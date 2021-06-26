@@ -137,7 +137,7 @@ Very bad and bad quality drop as loot
 
 **lvl 65**  
 
-- Light elven armour 
+- Light elven armour   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/elven_light_armor.png)  
 
 **lvl 70 Set**  
@@ -151,7 +151,7 @@ Very bad and bad quality drop as loot
 - Short fur trousers  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/leatherlegs2.png)  
 
-- Assassin's armour 
+- Assassin's armour   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/evilarmor.png)  
 
 - Norodaj horned helmet  
