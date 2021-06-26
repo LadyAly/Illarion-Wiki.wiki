@@ -32,6 +32,47 @@ Very bad and bad quality drop as loot
 - Hat  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/schlapphutbraun.png)
 
+**lvl 10 Set**  
+
+- Thieves gloves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/handsch_br.png)  
+
+- Leather shoes  
+![](https://illarion.org/~devserver/items/src/main/resources/items/schuhe.png)  
+
+- Short leather leggings  
+![](https://illarion.org/~devserver/items/src/main/resources/items/leatherlegs_short.png)  
+
+- Leather scale armor  
+![](https://illarion.org/~devserver/items/src/main/resources/items/leatherarmor_short.png)  
+
+- Simple horned helmet  
+![](https://illarion.org/~devserver/items/src/main/resources/items/vikinghelmet2_.png)  
+
+**lvl 20 Set**  
+
+- Leather gloves
+![](https://illarion.org/~devserver/items/src/main/resources/items/gloves.png)  
+
+- Robust leather shoes  
+![](https://illarion.org/~devserver/items/src/main/resources/items/schuhe.png)  
+
+- Reinforced short leather leggings  
+![](https://illarion.org/~devserver/items/src/main/resources/items/leatherlegs_short.png)  
+
+- Simple Rogue Armour  
+![](https://illarion.org/~devserver/items/src/main/resources/items/i_2407.png)  
+
+- Horned Helmet  
+![](https://illarion.org/~devserver/items/src/main/resources/items/vikinghelmet2_.png)  
+
+
+
+
+
+
+
+
 
 
 
