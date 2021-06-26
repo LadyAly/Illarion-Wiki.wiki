@@ -118,6 +118,28 @@ Very bad and bad quality drop as loot
 - Gilded horned helmet  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/ID_7_Gold.png)  
 
+**lvl 60 Set**  
+
+- Silver studded leather gloves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_526_Silber.png)  
+
+- Simple fur boots  
+![](https://illarion.org/~devserver/items/src/main/resources/items/fellstiefel.png)  
+
+- Simple short fur trousers 
+![](https://illarion.org/~devserver/items/src/main/resources/items/leatherlegs2.png)  
+
+- Hunting Armour  
+![](https://illarion.org/~devserver/items/src/main/resources/items/huntingarmor.png)  
+
+- Bull horned helmet  
+![](https://illarion.org/~devserver/items/src/main/resources/items/vikinghelmet2_.png)  
+
+
+
+
+
+
 
 
 
