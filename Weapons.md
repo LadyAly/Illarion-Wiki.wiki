@@ -254,7 +254,7 @@
 ![](https://illarion.org/~devserver/items/src/main/resources/items/bat_axe_gold.png)  
 - Level 60
 
-#### Orc Axe **_lvl 70_**  
+#### Orc Axe  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/doubleaxe2.png)  
 - Level 70
 
