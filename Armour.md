@@ -26,7 +26,7 @@ Very bad and bad quality drop as loot
 - Simple short leather leggings  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/leatherlegs_short.png)  
 
-- Padded Armour
+- Padded Armour  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/leatherarmor_short.png)
 
 - Hat  
