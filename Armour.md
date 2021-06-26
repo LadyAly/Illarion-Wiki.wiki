@@ -83,6 +83,26 @@ Very bad and bad quality drop as loot
 - Coppered horned helmet  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/ID_7_Kupfer.png)  
 
+**lvl 40 Set**  
+
+- Studded leather gloves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/leather_gloves.png)  
+
+- Leather boots  
+![](https://illarion.org/~devserver/items/src/main/resources/items/stiefel.png)  
+
+- Leather leggings  
+![](https://illarion.org/~devserver/items/src/main/resources/items/leatherlegs_long.png)  
+
+- Half leather armour  
+![](https://illarion.org/~devserver/items/src/main/resources/items/leatherarmor.png)  
+
+- Silvered horned helmet  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_7_Silber.png)  
+
+
+
+
 
 
 
