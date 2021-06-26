@@ -11,6 +11,8 @@
 > 9. [Slashing Weapons/Axes Two handed](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#Slashing-WeaponsAxes-Two-handed)
 > 10. [Slashing Weapons/Swords Two handed](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#Slashing-WeaponsSwords-Two-handed)
 > 11. [Stabbing Weapons One handed](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#Stabbing-Weapons-One-handed)
+> 12. [Stabbing Weapons Two handed](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#Stabbing-Weapons-Two-handed)
+> 13. [Shields](https://github.com/LadyAly/Illarion-Wiki/wiki/Weapons/#Shields)
 
 ***  
 
@@ -451,7 +453,7 @@
 
 #### Coppered Dagger  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3_copper.png)  
-- - Level 30
+- Level 30
 
 #### Ornate Dagger  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/dolch3.png)  
@@ -496,41 +498,67 @@
 ***  
 
 ### Stabbing Weapons Two handed  
+- **Skill:** Stabbing Weapons
+- **Magic Gems Influence:** Damage  
 
-simple Spear **_lvl 0_**  
+#### Simple Spear 
 ![](https://illarion.org/~devserver/items/src/main/resources/items/spear.png)  
+- Level 0
 
-Snake Spear **_lvl 10_**  
+#### Snake Spear 
 ![](https://illarion.org/~devserver/items/src/main/resources/items/weapon1.png)  
+- Level 10
 
-Glaive  **_lvl 20_**  
+#### Glaive   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/spear2.png) 
+- Level 20
 
-Viper Spear  **_lvl 20_**  
+#### Viper Spear  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/ID_1049.png) 
+- Level 20  
 
-Ranseur **_lvl 30_**    
+#### Ranseur 
 ![](https://illarion.org/~devserver/items/src/main/resources/items/weapon.png)  
+- Level 30
 
-Volgue **_lvl 40_**  
+#### Volgue   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/spear3.png)  
+- Level 40
 
-Halberd   **_lvl 50_**  
+#### Halberd   
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stab6.png)   
+- Level 50
 
-Partisan **_lvl 60_**  
+#### Partisan  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/weapon3.png)  
+- Level 60
 
-Divine Volgue **_lvl 70_**  
+#### Divine Volgue 
 ![](https://illarion.org/~devserver/items/src/main/resources/items/spear3_magical.png)  
+- Level 70
 
-Twinblade Ranseur  **_lvl 80_**  
+#### Twinblade Ranseur  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/weapon2.png)  
+- Level 80
 
-Shadow Ranseur **_lvl 90_**  
+#### Shadow Ranseur  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/weapon2_magical.png)  
+- Level 90
 
-Partisan of Light  **_lvl 100_**  
+#### Partisan of Light  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/weapon3_magical.png)  
+- Level 100
 
+***  
+
+### Shields
+- **Skill:** Parry
+- **Magic Gems Influence:** Defence  
+
+#### Small Wooden Shield 
+![](https://illarion.org/~devserver/items/src/main/resources/items/shield_wood2.png)  
+- Level 0
+
+
+***
 
