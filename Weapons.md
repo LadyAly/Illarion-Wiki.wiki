@@ -557,7 +557,67 @@
 
 #### Small Wooden Shield 
 ![](https://illarion.org/~devserver/items/src/main/resources/items/shield_wood2.png)  
-- Level 0
+- Level 0  
+
+### Wooden Shield  
+![](https://illarion.org/~devserver/items/src/main/resources/items/woodshield.png)  
+- Level 10  
+
+### Light Shield  
+![](https://illarion.org/~devserver/items/src/main/resources/items/metshield1.png)  
+- Level 20  
+
+### Red Warden Shield  
+![](https://illarion.org/~devserver/items/src/main/resources/items/unholyshield.png)  
+- Level 30  
+
+### Metal Shield  
+![](https://illarion.org/~devserver/items/src/main/resources/items/metshield2.png)  
+- Level 40  
+
+### Knight Shield   
+![](https://illarion.org/~devserver/items/src/main/resources/items/metshield3.png)  
+- Level 50  
+
+### Round Metal Shield  
+![](https://illarion.org/~devserver/items/src/main/resources/items/rundschild.png)  
+- Level 60   
+
+### Red Steel Shield  
+![](https://illarion.org/~devserver/items/src/main/resources/items/shield_red.png)  
+- Level 65  
+
+### Legionnaire's Tower Shield  
+![](https://illarion.org/~devserver/items/src/main/resources/items/shield_woodsqu.png)  
+- Level 70  
+
+### Heraldic Shield  
+![](https://illarion.org/~devserver/items/src/main/resources/items/loewenschild.png)  
+- Level 75  
+
+### Steel Tower Shield  
+![](https://illarion.org/~devserver/items/src/main/resources/items/schild.png)  
+- Level 80  
+
+### Ornate Tower Shield  
+![](https://illarion.org/~devserver/items/src/main/resources/items/towershield.png)  
+- Level 85  
+
+### Shield of the Sky  
+![](https://illarion.org/~devserver/items/src/main/resources/items/cloud_shield.png)  
+- Level 90  
+
+### Mosaic Shield  
+![](https://illarion.org/~devserver/items/src/main/resources/items/shield_red2.png)  
+- Level 95  
+
+### Cloud Shield  
+![](https://illarion.org/~devserver/items/src/main/resources/items/shield_blue.png)  
+- Level 100  
+
+
+
+
 
 
 ***
