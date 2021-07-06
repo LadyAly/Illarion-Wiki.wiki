@@ -210,7 +210,58 @@ Very bad and bad quality drop as loot
 
 
 
- 
+### Medium Armour / NPC and Tailor  
+
+**lvl 0 Set**  
+
+- Simple chain gloves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/metal_gloves.png)  
+
+- Simple jackboots  
+![](https://illarion.org/~devserver/items/src/main/resources/items/Stiefel4.png)  
+
+- Simple short scale greaves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/legs_wood_short.png)  
+
+- Chain Mail  
+![](https://illarion.org/~devserver/items/src/main/resources/items/chainmail.png)  
+
+- Chain Helmet  
+![](https://illarion.org/~devserver/items/src/main/resources/items/kettenhelm.png)  
+
+**lvl 10 Set**  
+
+- Chain gloves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/metal_gloves.png)
+
+- Jackboots  
+![](https://illarion.org/~devserver/items/src/main/resources/items/Stiefel4.png)  
+
+- Short scale greaves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/legs_wood_short.png)  
+
+- Mercenary Armour  
+![](https://illarion.org/~devserver/items/src/main/resources/items/mercenary_armor.png)  
+
+- Orc Helmet  
+![](https://illarion.org/~devserver/items/src/main/resources/items/vikinghelmet_.png)  
+
+**lvl 20 Set**  
+
+- Reinforced chain gloves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/metal_gloves.png)  
+
+- Robust Jackboots  
+![](https://illarion.org/~devserver/items/src/main/resources/items/Stiefel4.png)  
+
+- Reinforced short scale greaves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/legs_wood_short.png)  
+
+- Guardian's armour  
+![](https://illarion.org/~devserver/items/src/main/resources/items/lorangur_armor.png)  
+
+- Coppered chain helmet  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_324_Kupfer.png)  
 
 
 
@@ -222,11 +273,6 @@ Very bad and bad quality drop as loot
 
 
 
-
-
-
-
-### Medium Armour
 
 
 
