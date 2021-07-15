@@ -251,7 +251,7 @@ Very bad and bad quality drop as loot
 - Reinforced chain gloves  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/metal_gloves.png)  
 
-- Robust Jackboots  
+- Robust jackboots  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/Stiefel4.png)  
 
 - Reinforced short scale greaves  
@@ -262,6 +262,43 @@ Very bad and bad quality drop as loot
 
 - Coppered chain helmet  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/ID_324_Kupfer.png)  
+
+**lvl 30 Set**  
+
+- Coppered chain gloves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_528_Kupfer.png)  
+
+- Guardian's boots  
+![](https://illarion.org/~devserver/items/src/main/resources/items/Stiefel3.png)  
+
+- Simple scale greaves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/legs_wood.png)  
+
+- Scale Armour  
+![](https://illarion.org/~devserver/items/src/main/resources/items/1095.png)
+
+- Serinjah helmet  
+![](https://illarion.org/~devserver/items/src/main/resources/items/2444.png)  
+
+**lvl 40 Set**  
+
+- Silvered chain gloves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_528_Silber.png)  
+
+- Silversteel boots  
+![](https://illarion.org/~devserver/items/src/main/resources/items/Stiefel5.png)  
+
+- Scale greaves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/legs_wood.png)  
+
+- Silversteel Armour  
+![](https://illarion.org/~devserver/items/src/main/resources/items/elven_armor.png)  
+
+- Silvered chain helmet  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_324_Silber.png)  
+
+
+
 
 
 
