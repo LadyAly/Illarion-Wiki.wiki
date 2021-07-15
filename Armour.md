@@ -297,6 +297,118 @@ Very bad and bad quality drop as loot
 - Silvered chain helmet  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/ID_324_Silber.png)  
 
+**lvl 50 Set**  
+
+- Salkamaerian chain gloves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/metal_gloves.png)  
+
+- Coppered guardian boots  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_1056_Kupfer.png)  
+
+- Reinforced scale greaves   
+![](https://illarion.org/~devserver/items/src/main/resources/items/legs_wood.png)  
+
+- Coppered Scale Armour  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_1095_Kupfer.png)  
+
+- Storm cap  
+![](https://illarion.org/~devserver/items/src/main/resources/items/2441.png)  
+
+**lvl 55 (the only item for this lvl)**  
+
+- Lizard Armour  
+![](https://illarion.org/~devserver/items/src/main/resources/items/lizzard_armor.png)
+
+**lvl 60 Set**  
+
+- Gilded chain gloves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_528_Gold.png)
+
+- Ornate jackboots  
+![](https://illarion.org/~devserver/items/src/main/resources/items/Stiefel1.png)  
+
+- Simple chain trousers  
+![](https://illarion.org/~devserver/items/src/main/resources/items/chainlegs_shrt.png)  
+
+- Silvered scale armour  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_1095_Silber.png)  
+
+- Gilded chain helmet  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_324_Gold.png)  
+
+**lvl 70 Set**  
+
+- Guard's chain gloves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/metal_gloves.png)  
+
+- Silvered guardian boots  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_1056_Silber.png)  
+
+- Short chain trousers  
+![](https://illarion.org/~devserver/items/src/main/resources/items/chainlegs_shrt.png)  
+
+- Salkamaerian armour  
+![](https://illarion.org/~devserver/items/src/main/resources/items/salkamaerian_officer_armor.png)  
+
+- Gynkese mercenary's helmet  
+![](https://illarion.org/~devserver/items/src/main/resources/items/2302.png)  
+
+**lvl 80 Set**  
+
+- Gladiator's chain gloves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/metal_gloves.png)  
+
+- Gilded guardian's boots  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_1056_Gold.png)  
+
+- Reinforced chain trousers  
+![](https://illarion.org/~devserver/items/src/main/resources/items/chainlegs_shrt.png)  
+
+- Gilded scale armour
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_1095_Gold.png) 
+
+- Chain helmet of darkness  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_324_Schwarz.png)  
+
+**lvl 90 Set**  
+
+- Merinium plated chain gloves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_528_Blau.png)  
+
+- Salkamaerian steel shoes  
+![](https://illarion.org/~devserver/items/src/main/resources/items/stahlschuhe.png)  
+
+- Chain pants    
+![](https://illarion.org/~devserver/items/src/main/resources/items/chainlegs.png)  
+
+- Salkamaerian officer's armour  
+![](https://illarion.org/~devserver/items/src/main/resources/items/salkamaerian_officer_armor.png)
+
+- Salkamaerian paladin's helmet  
+![](https://illarion.org/~devserver/items/src/main/resources/items/2291.png)  
+
+**lvl 100 Set**  
+
+- Templar's chain gloves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_528_Schwarz.png)
+
+- Master's steel shoes  
+![](https://illarion.org/~devserver/items/src/main/resources/items/stahlschuheb.png)  
+
+- Holy chain pants  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_2111_Blau.png)   
+
+- State Armour  
+![](https://illarion.org/~devserver/items/src/main/resources/items/elven_magical_armor.png)  
+
+- Flame helmet  
+![](https://illarion.org/~devserver/items/src/main/resources/items/2286.png)  
+
+
+
+
+
+
 
 
 
