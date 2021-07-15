@@ -364,7 +364,7 @@ Very bad and bad quality drop as loot
 - Reinforced chain trousers  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/chainlegs_shrt.png)  
 
-- Gilded scale armour
+- Gilded scale armour  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/ID_1095_Gold.png) 
 
 - Chain helmet of darkness  
