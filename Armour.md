@@ -405,25 +405,27 @@ Very bad and bad quality drop as loot
 ![](https://illarion.org/~devserver/items/src/main/resources/items/2286.png)  
 
 
+### Heavy Armour  
 
+**lvl 0 Set**  
 
+- Simple steel gloves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/knightgloves.png)  
 
+- Iron boots  
+![](https://illarion.org/~devserver/items/src/main/resources/items/Stiefel2.png)  
 
+- Simple short iron greaves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/platelegs_shrt.png)  
 
+- Plate armour  
+![](https://illarion.org/~devserver/items/src/main/resources/items/armor.png)   
 
+- Steel cap  
+![](https://illarion.org/~devserver/items/src/main/resources/items/helmet_.png)  
 
+**lvl 10 Set**  
 
+- Simple steel boots  
+![](https://illarion.org/~devserver/items/src/main/resources/items/stahlstiefel.png)  
 
-
-
-
-
-
-
-
-
-
-
-
-
-### Heavy Armour
