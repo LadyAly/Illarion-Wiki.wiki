@@ -426,6 +426,170 @@ Very bad and bad quality drop as loot
 
 **lvl 10 Set**  
 
+- Steel gloves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/knightgloves.png)  
+
 - Simple steel boots  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/stahlstiefel.png)  
+
+- Short iron greaves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/platelegs_shrt.png)  
+
+- Reinforced plate armour  
+![](https://illarion.org/~devserver/items/src/main/resources/items/armor.png)  
+
+- Reinforced steel cap   
+![](https://illarion.org/~devserver/items/src/main/resources/items/helmet_.png)   
+
+**lvl 20 Set**  
+
+- Reinforced steel gloves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/knightgloves.png)  
+
+- Steel boots  
+![](https://illarion.org/~devserver/items/src/main/resources/items/stahlstiefel.png)  
+
+- Reinforced short iron greaves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/platelegs_shrt.png)  
+
+- Steel plate  
+![](https://illarion.org/~devserver/items/src/main/resources/items/steel_plate_armor.png)  
+
+- Steel hat  
+![](https://illarion.org/~devserver/items/src/main/resources/items/helm3_.png)  
+
+
+**lvl 30 Set**
+
+- Coppered steel gloves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_325_Kupfer.png)  
+
+- Reinforced steel boots  
+![](https://illarion.org/~devserver/items/src/main/resources/items/stahlstiefel.png)  
+
+- Simple iron greaves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/platelegs.png)  
+
+- Coppered plate armour   
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_4_Kupfer.png)  
+
+- Reinforced steel hat  
+![](https://illarion.org/~devserver/items/src/main/resources/items/helm3_.png)  
+
+**lvl 35 Set (the only item for this lvl)**
+
+- Reinforced steel plate  
+![](https://illarion.org/~devserver/items/src/main/resources/items/steel_plate_armor.png)  
+
+**lvl 40 Set**
+
+- Silvered steel gloves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_325_Silber.png)  
+
+- Coppered steel boots  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_326_Kupfer.png)  
+
+- Iron greaves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/platelegs.png)  
+
+- Silvered plate armour  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_4_Silber.png)  
+
+- Round steel hat  
+![](https://illarion.org/~devserver/items/src/main/resources/items/2290.png)  
+
+**lvl 45 Set (( 3 items ))**  
+
+- Dwarven metal gloves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/metal_gloves2.png)  
+
+- Dwarven boots  
+![](https://illarion.org/~devserver/items/src/main/resources/items/Stiefel2.png)  
+
+- Dwarven plate  
+![](https://illarion.org/~devserver/items/src/main/resources/items/i_2395.png)  
+
+
+**lvl 50 Set**  
+
+- Gilded steel gloves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_325_Gold.png)  
+
+- Silvered steel boots  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_326_Silber.png)  
+
+- Reinforced iron greaves    
+![](https://illarion.org/~devserver/items/src/main/resources/items/platelegs.png)  
+
+- Gilded plate armour  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_4_Gold.png)  
+
+- Pot helmet  
+![](https://illarion.org/~devserver/items/src/main/resources/items/fullhelm_.png)  
+
+**lvl 60 Set**  
+
+- Squire's gloves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/metal_gloves4.png)
+
+- Albarian steel boots  
+![](https://illarion.org/~devserver/items/src/main/resources/items/stahlstiefel1.png)  
+
+- Simple steel greaves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/legs_iron.png)  
+
+- Albarian steel plate  
+![](https://illarion.org/~devserver/items/src/main/resources/items/albarian_steel_plate.png)  
+
+- Reinforced pot helmet  
+![](https://illarion.org/~devserver/items/src/main/resources/items/fullhelm_.png)  
+
+**lvl 65 Set (the only item for this lvl)**  
+
+- Dwarven state armour   
+![](https://illarion.org/~devserver/items/src/main/resources/items/dwarf_armor.png)  
+
+
+**lvl 70 Set**  
+
+- Albarian steel gloves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/metal_gloves3.png)  
+
+- Gilded steel boots  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_326_Gold.png)  
+
+- Steel greaves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/legs_iron.png)  
+
+- Albarian knight's armour  
+![](https://illarion.org/~devserver/items/src/main/resources/items/albarian_steel_plate.png)
+
+- Albarian mercenary's helmet  
+![](https://illarion.org/~devserver/items/src/main/resources/items/2287.png)  
+
+
+**lvl 80 Set**  
+
+- Knight gloves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/metal_gloves4.png)  
+
+- Paladin's steel boots  
+![](https://illarion.org/~devserver/items/src/main/resources/items/stahlstiefel1.png)  
+
+- Reinforced steel greaves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/legs_iron.png)  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
