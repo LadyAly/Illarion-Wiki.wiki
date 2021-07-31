@@ -579,17 +579,45 @@ Very bad and bad quality drop as loot
 - Reinforced steel greaves  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/legs_iron.png)  
 
+- Albarian noble's armour  
+![](https://illarion.org/~devserver/items/src/main/resources/items/albarian_noble_armor.png)  
+
+- Albarian soldier's helmet  
+![](https://illarion.org/~devserver/items/src/main/resources/items/2287.png)  
 
 
+**lvl 90 Set**  
+
+- Merinium plated steel gloves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_325_Blau.png) 
+
+- Knight boots  
+![](https://illarion.org/~devserver/items/src/main/resources/items/stahlschuhe2.png)  
+
+- Knight's steel greaves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/legs_iron.png)  
+
+- Heavy plate armour  
+![](https://illarion.org/~devserver/items/src/main/resources/items/heavy_armor.png)  
+
+- Visored helmet  
+![](https://illarion.org/~devserver/items/src/main/resources/items/helm1_.png)  
 
 
+**lvl 100 Set**  
 
+- Grand master's gloves  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_531_Schwarz.png)  
 
+- Knight boots of swiftness  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_770_Blau.png)  
 
+- Steel greaves of eternal night  
+![](https://illarion.org/~devserver/items/src/main/resources/items/ID_2172_Schwarz.png)  
 
+- Nightplate  
+![](https://illarion.org/~devserver/items/src/main/resources/items/nachtharnisch.png)  
 
-
-
-
-
+- Visored helmet of darkness  
+![](https://illarion.org/~devserver/items/src/main/resources/items/helm2_.png)  
 
