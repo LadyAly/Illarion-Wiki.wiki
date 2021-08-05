@@ -48,9 +48,7 @@
 > 1. Treasure Maps
 > 2. How to find a  treasure
 
-8. **Magic Gems**
-
-9. **Items**
+8. **Items**
 > 1. [Recources](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources)
 > 2. [Crafting Material](https://github.com/LadyAly/Illarion-Wiki/wiki/Crafting-Material)
 > 3. [Tools](https://github.com/LadyAly/Illarion-Wiki/wiki/Tools)
