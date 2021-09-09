@@ -1,4 +1,4 @@
-**_For more information about the how to cook see 6. Craft > Cook_** ((insert link))
+**_For more information about the how to cook see 6. Crafting > Cook_** ((insert link))
 
 ##  Baked Food
 
