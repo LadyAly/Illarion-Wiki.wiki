@@ -1,4 +1,6 @@
-# Baked Food
+# For more information see 6. Craft > Cook ((insert link))
+
+##  Baked Food
 
 ### Bread Roll  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/broetchen.png)  
@@ -42,7 +44,7 @@
 ### Elderberry Pie  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/elderberry_pie.png)  
 
-# Cooked Food  
+##  Cooked Food  
 
 ### Sausage  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/sausage.png)  
@@ -88,6 +90,71 @@
 
 ### Chicken Dish  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/chicken_dish.png)  
+
+##  Food in a bowl
+
+### Mushroon Soup  
+![](https://illarion.org/~devserver/items/src/main/resources/items/mushroom_soup.png)  
+
+### Onion Soup  
+![](https://illarion.org/~devserver/items/src/main/resources/items/onion_soup.png)  
+
+### Cabbage Stew  
+![](https://illarion.org/~devserver/items/src/main/resources/items/cabbage_stew.png)  
+
+### Mulligan  
+![](https://illarion.org/~devserver/items/src/main/resources/items/mulligan_soup.png)  
+
+### Potato Soup  
+![](https://illarion.org/~devserver/items/src/main/resources/items/potato_soup.png)  
+
+### Fish Soup  
+![](https://illarion.org/~devserver/items/src/main/resources/items/fish_soup.png)  
+
+### Beer Soup  
+![](https://illarion.org/~devserver/items/src/main/resources/items/potato_cheese_beer_soup.png)  
+
+### Goulash  
+![](https://illarion.org/~devserver/items/src/main/resources/items/goulash.png)  
+
+### Chicken Soup 
+![](https://illarion.org/~devserver/items/src/main/resources/items/chicken_stew.png)  
+
+## Grilled and smoked food  
+
+### Ham  
+![](https://illarion.org/~devserver/items/src/main/resources/items/schinken.png)  
+
+### Grilled Steak  
+![](https://illarion.org/~devserver/items/src/main/resources/items/steak.png)  
+
+### Grilled Lamb  
+![](https://illarion.org/~devserver/items/src/main/resources/items/grilled_lamb.png)  
+
+### Grilled Venison  
+![](https://illarion.org/~devserver/items/src/main/resources/items/grilled_venison.png)  
+
+### Smoked Chicken  
+![](https://illarion.org/~devserver/items/src/main/resources/items/smoked_chicken.png)  
+
+### Smoked Rabbit  
+![](https://illarion.org/~devserver/items/src/main/resources/items/smoked_rabbit.png)  
+
+### Smoked Horse Mackerel  
+![](https://illarion.org/~devserver/items/src/main/resources/items/sfisch01.png)  
+
+### Smoked Rose Fish  
+![](https://illarion.org/~devserver/items/src/main/resources/items/sfisch02.png)  
+
+### Smoked Salmon  
+![](https://illarion.org/~devserver/items/src/main/resources/items/forelles.png)  
+
+### Smoked Trout  
+![](https://illarion.org/~devserver/items/src/main/resources/items/smoked_fish.png)  
+
+
+
+
 
 
 
