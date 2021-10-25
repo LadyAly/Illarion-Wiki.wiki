@@ -30,6 +30,7 @@ Strength determines how much your character can carry, but also the damage you c
 > - Blunt Weapons 
 > - Slashing Weapons
 > - Wrestling
+> - Puncture Weapons
 
 ***
 ### Constitution
