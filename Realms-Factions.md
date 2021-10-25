@@ -140,6 +140,8 @@ There also exist a  hospital at the second floor, because the Inn serves as home
 
 **Supported Craft:**
 > - Brewing
+> - Alchemy  
+
 
 **Disadvantage**  
 / No magic gems 
