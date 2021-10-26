@@ -37,4 +37,4 @@ Armour skills are needed to put the corresponding armour to their best defensive
 - **Needed to put heavy armour to full effect** 
 - **Heavy armour sets are done by black smiths**
 - **Heavy armour is strong against pearcing weapons and distance weapons**
-- **Heavy armour is weak against wrestling and distance blunt weapons**
+- **Heavy armour is weak against wrestling and blunt weapons**
