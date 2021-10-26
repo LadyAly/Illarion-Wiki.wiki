@@ -1,10 +1,7 @@
 ### **Content**
 > 1. [Light Armour](https://github.com/LadyAly/Illarion-Wiki/wiki/armour-skills#Light-Armour)
-> 2. [Elves](https://github.com/LadyAly/Illarion-Wiki/wiki/Races#Elves)
-> 3. [Humans](https://github.com/LadyAly/Illarion-Wiki/wiki/Races#Humans)
-> 4. [Halflings](https://github.com/LadyAly/Illarion-Wiki/wiki/Races#Halflings)  
-> 5. [Lizards](https://github.com/LadyAly/Illarion-Wiki/wiki/Races#Lizards)
-> 6. [Orcs](https://github.com/LadyAly/Illarion-Wiki/wiki/Races#Orcs)
+> 2. [Medium Armour](https://github.com/LadyAly/Illarion-Wiki/wiki/armour-skills#Medium-Armour)
+> 3. [Heavy Armour](https://github.com/LadyAly/Illarion-Wiki/wiki/armour-skills#Heavy-Armour)
 
 ***
 
