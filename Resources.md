@@ -422,7 +422,7 @@
 - **Gathering Skill:** Herblore  
 - **Tool:**  sickle or none  
 - **Use:** Part of Alchemy recipies / cooking recipes  / brewing recipes  /
-- **A list of herbs with hints where to find them is included in the Great White Book in gane, which is included in the started kit of druids or cab be bought from the alchemist NPC in every town.** 
+- **A list of herbs with hints where to find them is included in the Great White Book in gane, which is included in the starter kit of druids or cab be bought from the alchemist NPC in every town.** 
 - **More information:** at NPC's or ask IG / Discord    
 
 #### anger berry  
