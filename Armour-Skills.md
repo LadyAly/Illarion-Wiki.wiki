@@ -6,6 +6,12 @@
 
 ***
 
+### General Information
+
+Armour skills are needed to put the corresponding armour to their best defensive effect. Wearing a piece of armour despite the lack of the corresponding skill or level will result in massive decrease of defence. However, you can put on every piece of armour, just for the graphics, of course.
+
+***
+
 ### Light Armour
 
 - **Needed to put light armour to full effect** 
