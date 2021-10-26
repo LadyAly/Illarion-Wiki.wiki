@@ -1,7 +1,8 @@
 ### **Content**
-> 1. [Light Armour](https://github.com/LadyAly/Illarion-Wiki/wiki/armour-skills#Light-Armour)
-> 2. [Medium Armour](https://github.com/LadyAly/Illarion-Wiki/wiki/armour-skills#Medium-Armour)
-> 3. [Heavy Armour](https://github.com/LadyAly/Illarion-Wiki/wiki/armour-skills#Heavy-Armour)
+> 1. [General Information](https://github.com/LadyAly/Illarion-Wiki/wiki/armour-skills#GenerAL-Information)
+> 2. [Light Armour](https://github.com/LadyAly/Illarion-Wiki/wiki/armour-skills#Light-Armour)
+> 3. [Medium Armour](https://github.com/LadyAly/Illarion-Wiki/wiki/armour-skills#Medium-Armour)
+> 4. [Heavy Armour](https://github.com/LadyAly/Illarion-Wiki/wiki/armour-skills#Heavy-Armour)
 
 ***
 
