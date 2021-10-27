@@ -4,11 +4,16 @@
 > 3. [Medium Armour](https://github.com/LadyAly/Illarion-Wiki/wiki/armour-skills#Medium-Armour)
 > 4. [Heavy Armour](https://github.com/LadyAly/Illarion-Wiki/wiki/armour-skills#Heavy-Armour)
 
+
+
 ***
 
 ### General Information
 
 Armour skills are needed to put the corresponding armour to their best defensive effect. Wearing a piece of armour despite the lack of the corresponding skill or level will result in massive decrease of defence. However, you can put on every piece of armour, just for the graphics, of course.
+
+The following link gives you an overview over all available Armourtypes and their skill level
+[Armourtypes](https://github.com/LadyAly/Illarion-Wiki/wiki/Armour)
 
 ***
 
