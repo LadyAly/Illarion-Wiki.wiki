@@ -1,5 +1,7 @@
 **You can buy Jewellry at normal quality from NPC vendor's in the different realms  
-But to get better quality you need a Finesmith**
+But to get better quality you need a Finesmith  
+There is also the possibility to enchant the jewels with glyphs. 
+It can give you some bonus effects for fighting and defense**
 
 **The Quality Levels are =**
 
@@ -123,6 +125,9 @@ The level above the items is the level needed by the finesmith to craft it.
 ### Copper Sapphire Ring  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/saphir_kupferring.png)  
 
+### Diadem  
+![](https://illarion.org/~devserver/items/src/main/resources/items/diadem.png)  
+
 
 ## lvl 50  
 
@@ -132,6 +137,9 @@ The level above the items is the level needed by the finesmith to craft it.
 ### Silver Sapphire Ring  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/saphir_silberring.png)  
 
+### Crown  
+![](https://illarion.org/~devserver/items/src/main/resources/items/krone.png)  
+
 
 ## lvl 55  
 
@@ -140,6 +148,105 @@ The level above the items is the level needed by the finesmith to craft it.
 
 ### Golden Sapphire Ring  
 ![](https://illarion.org/~devserver/items/src/main/resources/items/sapphirering.png)  
+
+
+## lvl 60  
+
+### Copper Emerald Amulet  
+![](https://illarion.org/~devserver/items/src/main/resources/items/smaragd_kupferkette.png)  
+
+### Copper Emerald Ring  
+![](https://illarion.org/~devserver/items/src/main/resources/items/smaragd_kupferring.png)   
+
+### King's Crown  
+![](https://illarion.org/~devserver/items/src/main/resources/items/queenkrone.png)  
+
+### Queen's Crown  
+![](https://illarion.org/~devserver/items/src/main/resources/items/kingkrone.png)  
+
+
+## lvl 65  
+
+### Silver Emerald Amulet  
+![](https://illarion.org/~devserver/items/src/main/resources/items/smaragd_silberkette.png)  
+
+### Silver Emerald Ring  
+![](https://illarion.org/~devserver/items/src/main/resources/items/smaragd_silberring.png)  
+
+
+## 70  
+
+### Golden Emerald Amulet  
+![](https://illarion.org/~devserver/items/src/main/resources/items/kette.png)  
+
+### Golden Emerald Ring  
+![](https://illarion.org/~devserver/items/src/main/resources/items/smaragdring.png)  
+
+
+### lvl 75  
+
+### Copper Topaz Amulet  
+![](https://illarion.org/~devserver/items/src/main/resources/items/topas_kupferkette.png)  
+
+### Copper Topaz Ring  
+![](https://illarion.org/~devserver/items/src/main/resources/items/topas_kupferring.png)  
+
+
+## lvl 80  
+
+### Silver Topaz Amulet  
+![](https://illarion.org/~devserver/items/src/main/resources/items/topas_silberkette.png)  
+
+### Silver Topaz Ring  
+![](https://illarion.org/~devserver/items/src/main/resources/items/topas_silberring.png)  
+
+
+## lvl 85  
+
+### Golden Topaz Amulet  
+![](https://illarion.org/~devserver/items/src/main/resources/items/topaskette.png)  
+
+### Golden Topaz Ring  
+![](https://illarion.org/~devserver/items/src/main/resources/items/topasring.png)  
+
+
+## lvl 90  
+
+### Copper Diamond Amulet  
+![](https://illarion.org/~devserver/items/src/main/resources/items/diamant_kupferkette.png)  
+
+### Copper Diamond Ring  
+![](https://illarion.org/~devserver/items/src/main/resources/items/diamant_kupferring.png)  
+
+
+## lvl 95  
+
+### Silver Diamond Amulet  
+![](https://illarion.org/~devserver/items/src/main/resources/items/diamant_silberkette.png)  
+
+### Silver Diamond Ring  
+![](https://illarion.org/~devserver/items/src/main/resources/items/diamant_silberring.png)  
+
+
+## lvl 100  
+
+### Golden Diamond Amulet  
+![](https://illarion.org/~devserver/items/src/main/resources/items/diamantkette.png)  
+
+### Charm of the Icebird  
+![](https://illarion.org/~devserver/items/src/main/resources/items/icebirdamulet.png)  
+
+### Golden Diamond Ring  
+![](https://illarion.org/~devserver/items/src/main/resources/items/diamantring.png)  
+
+### Archmage Ring  
+![](https://illarion.org/~devserver/items/src/main/resources/items/magic_ring.png)  
+
+
+
+
+
+
 
 
 
