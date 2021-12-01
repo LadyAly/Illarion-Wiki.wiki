@@ -12,7 +12,7 @@ very good
 excellent   
 perfect  
 
-Very bad and bad quality drop as loot  
+All Quality levels can drop as loot
 
 ### Light Armour / NPC and Tailor  
 
