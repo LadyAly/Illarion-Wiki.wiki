@@ -44,8 +44,8 @@
 > 11. [Candlemaker](https://github.com/LadyAly/Illarion-Wiki/wiki/Candlemaker)
 > 12. [Enchanter](https://github.com/LadyAly/Illarion-Wiki/wiki/Enchanter)
 
-7. **Treasures**
-> 1. [Treasure Maps](https://github.com/LadyAly/Illarion-Wiki/wiki/Treasure Maps)
+7. **Treasures**  
+> 1. [Treasure-Map](https://github.com/LadyAly/Illarion-Wiki/wiki/Treasure-Map)  
 > 2. [How to find a treasure](https://github.com/LadyAly/Illarion-Wiki/wiki/How to find a treasure)
 
 8. **Items**
