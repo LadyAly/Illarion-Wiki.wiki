@@ -31,22 +31,22 @@
 > 9. [Collector](https://github.com/LadyAly/Illarion-Wiki/wiki/Collector)
 
 6. **Crafting**
-> 1.  Blacksmith
-> 2.  Fine Smith
-> 3.  Armour Smith
-> 4.  Tailor
-> 5.  Carpenter
-> 6.  Cook
-> 7.  Brewer
-> 8.  Glass Blower
-> 9.  Potter
-> 10. Alchemist
-> 11. Candle Maker
-> 12. Enchanting of Jewels
+> 1.  [Blacksmith](https://github.com/LadyAly/Illarion-Wiki/wiki/Blacksmith)
+> 2.  [Finesmith](https://github.com/LadyAly/Illarion-Wiki/wiki/Finesmith)
+> 3.  [Armoursmith](https://github.com/LadyAly/Illarion-Wiki/wiki/Armoursmith)
+> 4.  [Tailor](https://github.com/LadyAly/Illarion-Wiki/wiki/Tailor)
+> 5.  [Carpenter](https://github.com/LadyAly/Illarion-Wiki/wiki/Carpenter)
+> 6.  [Cook](https://github.com/LadyAly/Illarion-Wiki/wiki/Cook)
+> 7.  [Brewer](https://github.com/LadyAly/Illarion-Wiki/wiki/Brewer)
+> 8.  [Glassblower](https://github.com/LadyAly/Illarion-Wiki/wiki/Glassblower)
+> 9.  [Potter](https://github.com/LadyAly/Illarion-Wiki/wiki/Potter)
+> 10. [Alchemist](https://github.com/LadyAly/Illarion-Wiki/wiki/Alchemist)
+> 11. [Candlemaker](https://github.com/LadyAly/Illarion-Wiki/wiki/Candlemaker)
+> 12. [Enchanter](https://github.com/LadyAly/Illarion-Wiki/wiki/Enchanter)
 
 7. **Treasures**
-> 1. Treasure Maps
-> 2. How to find a  treasure
+> 1. [Treasure Maps](https://github.com/LadyAly/Illarion-Wiki/wiki/Treasure Maps)
+> 2. [How to find a treasure](https://github.com/LadyAly/Illarion-Wiki/wiki/How to find a treasure)
 
 8. **Items**
 > 1. [Recources](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources)
