@@ -2,11 +2,11 @@
 > 1. [About the game](https://github.com/LadyAly/Illarion-Wiki/wiki/About-the-game)
 > 2. [How to start?](https://github.com/LadyAly/Illarion-Wiki/wiki/How-to-start%3F)
 > 3. [What does enforced RP mean?](https://github.com/LadyAly/Illarion-Wiki/wiki/What-does-enforced-RP-mean%3F)
-> 4. Rules
+> 4. [Rules](https://github.com/LadyAly/Illarion-Wiki/wiki/Rules)
 > 5. [Races](https://github.com/LadyAly/Illarion-Wiki/wiki/Races)
 > 6. [Realms/Factions](https://github.com/LadyAly/Illarion-Wiki/wiki/Realms-Factions)
 > 7. [Gods](https://github.com/LadyAly/Illarion-Wiki/wiki/Gods)
-> 8. Map
+> 8. [Map](https://github.com/LadyAly/Illarion-Wiki/wiki/Map)
 
 2. **[Professions](https://github.com/LadyAly/Illarion-Wiki/wiki/Professions)**
 
@@ -21,7 +21,7 @@
 > 6. [Music Skills](https://github.com/LadyAly/Illarion-Wiki/wiki/Music-Skills)
 
 5. **Resource Gathering**
-> 1. Miner
+> 1.[Miner](https://github.com/LadyAly/Illarion-Wiki/wiki/Miner)  
 > 2. Woodcutter
 > 3. Digger
 > 4. Weaver
