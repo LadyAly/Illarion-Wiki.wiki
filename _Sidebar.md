@@ -21,14 +21,14 @@
 > 6. [Music Skills](https://github.com/LadyAly/Illarion-Wiki/wiki/Music-Skills)
 
 5. **Resource Gathering**
-> 1.[Miner](https://github.com/LadyAly/Illarion-Wiki/wiki/Miner)  
-> 2. Woodcutter
-> 3. Digger
-> 4. Weaver
-> 5. Farmer
-> 7. Hunter
-> 8. Herbalist
-> 9. Collector
+> 1. [Miner](https://github.com/LadyAly/Illarion-Wiki/wiki/Miner)  
+> 2. [Woodcutter](https://github.com/LadyAly/Illarion-Wiki/wiki/Woodcutter)
+> 3. [Digger](https://github.com/LadyAly/Illarion-Wiki/wiki/Digger)
+> 4. [Weaver](https://github.com/LadyAly/Illarion-Wiki/wiki/Weaver)
+> 5. [Farmer](https://github.com/LadyAly/Illarion-Wiki/wiki/Farmer)
+> 7. [Hunter](https://github.com/LadyAly/Illarion-Wiki/wiki/Hunter)
+> 8. [Herbalist](https://github.com/LadyAly/Illarion-Wiki/wiki/Herbalist)
+> 9. [Collector](https://github.com/LadyAly/Illarion-Wiki/wiki/Collector)
 
 6. **Crafting**
 > 1.  Blacksmith
