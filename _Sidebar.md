@@ -1,7 +1,7 @@
 1. **What is Illarion**
 > 1. [About the game](https://github.com/LadyAly/Illarion-Wiki/wiki/About-the-game)
 > 2. [How to start?](https://github.com/LadyAly/Illarion-Wiki/wiki/How-to-start%3F)
-> 3. [Interface, Controls and Commands](https://github.com/LadyAly/Illarion-Wiki/wiki/Interface-Controls-Commands)
+> 3. [Interface, Controls and Commands](https://github.com/LadyAly/Illarion-Wiki/wiki/Interface,-Controls-and-Commands)
 > 4. [What does enforced RP mean?](https://github.com/LadyAly/Illarion-Wiki/wiki/What-does-enforced-RP-mean%3F)
 > 5. [Rules](https://github.com/LadyAly/Illarion-Wiki/wiki/Rules)
 > 6. [Races](https://github.com/LadyAly/Illarion-Wiki/wiki/Races)
