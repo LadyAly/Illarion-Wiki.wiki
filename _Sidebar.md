@@ -46,7 +46,7 @@
 
 7. **Treasures**  
 > 1. [Treasure-Map](https://github.com/LadyAly/Illarion-Wiki/wiki/Treasure-Map)  
-> 2. [How-to-find](https://github.com/LadyAly/Illarion-Wiki/wiki/How-to-find)
+
 
 8. **Items**
 > 1. [Recources](https://github.com/LadyAly/Illarion-Wiki/wiki/Resources)
