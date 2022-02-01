@@ -13,4 +13,4 @@ They exist in 4 difficulties
 1. > small Treasure  
 2. > average Treasure 
 3. > big Treasure
-4. > giant treasure
+4. > giant Treasure
