@@ -7,7 +7,8 @@ High Perception is needed to find them.
 
 ![](https://illarion.org/~devserver/items/src/main/resources/items/treasuremap.png)  
 
-You get them during gathering materials or farming
+You get them during gathering materials or farming  
+
 They exist in 4 difficulties
 
 1. > small Treasure  
