@@ -13,7 +13,9 @@ The window can have any size, full screen is possible.
 > > Yellow – Feed  
 > > Blue – Mana  
 
-### Some additional components can be opened or closed by keys as long as the chat mode is inactive.  
+### Some additional components can be opened or closed by keys as long as the chat mode is inactive.   
+
+Note = green chat bar = active // black chat bar = inactive
 
 1. > 1 =  Inventory / opened with I or the bag sign above the health bar  
 2. > 2 =  Bag / opened with B  
@@ -22,3 +24,5 @@ The window can have any size, full screen is possible.
 5. > 5 =  Command key overview / opened with the question mark above the health bar  
 
 Using the pair of shoe's button above the health bar let you toggle off and on running
+
+
