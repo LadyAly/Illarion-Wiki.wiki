@@ -18,7 +18,7 @@ The window can have any size, full screen is possible.
 
 6 = Chat region - The Chat region can be enlarged with the book button next to the writing line.  
 7 = Mini map - can be opened/closed with M or use the Map sign above the health bar.  
-8 = Health bars  
+8 = Status Bars
 > > Red – Health  
 > > Yellow – Feed  
 > > Blue – Mana  
