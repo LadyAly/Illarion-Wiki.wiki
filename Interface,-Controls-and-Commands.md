@@ -4,7 +4,7 @@
 
 The window can have any size, full screen is possible. 
 
-### Some additional components can be opened or closed by keys as long as the chat mode is inactive.   
+### Components can be opened or closed by keys as long as the chat mode is inactive.   
 
 **Note:** green chat bar = active // black chat bar = inactive
 
