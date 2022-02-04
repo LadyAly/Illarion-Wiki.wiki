@@ -59,13 +59,13 @@ double click fruits or food
 Name and health of characters can be shown by mouse over or wirh the ALT GR key.  
 The color of the name identify the character type: 
 
-**Player Character:  **
+**Player Character:**  
 
 
-**Yellow Cooperative NPC:  **
+**Yellow Cooperative NPC:**  
 It can’t attacked but it may like to talk/trade with you.  
 
-**Red Hostile NPC:  **
+**Red Hostile NPC:**  
 You can attack and kill it but it might strike back. 
 
 
