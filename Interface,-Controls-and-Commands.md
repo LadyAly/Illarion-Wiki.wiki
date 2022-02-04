@@ -31,33 +31,33 @@ Using the pair of shoe's button above the health bar let you toggle off and on r
 
 Enter starts and ends the chat function.  
 
-#s = shouting  
-#w = whisper   
-#o = out of character  
+**#s** = shouting  
+**#w** = whisper   
+**#o**= out of character  
 
 ### Move 
 
-Left mouse key  
-W A S D or Numpad moves your character wherever you want.
-Turning works by Numpad und ALT key.
-Running use the button over the health bar
+**Left mouse key**  
+**W A S D** or **Numpad** moves your character wherever you want.  
+Turning works by **Numpad** and **ALT key**.  
+Running use the button over the health bar  
 
-Moving items in your bag or inventroy with drag and drop
+Moving items in your bag or inventroy with drag and drop  
 
 ### Fight  
 
-F = marks the next possible target with a red circle
-You can also use right mouse click to select and deselect. Just keep in mind its way more difficult if the fight is crowded.
-You wont hit a player.
+**F** = marks the next possible target with a red circle
+You can also use **right mouse click to select and deselect**. Just keep in mind its way more difficult if the fight is crowded.
+You wont hit a player.  
 
-### Eat 
+### Eat  
 
-double click fruits or food
+**double click** fruits or food  
 
 ### Characters  
 
-Name and health of characters can be shown by mouse over or wirh the ALT GR key.  
-The color of the name identify the character type: 
+Name and health of characters can be shown by **mouse over** or with the **ALT GR key**.  
+The color of the name identify the character type:  
 
 **Player Character:**  
 
