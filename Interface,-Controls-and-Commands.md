@@ -27,13 +27,50 @@ Using the pair of shoe's button above the health bar let you toggle off and on r
 
 # Controls and Commands
 
-### Talk  
+### Talk  //  Chat  
 
 Enter starts and ends the chat function.  
 
-**#s** = shouting  
-**#w** = whisper   
-**#o**= out of character  
+Illarion emphasize real role play.   
+The basic interaction with other players as well as with NPC takes place in the chat mode.  
+The RETURN key switches the chat mode on and off.  
+
+### Special functions in chat:  
+
+**#me Emote**  
+
+You show not hearable emotions of your character. The text is displayed in Yellow.  
+e.g. #me laughs  Î _„Paul laughs“_  
+
+**#w Whisper**  
+
+Your words can hear until the next but one tile. Whispered text is shown in Grey.  
+
+**#s Shout**
+Your voice can be heard over a long distance. Shouted text is shown in Red.  
+
+
+**#o OOC (Out of Character)**  
+
+You show this is not your character, it is the player behind who is talking.   
+The text is displayed in double brackets ((This is an ooc statement)).   
+The text color is grey.  
+An ooc text can be understood until the next but one tile like whispered text.  
+
+_E.g. ((I have to leave within 5 min.))_  
+
+For excessive ooc use Discord channel  
+
+### Additional  
+
+**#i Introduce** 
+gives your characters name to other players  
+
+**!gm Message to GM**  
+call a GM for assistance  
+
+**!what**   
+Current position  
 
 ### Move 
 
@@ -66,7 +103,26 @@ The color of the name identify the character type:
 It can’t attacked but it may like to talk/trade with you.  
 
 **Red Hostile NPC:**  
-You can attack and kill it but it might strike back. 
+You can attack and kill it but it might strike back.  
+
+### Pick up Items  
+![ ](https://i.imgur.com/BWJqwvN.png)  
+
+You can use the **Pick up** option from the Inventory  
+You can use pressing **P**  
+Or you can drag and drop the items  
+
+### Inventory  
+
+The inventory display in the upper part which items your character currently have in use.  
+The lower part, called the belt, contains items, your characterwant to have available quickly.   
+Items in the belt do not influence current capability and skill.  
+
+**Example:** Armor in the belt does not help to protect against hostile attacks.  
+
+Each item shows some parameter at mouse over.  
+It the value (purchase price), weight, quality and durability.
+You see some additional information such as the name of the crafter maybe. 
 
 
 
